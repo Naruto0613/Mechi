@@ -37,15 +37,18 @@ function TrialExpirationSync() {
       const now = Date.now();
       const expiryTime = profile.paidUntil ? Date.parse(profile.paidUntil) : null;
       
-      // If trial active but expired
-      if (expiryTime && now > expiryTime && profile.isPaid && profile.isTrial) {
+      // If active (either 1-day trial or 1-month gift card/paid) and expired
+      if (expiryTime && now > expiryTime && profile.isPaid) {
+        const wasTrial = Boolean(profile.isTrial);
         try {
-          // Deactivate trial
-          await saveUserProfile(profile.uid, { isPaid: false });
+          await saveUserProfile(profile.uid, { isPaid: false, isTrial: false });
           await refreshProfile();
           
+          const expireMsg = wasTrial
+            ? "Таны үнэгүй туршилт дууслаа. Үргэлжлүүлэн суралцахыг хүсвэл 15,000₮-ийн хандалт авна уу."
+            : "Таны 1 сарын эрх дууслаа. Үргэлжлүүлэн суралцахыг хүсвэл эрхээ сунгана уу.";
           sessionStorage.setItem('trial_just_expired', 'true');
-          toast.error("Таны үнэгүй туршилт дууслаа. Үргэлжлүүлэн суралцахыг хүсвэл 15,000₮-ийн хандалт авна уу.", {
+          toast.error(expireMsg, {
             duration: 4000
           });
           
@@ -53,7 +56,7 @@ function TrialExpirationSync() {
             navigate('/payment');
           }, 3000);
         } catch (e) {
-          console.error("Failed to auto-expire trial:", e);
+          console.error("Failed to auto-expire subscription:", e);
         }
       }
     };

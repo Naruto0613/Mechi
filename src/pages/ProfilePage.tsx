@@ -6,6 +6,7 @@ import { HSKLevel } from '../types';
 import { saveUserProfile } from '../lib/db';
 import { useNavigate } from 'react-router-dom';
 import toast from 'react-hot-toast';
+import GiftCardRedeemBox from '../components/GiftCardRedeemBox';
 
 export default function ProfilePage() {
   const { profile, refreshProfile, logout } = useAuth();
@@ -171,14 +172,17 @@ export default function ProfilePage() {
             </div>
           </div>
           
-          {!profile.isPaid && (
-            <button
-              onClick={() => navigate('/payment')}
-              className="w-full py-4 text-xs font-black bg-primary-orange hover:opacity-90 text-white rounded-2xl uppercase tracking-wider transition-all text-center block shadow-md mt-4"
-            >
-              Сургалтын эрх нээх (15,000₮)
-            </button>
-          )}
+          <div className="space-y-4 mt-4">
+            {!profile.isPaid && (
+              <button
+                onClick={() => navigate('/payment')}
+                className="w-full py-4 text-xs font-black bg-primary-orange hover:opacity-90 text-white rounded-2xl uppercase tracking-wider transition-all text-center block shadow-md"
+              >
+                Сургалтын эрх нээх (15,000₮)
+              </button>
+            )}
+            <GiftCardRedeemBox compact />
+          </div>
         </div>
       </div>
 

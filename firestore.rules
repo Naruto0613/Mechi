@@ -78,5 +78,52 @@ service cloud.firestore {
       allow read, update: if request.auth != null && (request.auth.uid == "KlSSLp05vSdk5JtJb4Xr0OVhkbH2" || isAdmin());
       allow delete: if false;
     }
+
+    // --- Gift Cards (Single-use 1-month Premium) ---
+    function isValidGiftCardHash(id) {
+      return id is string && id.size() == 64 && id.matches('^[a-f0-9]{64}$');
+    }
+
+    function isValidGiftCardClaim(data, cardHash) {
+      return data.keys().hasAll(['codeHash', 'durationDays', 'used', 'usedBy', 'usedByEmail', 'usedAt'])
+        && data.keys().hasOnly(['codeHash', 'cardNumber', 'durationDays', 'used', 'usedBy', 'usedByEmail', 'usedAt', 'createdAt'])
+        && data.codeHash == cardHash
+        && data.codeHash is string && data.codeHash.size() == 64
+        && data.durationDays == 30
+        && data.used == true
+        && data.usedBy == request.auth.uid
+        && data.usedByEmail is string && data.usedByEmail.size() <= 200
+        && data.usedAt is string && data.usedAt.size() <= 64
+        && (!('cardNumber' in data) || (data.cardNumber is int && data.cardNumber >= 1 && data.cardNumber <= 10000))
+        && (!('createdAt' in data) || (data.createdAt is string && data.createdAt.size() <= 64));
+    }
+
+    function isValidGiftCardRedeemUpdate(data, prev, cardHash) {
+      return data.diff(prev).affectedKeys().hasOnly(['used', 'usedBy', 'usedByEmail', 'usedAt'])
+        && prev.used == false
+        && data.used == true
+        && data.codeHash == cardHash
+        && data.usedBy == request.auth.uid
+        && data.usedByEmail is string && data.usedByEmail.size() <= 200
+        && data.usedAt is string && data.usedAt.size() <= 64;
+    }
+
+    match /giftCards/{cardHash} {
+      allow get: if isAdmin() || (isSignedIn() && isValidGiftCardHash(cardHash));
+      allow list: if isAdmin();
+      allow create: if isAdmin() || (
+        isSignedIn()
+        && isValidGiftCardHash(cardHash)
+        && isValidGiftCardClaim(request.resource.data, cardHash)
+        && getAfter(/databases/$(database)/documents/users/$(request.auth.uid)).data.isPaid == true
+      );
+      allow update: if isAdmin() || (
+        isSignedIn()
+        && isValidGiftCardHash(cardHash)
+        && isValidGiftCardRedeemUpdate(request.resource.data, resource.data, cardHash)
+        && getAfter(/databases/$(database)/documents/users/$(request.auth.uid)).data.isPaid == true
+      );
+      allow delete: if false;
+    }
   }
 }

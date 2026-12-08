@@ -8,7 +8,10 @@
         "uid": { "type": "string" },
         "email": { "type": "string" },
         "displayName": { "type": "string" },
-        "selectedLevel": { "type": "integer", "description": "Current HSK level (1-6)" },
+        "selectedLevel": {
+          "type": "integer",
+          "description": "Current HSK level (1-6)"
+        },
         "totalXp": { "type": "integer" },
         "currentStreak": { "type": "integer" },
         "lastStudiedAt": { "type": "string", "format": "date-time" },
@@ -83,6 +86,32 @@
         "userId": { "type": "string" }
       },
       "required": ["deviceId", "usedAt", "userId"]
+    },
+    "GiftCard": {
+      "title": "Gift Card Redemption",
+      "description": "Single-use 1-month premium gift card redemption record keyed by SHA-256 code hash",
+      "type": "object",
+      "properties": {
+        "codeHash": {
+          "type": "string",
+          "minLength": 64,
+          "maxLength": 64,
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "cardNumber": { "type": "integer" },
+        "durationDays": { "type": "integer" },
+        "used": { "type": "boolean" },
+        "usedBy": { "type": "string", "maxLength": 128 },
+        "usedByEmail": { "type": "string", "maxLength": 200 },
+        "usedAt": { "type": "string", "format": "date-time", "maxLength": 64 },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "maxLength": 64
+        },
+        "createdBy": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["codeHash", "durationDays", "used"]
     }
   },
   "firestore": {
@@ -121,6 +150,10 @@
     "usedTrialDevices/{deviceId}": {
       "schema": "UsedTrialDevice",
       "description": "Abuse prevention: One trial per fingerprint device ID"
+    },
+    "giftCards/{cardHash}": {
+      "schema": "GiftCard",
+      "description": "Single-use 1-month premium gift card records keyed by SHA-256 hash"
     }
   }
 }

@@ -18,7 +18,6 @@ export interface UserProfile {
   createdAt: any; // Firestore Timestamp
   password?: string; // Stored locally
   isPaid?: boolean; // subscription status
-  isActive?: boolean; // current access status
   paidUntil?: string; // subscription expiration date
   paymentPending?: boolean; // subscription pending approval
   isTrial?: boolean;

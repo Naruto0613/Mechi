@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useUser } from '../hooks/useUser';
 import { useAuth } from '../context/AuthContext';
 import PaymentCard from '../components/PaymentCard';
+import GiftCardRedeemBox from '../components/GiftCardRedeemBox';
 import { motion } from 'framer-motion';
 import { Shield, CreditCard, HelpCircle, Copy, Check } from 'lucide-react';
 
@@ -147,12 +148,13 @@ export default function PaymentPage() {
           </div>
         </motion.div>
 
-        {/* Right Side: Interactive Payment Card (EmailJS submission) */}
+        {/* Right Side: Gift Card + Interactive Payment Card (EmailJS submission) */}
         <motion.div 
           initial={{ opacity: 0, x: 20 }}
           animate={{ opacity: 1, x: 0 }}
-          className="md:col-span-5"
+          className="md:col-span-5 space-y-6"
         >
+          <GiftCardRedeemBox />
           <PaymentCard />
         </motion.div>
       </div>

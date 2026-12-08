@@ -2,10 +2,11 @@ import React, { useState, useEffect } from 'react';
 import { useUser } from '../hooks/useUser';
 import { useAuth } from '../context/AuthContext';
 import { saveUserProfile, getUserProfile, getLocalUserByEmail, subscribeToPendingPayments, subscribeToFeedbacks, markFeedbackSeen } from '../lib/db';
+import { createAdminGiftCard, GiftCardRecord, PREISSUED_GIFT_CARD_HASHES, subscribeToGiftCards } from '../lib/giftCards';
 import { auth } from '../lib/firebase';
 import emailjs from 'emailjs-com';
 import toast from 'react-hot-toast';
-import { ShieldAlert, Zap, X, Loader2, Gift, Check, Copy, Clipboard, Clock, Mail, Star } from 'lucide-react';
+import { ShieldAlert, Zap, X, Loader2, Gift, Check, Copy, Clipboard, Clock, Mail, Star, Plus } from 'lucide-react';
 
 export default function AdminPanel() {
   const [isOpen, setIsOpen] = useState(false);
@@ -13,7 +14,7 @@ export default function AdminPanel() {
   const { refreshProfile } = useAuth();
   
   // Tab Management
-  const [activeTab, setActiveTab] = useState<'activate' | 'requests' | 'trial' | 'feedback'>('requests');
+  const [activeTab, setActiveTab] = useState<'activate' | 'requests' | 'trial' | 'feedback' | 'giftcards'>('requests');
   
   // Single Activation Inputs
   const [targetUserId, setTargetUserId] = useState('');
@@ -28,6 +29,12 @@ export default function AdminPanel() {
   const [feedbacks, setFeedbacks] = useState<any[]>([]);
   const [feedbacksError, setFeedbacksError] = useState<string | null>(null);
   const [seenLoading, setSeenLoading] = useState<Record<string, boolean>>({});
+
+  // Real-time Gift Cards state
+  const [giftCards, setGiftCards] = useState<GiftCardRecord[]>([]);
+  const [giftCardsError, setGiftCardsError] = useState<string | null>(null);
+  const [creatingGiftCard, setCreatingGiftCard] = useState(false);
+  const [lastCreatedCode, setLastCreatedCode] = useState<string | null>(null);
 
   // Set the current user ID as initial query value for ease of testing
   useEffect(() => {
@@ -83,9 +90,21 @@ export default function AdminPanel() {
       }
     );
 
+    const unsubscribeGiftCards = subscribeToGiftCards(
+      (data) => {
+        setGiftCards(data);
+        setGiftCardsError(null);
+      },
+      (err) => {
+        console.error('Real-time giftCards sub error:', err);
+        setGiftCardsError(err.message || String(err));
+      }
+    );
+
     return () => {
       unsubscribePayments();
       unsubscribeFeedbacks();
+      unsubscribeGiftCards();
     };
   }, [isOpen]);
 
@@ -359,11 +378,31 @@ export default function AdminPanel() {
     }
   };
 
+  const handleCreateGiftCard = async () => {
+    const currentUser = auth.currentUser;
+    if (!currentUser) {
+      toast.error('Админ эрх шаардлагатай.');
+      return;
+    }
+    setCreatingGiftCard(true);
+    try {
+      const { code } = await createAdminGiftCard(currentUser.uid);
+      setLastCreatedCode(code);
+      navigator.clipboard?.writeText(code).catch(() => {});
+      toast.success(`Шинэ код үүсэж хуулагдлаа: ${code}`);
+    } catch (err) {
+      console.error('Create gift card error:', err);
+      toast.error('Бэлгийн карт үүсгэхэд алдаа гарлаа.');
+    } finally {
+      setCreatingGiftCard(false);
+    }
+  };
+
   if (!isOpen) return null;
 
   return (
     <div 
-      className={`fixed bottom-4 right-4 z-[9999] ${(activeTab === 'requests' || activeTab === 'feedback') ? 'max-w-md' : 'max-w-sm'} w-full transition-all duration-300 animate-in fade-in slide-in-from-bottom-5`}
+      className={`fixed bottom-4 right-4 z-[9999] ${(activeTab === 'requests' || activeTab === 'feedback' || activeTab === 'giftcards') ? 'max-w-md' : 'max-w-sm'} w-full transition-all duration-300 animate-in fade-in slide-in-from-bottom-5`}
       id="admin-panel-component"
     >
       <div className="bg-slate-950 text-white border border-slate-800 rounded-3xl p-6 shadow-2xl backdrop-blur-md relative space-y-4">
@@ -425,6 +464,14 @@ export default function AdminPanel() {
                 {feedbacks.filter(f => !f.seen).length}
               </span>
             )}
+          </button>
+          <button
+            onClick={() => setActiveTab('giftcards')}
+            className={`flex-1 pb-2 border-b-2 transition-colors ${
+              activeTab === 'giftcards' ? 'border-amber-500 text-amber-500' : 'border-transparent text-slate-400 hover:text-white'
+            }`}
+          >
+            Карт
           </button>
         </div>
 
@@ -666,6 +713,74 @@ export default function AdminPanel() {
                   );
                 })
               )}
+            </div>
+          )}
+
+          {activeTab === 'giftcards' && (
+            <div className="space-y-3">
+              <div className="flex items-center justify-between bg-slate-900 border border-slate-800 rounded-xl px-3 py-2 text-xs">
+                <span className="text-slate-300 font-bold">
+                  Ашигласан (50 багц):{' '}
+                  <span className="text-amber-400 font-black">
+                    {giftCards.filter((c) => c.used && PREISSUED_GIFT_CARD_HASHES[c.codeHash]).length} / 50
+                  </span>
+                </span>
+                <button
+                  type="button"
+                  onClick={handleCreateGiftCard}
+                  disabled={creatingGiftCard}
+                  className="px-2.5 py-1.5 bg-amber-500 hover:bg-amber-400 text-slate-950 rounded-lg font-bold text-[10px] uppercase flex items-center gap-1 disabled:opacity-50"
+                >
+                  {creatingGiftCard ? <Loader2 className="w-3 h-3 animate-spin" /> : <Plus className="w-3 h-3" />}
+                  <span>Шинэ код</span>
+                </button>
+              </div>
+
+              {lastCreatedCode && (
+                <div className="bg-emerald-950/60 border border-emerald-500/40 rounded-xl p-2.5 flex items-center justify-between text-xs">
+                  <span className="font-mono font-bold text-emerald-300">{lastCreatedCode}</span>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      navigator.clipboard?.writeText(lastCreatedCode);
+                      toast.success('Хуулагдлаа!');
+                    }}
+                    className="text-emerald-300 hover:text-white p-1"
+                  >
+                    <Copy className="w-3.5 h-3.5" />
+                  </button>
+                </div>
+              )}
+
+              {giftCardsError && (
+                <div className="text-[11px] text-red-400 font-mono bg-red-500/10 border border-red-500/20 p-2 rounded-lg">
+                  Алдаа: {giftCardsError}
+                </div>
+              )}
+
+              <div className="space-y-2 max-h-60 overflow-y-auto pr-1">
+                {giftCards.filter((c) => c.used).length === 0 ? (
+                  <div className="text-center py-6 text-slate-500 text-xs">
+                    Одоогоор ашиглагдсан бэлгийн карт алга байна.
+                  </div>
+                ) : (
+                  giftCards
+                    .filter((c) => c.used)
+                    .map((card) => (
+                      <div key={card.codeHash} className="bg-slate-900 border border-slate-800 rounded-xl p-3 flex items-center justify-between text-xs">
+                        <div className="space-y-0.5 min-w-0">
+                          <div className="font-bold text-amber-400">
+                            {card.cardNumber ? `Карт #${card.cardNumber}` : 'Нэмэлт карт'} · 30 хоног
+                          </div>
+                          <div className="text-[11px] text-slate-300 truncate">{card.usedByEmail || card.usedBy}</div>
+                        </div>
+                        <div className="text-[10px] text-slate-400 font-mono shrink-0">
+                          {card.usedAt ? new Date(card.usedAt).toLocaleDateString('mn-MN') : ''}
+                        </div>
+                      </div>
+                    ))
+                )}
+              </div>
             </div>
           )}
         </div>

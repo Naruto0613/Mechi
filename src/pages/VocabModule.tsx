@@ -280,8 +280,8 @@ export default function VocabModule() {
                   
                   <div className="pt-2 space-y-1.5 text-xs text-ink/60 font-bold w-full relative z-20">
                     <div className="flex justify-between">
-                      <span>Нийт ханз:</span>
-                      <span className="text-ink font-black">{totalCount} ханз</span>
+                      <span>Нийт үг:</span>
+                      <span className="text-ink font-black">{totalCount} үг</span>
                     </div>
                     <div className="flex justify-between">
                       <span>Цээжилсэн / Бэлтгэл:</span>
@@ -338,13 +338,13 @@ export default function VocabModule() {
             <span className="text-primary-orange">📖 Ангилал:</span>
             <span className="text-ink font-extrabold">{selectedCategory}</span>
             <span className="text-ink/20">|</span>
-            <span>Нийт: <span className="text-ink font-black">{filteredWords.length} ханз</span></span>
+            <span>Нийт: <span className="text-ink font-black">{filteredWords.length} үг</span></span>
           </div>
           <div className="flex items-center gap-3">
             <span>Одоо суралцаж буй: <span className="text-primary-orange font-black">Үг {index + 1} / {filteredWords.length}</span></span>
             <span className="text-ink/20">|</span>
             <div className="bg-emerald-50 text-emerald-600 px-2 py-0.5 rounded-full text-[10px] uppercase">
-              Ханз №{(filteredWords[index]?.id || '').split('-').pop()}
+              Үг №{(filteredWords[index]?.id || '').split('-').pop()}
             </div>
           </div>
         </div>

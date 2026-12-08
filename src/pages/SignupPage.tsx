@@ -3,7 +3,7 @@ import { useAuth } from '../context/AuthContext';
 import { useUser } from '../hooks/useUser';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useNavigate, Link } from 'react-router-dom';
-import { CreditCard, Lock, Mail, User, Shield, ArrowRight, CheckCircle, RefreshCw, Copy, Check } from 'lucide-react';
+import { CreditCard, Lock, Mail, User, Shield, ArrowRight, CheckCircle, RefreshCw, Copy, Check, Gift } from 'lucide-react';
 import toast from 'react-hot-toast';
 import { sendPaymentEmail } from '../components/PaymentCard';
 import { saveUserProfile } from '../lib/db';
@@ -26,25 +26,26 @@ export default function SignupPage() {
   const { isActive } = useUser();
   const navigate = useNavigate();
 
+  const [step, setStep] = useState<1 | 2>(1);
+  const [loading, setLoading] = useState(false);
+  const [userId, setUserId] = useState('');
+
   // If already logged in, redirect depending on active state to prevent registering again
   useEffect(() => {
-    if (profile) {
+    if (profile && !loading) {
       if (isActive) {
         navigate('/dashboard', { replace: true });
       } else {
         navigate('/payment', { replace: true });
       }
     }
-  }, [profile, isActive, navigate]);
-
-  const [step, setStep] = useState<1 | 2>(1);
-  const [loading, setLoading] = useState(false);
-  const [userId, setUserId] = useState('');
+  }, [profile, isActive, loading, navigate]);
 
   // Registration form states
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [giftCardCode, setGiftCardCode] = useState('');
 
   // Payment states
   const [submitting, setSubmitting] = useState(false);
@@ -77,9 +78,19 @@ export default function SignupPage() {
 
     setLoading(true);
     try {
-      const profileResult = await signup(name, email, password);
-      toast.success('Бүртгэл амжилттай үүслээ! Таны 1 өдрийн үнэгүй туршилтын хугацаа эхэллээ. 🎉');
-      navigate('/dashboard', { replace: true });
+      const result = await signup(name, email, password, giftCardCode);
+      if (giftCardCode.trim()) {
+        if (result.giftCardRedeemed) {
+          toast.success('Бүртгэл үүсэж, 1 сарын Premium эрх идэвхжлээ! 🎁🎉');
+          navigate('/dashboard', { replace: true });
+        } else {
+          toast.error(result.giftCardError || 'Бэлгийн картын код буруу эсвэл ашиглагдсан байна.');
+          navigate('/payment', { replace: true });
+        }
+      } else {
+        toast.success('Бүртгэл амжилттай үүслээ! Таны 1 өдрийн үнэгүй туршилтын хугацаа эхэллээ. 🎉');
+        navigate('/dashboard', { replace: true });
+      }
     } catch (err: any) {
       let msg = err.message || 'Бүртгэлд алдаа гарлаа';
       if (err.code === 'auth/email-already-in-use') {
@@ -178,10 +189,39 @@ export default function SignupPage() {
                 </div>
               </div>
 
+              <div className="space-y-2">
+                <label className="text-xs font-black uppercase tracking-widest text-ink/40 flex items-center justify-between">
+                  <span>Бэлгийн картын код</span>
+                  <span className="text-[10px] font-bold text-primary-orange normal-case tracking-normal">
+                    Байгаа бол оруулна уу (заавал биш)
+                  </span>
+                </label>
+                <div className="relative">
+                  <Gift className="absolute left-5 top-1/2 -translate-y-1/2 w-5 h-5 text-primary-orange/70" />
+                  <input
+                    type="text"
+                    placeholder="MECHI-XXXX-XXXX"
+                    value={giftCardCode}
+                    onChange={(e) => setGiftCardCode(e.target.value.toUpperCase())}
+                    autoComplete="off"
+                    spellCheck={false}
+                    className="w-full pl-14 pr-5 py-4 border border-border-sub rounded-2xl font-mono font-bold text-sm uppercase tracking-wider focus:border-primary-orange focus:outline-none transition-all"
+                  />
+                </div>
+              </div>
+
               <div className="p-4 bg-orange-50 border border-orange-100 rounded-2xl flex items-center gap-3 text-orange-850 text-xs">
-                <div className="text-lg">📢</div>
+                <div className="text-lg">{giftCardCode.trim() ? '🎁' : '📢'}</div>
                 <div className="font-semibold leading-relaxed">
-                  Бүртгүүлээд шууд <b>1 өдрийн үнэгүй туршилтын хандалттайгаар</b> сургалтаа эхлүүлэх боломжтой! Туршилтын хугацаа дуусах үед төлбөрөө төлж сунгана уу.
+                  {giftCardCode.trim() ? (
+                    <>
+                      Бэлгийн карттай бүртгүүлснээр та шууд <b>1 сарын (30 хоног) Premium эрхтэй</b> эхлэх бөгөөд 1 сарын дараа эрх автоматаар дуусна!
+                    </>
+                  ) : (
+                    <>
+                      Бүртгүүлээд шууд <b>1 өдрийн үнэгүй туршилтын хандалттайгаар</b> сургалтаа эхлүүлэх боломжтой! Хэрэв бэлгийн карт байгаа бол дээр кодоо оруулж 1 сар үнэгүй ашиглаарай.
+                    </>
+                  )}
                 </div>
               </div>
 
@@ -190,7 +230,11 @@ export default function SignupPage() {
                 disabled={loading}
                 className="w-full py-5 bg-primary-orange text-white rounded-2xl font-bold text-sm shadow-xl hover:opacity-90 transition-all flex items-center justify-center gap-2"
               >
-                {loading ? 'Бүртгэж байна...' : 'Бүртгүүлээд 1 Өдрийн Туршилт Эхлүүлэх'}
+                {loading
+                  ? 'Бүртгэж байна...'
+                  : giftCardCode.trim()
+                    ? 'Бүртгүүлээд 1 Сарын Эрх Идэвхжүүлэх'
+                    : 'Бүртгүүлээд 1 Өдрийн Туршилт Эхлүүлэх'}
                 <ArrowRight className="w-4 h-4" />
               </button>
             </form>

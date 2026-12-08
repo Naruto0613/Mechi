@@ -9,14 +9,21 @@ import {
 import { auth, db } from '../lib/firebase';
 import { doc, setDoc, getDoc, onSnapshot } from 'firebase/firestore';
 import { getUserProfile, saveUserProfile } from '../lib/db';
+import { normalizeGiftCardCode, redeemGiftCard } from '../lib/giftCards';
 import { UserProfile } from '../types';
 import { Toaster } from 'react-hot-toast';
+
+export interface SignupResult {
+  profile: UserProfile;
+  giftCardRedeemed: boolean;
+  giftCardError?: string;
+}
 
 interface AuthContextType {
   profile: UserProfile | null;
   loading: boolean;
   refreshProfile: () => Promise<void>;
-  signup: (displayName: string, email: string, password: string) => Promise<UserProfile>;
+  signup: (displayName: string, email: string, password: string, giftCardCode?: string) => Promise<SignupResult>;
   login: (email: string, password: string) => Promise<UserProfile>;
   logout: () => Promise<void>;
   forgotPassword: (email: string) => Promise<void>;
@@ -83,8 +90,9 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
                 
                 if (expiryTime && now > expiryTime && profileResult.isPaid) {
                   profileResult.isPaid = false;
+                  profileResult.isActive = false;
                   // Synchronously/Async update Firestore
-                  await saveUserProfile(uid, { isPaid: false });
+                  await saveUserProfile(uid, { isPaid: false, isTrial: false });
                 }
                 
                 try {
@@ -185,7 +193,18 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     }
   };
 
-  const signup = async (displayName: string, email: string, password: string): Promise<UserProfile> => {
+  const signup = async (
+    displayName: string,
+    email: string,
+    password: string,
+    giftCardCode?: string
+  ): Promise<SignupResult> => {
+    const rawGift = giftCardCode?.trim() || '';
+    const normalizedGift = rawGift ? normalizeGiftCardCode(rawGift) : '';
+    if (normalizedGift && !/^MECHI-[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(normalizedGift)) {
+      throw new Error('Бэлгийн картын кодын загвар буруу байна. Жишээ: MECHI-XXXX-XXXX');
+    }
+
     const credentials = await createUserWithEmailAndPassword(auth, email.trim().toLowerCase(), password);
     const user = credentials.user;
     const uid = user.uid;
@@ -230,7 +249,8 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       deviceCheckPassed = false;
     }
 
-    const trialEligible = true;
+    const hasGiftCode = Boolean(normalizedGift);
+    const trialEligible = !hasGiftCode;
     const now = new Date();
     const expiry = new Date(now.getTime() + 24 * 60 * 60 * 1000); // exactly 1 day
 
@@ -238,7 +258,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       uid,
       email: cleanEmail,
       displayName: displayName || "",
-      selectedLevel: 1, // Store level index or default
+      selectedLevel: 1,
       totalXp: 0,
       weeklyXP: 0,
       streak: 0,
@@ -277,11 +297,26 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       initialDoc.expiryDate = null;
       initialDoc.paidUntil = null;
       initialDoc.isTrial = false;
-      initialDoc.trialEligibilityCheckFailed = true;
+      initialDoc.trialEligibilityCheckFailed = false;
     }
 
     // Use setDoc with the user's Firebase UID as the document ID immediately after signup
     await setDoc(doc(db, 'users', uid), initialDoc);
+
+    let giftCardRedeemed = false;
+    let giftCardError: string | undefined;
+
+    if (hasGiftCode) {
+      try {
+        await redeemGiftCard(uid, cleanEmail, normalizedGift);
+        giftCardRedeemed = true;
+      } catch (giftErr: any) {
+        giftCardError =
+          giftErr?.message && !giftErr.message.startsWith('{')
+            ? giftErr.message
+            : 'Бэлгийн картын код буруу эсвэл ашиглагдсан байна.';
+      }
+    }
 
     const userProfile = await getUserProfile(uid);
     if (!userProfile) {
@@ -289,7 +324,11 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     }
 
     setProfile(userProfile);
-    return userProfile;
+    return {
+      profile: userProfile,
+      giftCardRedeemed,
+      giftCardError,
+    };
   };
 
   const login = async (email: string, password: string): Promise<UserProfile> => {

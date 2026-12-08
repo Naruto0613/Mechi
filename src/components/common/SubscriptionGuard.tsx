@@ -1,9 +1,10 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useAuth } from '../../context/AuthContext';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { useUser } from '../../hooks/useUser';
-import { Lock, CreditCard } from 'lucide-react';
+import { CreditCard, Gift } from 'lucide-react';
+import GiftCardRedeemBox from '../GiftCardRedeemBox';
 
 interface SubscriptionGuardProps {
   children: React.ReactNode;
@@ -12,6 +13,7 @@ interface SubscriptionGuardProps {
 export default function SubscriptionGuard({ children }: SubscriptionGuardProps) {
   const { profile } = useAuth();
   const { isActive, expiryDate } = useUser();
+  const [showGiftBox, setShowGiftBox] = useState(false);
 
   // If loading or somehow profile is null
   if (!profile) {
@@ -91,13 +93,26 @@ export default function SubscriptionGuard({ children }: SubscriptionGuardProps) 
             </div>
           )}
 
-          <Link
-            to="/payment"
-            className="w-full py-4 bg-primary-orange text-white rounded-2xl font-bold text-sm shadow-xl flex items-center justify-center gap-2 hover:opacity-95 transition-all outline-none"
-          >
-            <CreditCard className="w-5 h-5" />
-            <span>Төлбөр төлөх</span>
-          </Link>
+          <div className="w-full space-y-3">
+            <Link
+              to="/payment"
+              className="w-full py-4 bg-primary-orange text-white rounded-2xl font-bold text-sm shadow-xl flex items-center justify-center gap-2 hover:opacity-95 transition-all outline-none"
+            >
+              <CreditCard className="w-5 h-5" />
+              <span>Төлбөр төлөх</span>
+            </Link>
+
+            <button
+              type="button"
+              onClick={() => setShowGiftBox((v) => !v)}
+              className="w-full py-3.5 bg-bg-soft hover:bg-orange-50 text-ink border border-border-sub rounded-2xl font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition-all cursor-pointer"
+            >
+              <Gift className="w-4 h-4 text-primary-orange" />
+              <span>{showGiftBox ? 'Хаах' : 'Бэлгийн карттай юу? Код оруулах'}</span>
+            </button>
+          </div>
+
+          {showGiftBox && <GiftCardRedeemBox compact />}
         </motion.div>
       </div>
     );
