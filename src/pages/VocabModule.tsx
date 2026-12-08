@@ -2,10 +2,11 @@ import { useState, useEffect, useMemo, FormEvent } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import vocabData from '../data/hsk.json';
-import { Volume2, ChevronLeft, ChevronRight, Heart, RotateCcw, Book, Brain, PenTool } from 'lucide-react';
+import { Volume2, ChevronLeft, ChevronRight, Heart, RotateCcw, Book, Brain, PenTool, BookOpen } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { VocabWord, WordMastery } from '../types';
 import { updateWordMastery, updateStudyStreak, updateHSKProgress, getWordMastery, getVocabPosition, saveVocabPosition } from '../lib/db';
+import { getWordExamples } from '../lib/dictionary';
 import toast from 'react-hot-toast';
 import StrokeOrderModal from '../components/character/StrokeOrderModal';
 
@@ -485,7 +486,7 @@ export default function VocabModule() {
                     <p className="text-xl sm:text-3xl font-bold text-primary-orange">{filteredWords[index].pinyin}</p>
                   </>
                 ) : (
-                  <div className="space-y-4 sm:space-y-6">
+                  <div className="space-y-3 sm:space-y-4 max-w-xl mx-auto w-full px-2">
                     <h3 className={`font-black text-[#F97316] ${
                       filteredWords[index].character.length === 1
                         ? 'text-4xl sm:text-6xl'
@@ -495,7 +496,60 @@ export default function VocabModule() {
                     }`}>
                       {filteredWords[index].character}
                     </h3>
-                    <h2 className="text-2xl sm:text-5xl font-black text-ink leading-tight">{filteredWords[index].translation}</h2>
+                    <h2 className="text-xl sm:text-3xl font-black text-ink leading-tight">
+                      {filteredWords[index].translation}
+                    </h2>
+
+                    {/* Example sentence with Mongolian explanation */}
+                    {(() => {
+                      const cur = filteredWords[index];
+                      const examples = cur ? getWordExamples(cur.character, cur.pinyin, cur.translation) : [];
+                      if (!examples || examples.length === 0) return null;
+                      return (
+                        <div 
+                          className="mt-2 text-left space-y-2 w-full"
+                          onClick={(e) => e.stopPropagation()}
+                        >
+                          <div className="flex items-center justify-between text-[11px] font-black text-primary-orange uppercase tracking-wider px-1">
+                            <span className="flex items-center gap-1">
+                              <BookOpen className="w-3.5 h-3.5" />
+                              Жишээ хэрэглээ ({Math.min(examples.length, 2)}):
+                            </span>
+                          </div>
+
+                          <div className="space-y-2 max-h-52 overflow-y-auto pr-1">
+                            {examples.slice(0, 2).map((ex, exIdx) => (
+                              <div
+                                key={exIdx}
+                                className="p-2.5 sm:p-3 bg-orange-50/80 rounded-2xl border border-orange-200/70 space-y-1 shadow-2xs"
+                              >
+                                <div className="flex items-start justify-between gap-2">
+                                  <span className="text-sm sm:text-base font-bold text-ink font-serif leading-snug">
+                                    {ex.chinese}
+                                  </span>
+                                  <button
+                                    onClick={(e) => {
+                                      e.stopPropagation();
+                                      playAudio(ex.chinese);
+                                    }}
+                                    className="p-1 hover:bg-orange-200/60 rounded-lg text-primary-orange transition-colors shrink-0"
+                                    title="Өгүүлбэр сонсох"
+                                  >
+                                    <Volume2 className="w-3.5 h-3.5" />
+                                  </button>
+                                </div>
+                                <div className="text-xs font-semibold text-primary-orange">
+                                  {ex.pinyin}
+                                </div>
+                                <div className="text-xs sm:text-sm text-ink/80 font-medium leading-relaxed bg-white/70 p-1.5 rounded-xl border border-orange-100/60">
+                                  🇲🇳 {ex.mongolian}
+                                </div>
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      );
+                    })()}
                   </div>
                 )}
               </motion.div>

@@ -7,6 +7,3 @@ coverage/
 .env*
 !.env.example
 serviceAccountKey.json
-
-.vercel
-.env*

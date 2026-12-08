@@ -1,5 +1,8 @@
 import rawHskData from '../data/hsk.json';
 import { HSKLevel, DictionaryWord, DictionaryCharacter } from '../types';
+import { getCharacterExamples, getWordExamples } from './examples';
+
+export { getCharacterExamples, getWordExamples };
 
 let cachedWords: DictionaryWord[] | null = null;
 let cachedCharacters: DictionaryCharacter[] | null = null;
@@ -143,12 +146,26 @@ export function getAllCharacters(): DictionaryCharacter[] {
 
 export function getWordDetail(hanzi: string): DictionaryWord | null {
   initDictionary();
-  return wordMap?.get(hanzi) || null;
+  const word = wordMap?.get(hanzi);
+  if (word) {
+    if (!word.examples) {
+      word.examples = getWordExamples(word.hanzi, word.pinyin, word.mongolian);
+    }
+    return word;
+  }
+  return null;
 }
 
 export function getCharacterDetail(char: string): DictionaryCharacter | null {
   initDictionary();
-  return charMap?.get(char) || null;
+  const character = charMap?.get(char);
+  if (character) {
+    if (!character.examples) {
+      character.examples = getCharacterExamples(character.char, character.words[0]);
+    }
+    return character;
+  }
+  return null;
 }
 
 // Search function

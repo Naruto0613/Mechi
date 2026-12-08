@@ -1,0 +1,4238 @@
+{
+  "儿": [
+    {
+      "chinese": "请问洗手间在哪儿？",
+      "pinyin": "Qǐngwèn xǐshǒujiān zài nǎr?",
+      "mongolian": "Уучлаарай, угаалгын өрөө хаана байдаг вэ?"
+    },
+    {
+      "chinese": "我们去那儿坐一会儿吧。",
+      "pinyin": "Wǒmen qù nàr zuò yíhuìr ba.",
+      "mongolian": "Бүгдээрээ тийшээ очиж жаахан сууцгаая."
+    }
+  ],
+  "八": [
+    {
+      "chinese": "早上八点我准时到公司。",
+      "pinyin": "Zǎoshang bā diǎn wǒ zhǔnshí dào gōngsī.",
+      "mongolian": "Өглөө 8 цагт би ажил дээрээ яг цагтаа очдог."
+    },
+    {
+      "chinese": "一共八块钱，请扫码付款。",
+      "pinyin": "Yígòng bā kuài qián, qǐng sǎomǎ fùkuǎn.",
+      "mongolian": "Нийт 8 юань боллоо, QR код уншуулж төлнө үү."
+    }
+  ],
+  "第": [
+    {
+      "chinese": "这是我第一次坐高铁。",
+      "pinyin": "Zhè shì wǒ dì yī cì zuò gāotiě.",
+      "mongolian": "Энэ бол миний анх удаа хурдны галт тэргэнд сууж байгаа маань."
+    },
+    {
+      "chinese": "请看课本第十页的生词。",
+      "pinyin": "Qǐng kàn kèběn dì shí yè de shēngcí.",
+      "mongolian": "Сурах бичгийн 10-р хуудасны шинэ үгсийг хараарай."
+    }
+  ],
+  "二": [
+    {
+      "chinese": "星期二下午我有中文课。",
+      "pinyin": "Xīngqī'èr xiàwǔ wǒ yǒu Zhōngwén kè.",
+      "mongolian": "Мягмар гарагийн үдээс хойш би хятад хэлний хичээлтэй."
+    },
+    {
+      "chinese": "电梯在二楼停了一下。",
+      "pinyin": "Diàntī zài èr lóu tíng le yíxià.",
+      "mongolian": "Цахилгаан шат 2-р давхарт түр зогслоо."
+    }
+  ],
+  "零": [
+    {
+      "chinese": "今天气温降到了零下十度。",
+      "pinyin": "Jīntiān qìwēn jiàng dào le língxià shí dù.",
+      "mongolian": "Өнөөдөр агаарын хэм хасах арван градус болж буурлаа."
+    },
+    {
+      "chinese": "我的手机号尾数是零五。",
+      "pinyin": "Wǒ de shǒujī hào wěishù shì líng wǔ.",
+      "mongolian": "Миний утасны дугаарын сүүлийн цифр нь тэг тав."
+    }
+  ],
+  "七": [
+    {
+      "chinese": "她每天晚上七点看新闻。",
+      "pinyin": "Tā měitiān wǎnshang qī diǎn kàn xīnwén.",
+      "mongolian": "Тэр орой бүр 7 цагт мэдээ үздэг."
+    },
+    {
+      "chinese": "一个星期有七天。",
+      "pinyin": "Yí ge xīngqī yǒu qī tiān.",
+      "mongolian": "Нэг долоо хоногт долоон өдөр байдаг."
+    }
+  ],
+  "五": [
+    {
+      "chinese": "我五点半下班回家。",
+      "pinyin": "Wǒ wǔ diǎn bàn xiàbān huí jiā.",
+      "mongolian": "Би 5:30-д ажлаа тараад гэртээ харьдаг."
+    },
+    {
+      "chinese": "桌子上放着五个苹果。",
+      "pinyin": "Zhuōzi shang fàngzhe wǔ ge píngguǒ.",
+      "mongolian": "Ширээн дээр таван алим тавиастай байна."
+    }
+  ],
+  "元": [
+    {
+      "chinese": "这碗牛肉面只要二十元。",
+      "pinyin": "Zhè wǎn niúròumiàn zhǐ yào èrshí yuán.",
+      "mongolian": "Энэ аяга үхрийн махтай гоймон ердөө 20 юанийн үнэтэй."
+    },
+    {
+      "chinese": "这张门票是一百元人民币。",
+      "pinyin": "Zhè zhāng ménpiào shì yìbǎi yuán Rénmínbì.",
+      "mongolian": "Энэ тасалбар 100 юанийн үнэтэй."
+    }
+  ],
+  "唱": [
+    {
+      "chinese": "周末我们一起去唱KTV吧。",
+      "pinyin": "Zhōumò wǒmen yìqǐ qù chàng KTV ba.",
+      "mongolian": "Амралтын өдрөөр хамтдаа караокед дуулцгаая."
+    },
+    {
+      "chinese": "妹妹很喜欢唱中文歌。",
+      "pinyin": "Mèimei hěn xǐhuan chàng Zhōngwén gē.",
+      "mongolian": "Эмэгтэй дүү маань хятад дуу дуулах их дуртай."
+    }
+  ],
+  "穿": [
+    {
+      "chinese": "明天降温，记得多穿点儿衣服。",
+      "pinyin": "Míngtiān jiàngwēn, jìde duō chuān diǎnr yīfu.",
+      "mongolian": "Маргааш сэрүүснэ шүү, дулаан хувцаслахаа бүү мартаарай."
+    },
+    {
+      "chinese": "她今天穿了一条红色的裙子。",
+      "pinyin": "Tā jīntiān chuān le yì tiáo hóngsè de qúnzi.",
+      "mongolian": "Тэр өнөөдөр улаан өнгийн юбка өмссөн байна."
+    }
+  ],
+  "卖": [
+    {
+      "chinese": "楼下的超市也卖新鲜面包。",
+      "pinyin": "Lóuxià de chāoshì yě mài xīnxiān miànbāo.",
+      "mongolian": "Доод давхрын супермаркет шинэхэн талх бас зардаг."
+    },
+    {
+      "chinese": "请问这件外套怎么卖？",
+      "pinyin": "Qǐngwèn zhè jiàn wàitào zěnme mài?",
+      "mongolian": "Уучлаарай, энэ гадуур хүрэм хэдээр зарагдаж байгаа вэ?"
+    }
+  ],
+  "课": [
+    {
+      "chinese": "今天上午我们有两节口语课。",
+      "pinyin": "Jīntiān shàngwǔ wǒmen yǒu liǎng jié kǒuyǔ kè.",
+      "mongolian": "Өнөөдөр өглөө бид хоёр цагийн ярианы хичээлтэй."
+    },
+    {
+      "chinese": "下课以后我们去食堂吃饭。",
+      "pinyin": "Xiàkè yǐhòu wǒmen qù shítáng chīfàn.",
+      "mongolian": "Хичээл тарсны дараа цайны газар орж хоол идье."
+    }
+  ],
+  "睡": [
+    {
+      "chinese": "昨晚我睡得很香。",
+      "pinyin": "Zuówǎn wǒ shuì de hěn xiāng.",
+      "mongolian": "Өчигдөр шөнө би их сайхан бөх унтлаа."
+    },
+    {
+      "chinese": "太晚了，快去睡觉吧。",
+      "pinyin": "Tài wǎn le, kuài qù shuìjiào ba.",
+      "mongolian": "Хэт оройтлоо, хурдан орондоо орж унт."
+    }
+  ],
+  "找": [
+    {
+      "chinese": "我在找我的钥匙，你看见了吗？",
+      "pinyin": "Wǒ zài zhǎo wǒ de yàoshi, nǐ kànjiàn le ma?",
+      "mongolian": "Би түлхүүрээ хайж байна, чи харсан уу?"
+    },
+    {
+      "chinese": "您找王经理吗？请跟我来。",
+      "pinyin": "Nín zhǎo Wáng jīnglǐ ma? Qǐng gēn wǒ lái.",
+      "mongolian": "Та Ван менежертэй уулзах гэж байна уу? Намайг дагаад яваарай."
+    }
+  ],
+  "男": [
+    {
+      "chinese": "那位穿黑西装的男士是谁？",
+      "pinyin": "Nà wèi chuān hēi xīzhuāng de nánshì shì shéi?",
+      "mongolian": "Тэр хар хослол өмссөн эрэгтэй хэн бэ?"
+    },
+    {
+      "chinese": "我们班有十个男生。",
+      "pinyin": "Wǒmen bān yǒu shí ge nánshēng.",
+      "mongolian": "Манай ангид арван эрэгтэй оюутан бий."
+    }
+  ],
+  "女": [
+    {
+      "chinese": "她的女儿今年上小学了。",
+      "pinyin": "Tā de nǚ'ér jīnnián shàng xiǎoxué le.",
+      "mongolian": "Түүний охин энэ жил бага сургуульд орсон."
+    },
+    {
+      "chinese": "这位女士是我们的新同事。",
+      "pinyin": "Zhè wèi nǚshì shì wǒmen de xīn tóngshì.",
+      "mongolian": "Энэ эмэгтэй бол манай шинэ хамт ажиллагч."
+    }
+  ],
+  "钟": [
+    {
+      "chinese": "地铁还有三分钟就到了。",
+      "pinyin": "Dìtiě hái yǒu sān fēnzhōng jiù dào le.",
+      "mongolian": "Метро ирэхэд гуравхан минут үлдлээ."
+    },
+    {
+      "chinese": "我每天早上七点钟出门。",
+      "pinyin": "Wǒ měitiān zǎoshang qī diǎnzhōng chūmén.",
+      "mongolian": "Би өглөө бүр яг 7 цагт гэрээсээ гардаг."
+    }
+  ],
+  "星": [
+    {
+      "chinese": "星期六我们去爬山好吗？",
+      "pinyin": "Xīngqīliù wǒmen qù páshān hǎo ma?",
+      "mongolian": "Бямба гарагт бүгдээрээ ууланд авирах уу?"
+    },
+    {
+      "chinese": "今晚天空的星星真亮。",
+      "pinyin": "Jīnwǎn tiānkōng de xīngxing zhēn liàng.",
+      "mongolian": "Өнөө орой тэнгэрийн одод үнэхээр тод гялалзаж байна."
+    }
+  ],
+  "早": [
+    {
+      "chinese": "早上好，昨晚休息得好吗？",
+      "pinyin": "Zǎoshang hǎo, zuówǎn xiūxi de hǎo ma?",
+      "mongolian": "Өглөөний мэнд, өнгөрсөн шөнө сайн амарсан уу?"
+    },
+    {
+      "chinese": "明天要赶飞机，得早点起床。",
+      "pinyin": "Míngtiān yào gǎn fēijī, děi zǎodiǎn qǐchuáng.",
+      "mongolian": "Маргааш онгоцонд амжих тул эртхэн босох хэрэгтэй."
+    }
+  ],
+  "弟": [
+    {
+      "chinese": "我弟弟比我高半个头。",
+      "pinyin": "Wǒ dìdi bǐ wǒ gāo bàn ge tóu.",
+      "mongolian": "Миний эрэгтэй дүү надаас хагас толгой өндөр."
+    },
+    {
+      "chinese": "弟弟下个月要参加篮球比赛。",
+      "pinyin": "Dìdi xià ge yuè yào cānjiā lánqiú bǐsài.",
+      "mongolian": "Дүү маань ирэх сард сагсан бөмбөгийн тэмцээнд оролцоно."
+    }
+  ],
+  "店": [
+    {
+      "chinese": "拐角处新开了一家咖啡店。",
+      "pinyin": "Guǎijiǎo chù xīn kāi le yì jiā kāfēidiàn.",
+      "mongolian": "Булангийн тэнд шинэ кофе шоп нээгдсэн байна."
+    },
+    {
+      "chinese": "这家书店晚上九点关门。",
+      "pinyin": "Zhè jiā shūdiàn wǎnshang jiǔ diǎn guānmén.",
+      "mongolian": "Энэ номын дэлгүүр орой 9 цагт хаадаг."
+    }
+  ],
+  "房": [
+    {
+      "chinese": "我的房间朝南，阳光很充足。",
+      "pinyin": "Wǒ de fángjiān cháo nán, yángguāng hěn chōngzú.",
+      "mongolian": "Миний өрөө урагшаа харсан тул нарны гэрэл хангалттай тусдаг."
+    },
+    {
+      "chinese": "我们在市中心租了一套房子。",
+      "pinyin": "Wǒmen zài shì zhōngxīn zū le yí tào fángzi.",
+      "mongolian": "Бид хотын төвд нэг байр түрээсэлсэн."
+    }
+  ],
+  "哥": [
+    {
+      "chinese": "我哥哥在北京一家医院当医生。",
+      "pinyin": "Wǒ gēge zài Běijīng yì jiā yīyuàn dāng yīshēng.",
+      "mongolian": "Миний ах Бээжингийн нэг эмнэлэгт эмчээр ажилладаг."
+    },
+    {
+      "chinese": "哥哥开车来车站接我了。",
+      "pinyin": "Gēge kāichē lái chēzhàn jiē wǒ le.",
+      "mongolian": "Ах маань машинаар буудал дээр намайг тосож ирсэн."
+    }
+  ],
+  "姐": [
+    {
+      "chinese": "姐姐亲手给我织了一条围巾。",
+      "pinyin": "Jiějie qīnshǒu gěi wǒ zhī le yì tiáo wéijīn.",
+      "mongolian": "Эгч маань надад өөрийн гараар ороолт нэхэж өгсөн."
+    },
+    {
+      "chinese": "请问李小姐在办公室吗？",
+      "pinyin": "Qǐngwèn Lǐ xiǎojiě zài bàngōngshì ma?",
+      "mongolian": "Уучлаарай, Ли хатагтай оффис дээрээ байна уу?"
+    }
+  ],
+  "妹": [
+    {
+      "chinese": "我妹妹今年刚考上大学。",
+      "pinyin": "Wǒ mèimei jīnnián gāng kǎoshàng dàxué.",
+      "mongolian": "Миний эмэгтэй дүү энэ жил дөнгөж их сургуульд тэнцсэн."
+    },
+    {
+      "chinese": "下班后我顺便去接妹妹。",
+      "pinyin": "Xiàbān hòu wǒ shùnbiàn qù jiē mèimei.",
+      "mongolian": "Ажлаа тараад би дүүгээ замдаа авчихна."
+    }
+  ],
+  "牛": [
+    {
+      "chinese": "草原上有很多牛和羊。",
+      "pinyin": "Cǎoyuán shang yǒu hěn duō niú hé yáng.",
+      "mongolian": "Тал нутагт маш олон үхэр, хонь бэлчиж байна."
+    },
+    {
+      "chinese": "晚上煮点牛肉汤喝吧。",
+      "pinyin": "Wǎnshang zhǔ diǎn niúròutāng hē ba.",
+      "mongolian": "Оройдоо үхрийн махтай шөл чанаж ууцгаая."
+    }
+  ],
+  "奶": [
+    {
+      "chinese": "我每天早餐都会喝一杯热牛奶。",
+      "pinyin": "Wǒ měitiān zǎocān dōu huì hē yì bēi rè niúnǎi.",
+      "mongolian": "Би өглөө бүр цайндаа нэг аяга бүлээн сүү уудаг."
+    },
+    {
+      "chinese": "周末我要回老家看望奶奶。",
+      "pinyin": "Zhōumò wǒ yào huí lǎojiā kànwàng nǎinai.",
+      "mongolian": "Амралтын өдрөөр би нутаг руугаа буцаж эмээгээ эргэнэ."
+    }
+  ],
+  "士": [
+    {
+      "chinese": "女士们、先生们，欢迎光临！",
+      "pinyin": "Nǚshìmen, xiānshengmen, huānyíng guānglín!",
+      "mongolian": "Эрхэмсэг хатагтай ноёд оо, тавтай морилно уу!"
+    },
+    {
+      "chinese": "这位护士对病人非常耐心。",
+      "pinyin": "Zhè wèi hùshi duì bìngrén fēicháng nàixīn.",
+      "mongolian": "Энэ сувилагч өвчтөнүүдтэй маш тэвчээртэй харьцдаг."
+    }
+  ],
+  "雪": [
+    {
+      "chinese": "外面下大雪了，路面很滑。",
+      "pinyin": "Wàimiàn xià dàxuě le, lùmiàn hěn huá.",
+      "mongolian": "Гадаа их цас орж, зам их халтиргаатай болсон байна."
+    },
+    {
+      "chinese": "孩子们在雪地里堆雪人。",
+      "pinyin": "Háizimen zài xuědì lǐ duī xuěrén.",
+      "mongolian": "Хүүхдүүд цасан дээр цасан хүн хийж тоглож байна."
+    }
+  ],
+  "椅": [
+    {
+      "chinese": "请把这把空椅子搬过来。",
+      "pinyin": "Qǐng bǎ zhè bǎ kōng yǐzi bān guòlái.",
+      "mongolian": "Энэ хоосон сандлыг нааш нь зөөгөөд тавиач."
+    },
+    {
+      "chinese": "这张木头椅子坐着很稳。",
+      "pinyin": "Zhè zhāng mùtou yǐzi zuòzhe hěn wěn.",
+      "mongolian": "Энэ модон сандал суухад их бат бөх юм."
+    }
+  ],
+  "文": [
+    {
+      "chinese": "他能用中文流利地写邮件。",
+      "pinyin": "Tā néng yòng Zhōngwén liúlì de xiě yóujiàn.",
+      "mongolian": "Тэр хятад хэлээр имэйл чөлөөтэй бичиж чаддаг."
+    },
+    {
+      "chinese": "这篇文章写得通俗易懂。",
+      "pinyin": "Zhè piān wénzhāng xiě de tōngsú yìdǒng.",
+      "mongolian": "Энэ өгүүллийг ойлгоход их энгийн хялбар бичжээ."
+    }
+  ],
+  "笔": [
+    {
+      "chinese": "借我用一下你的黑笔好吗？",
+      "pinyin": "Jiè wǒ yòng yíxià nǐ de hēi bǐ hǎo ma?",
+      "mongolian": "Хар балаа надад түр хэрэглүүлээч?"
+    },
+    {
+      "chinese": "我买了一盒彩色水彩笔。",
+      "pinyin": "Wǒ mǎi le yì hé cǎisè shuǐcǎibǐ.",
+      "mongolian": "Би нэг хайрцаг өнгийн усан будагны харандаа авсан."
+    }
+  ],
+  "客": [
+    {
+      "chinese": "今天家里有客人要来吃晚饭。",
+      "pinyin": "Jīntiān jiālǐ yǒu kèrén yào lái chī wǎnfàn.",
+      "mongolian": "Өнөөдөр манайд зочид ирж оройн хоол иднэ."
+    },
+    {
+      "chinese": "太客气了，快请进屋坐。",
+      "pinyin": "Tài kèqi le, kuài qǐng jìn wū zuò.",
+      "mongolian": "Битгий санаа зов оо, хурдан орж тухал."
+    }
+  ],
+  "系": [
+    {
+      "chinese": "如果找不到路，随时联系我。",
+      "pinyin": "Rúguǒ zhǎo bu dào lù, suíshí liánxì wǒ.",
+      "mongolian": "Хэрэв замаа олохгүй бол над руу хэзээ ч хамаагүй холбогдоорой."
+    },
+    {
+      "chinese": "坐好后请系好安全带。",
+      "pinyin": "Zuòhǎo hòu qǐng jì hǎo ānquándài.",
+      "mongolian": "Суусныхаа дараа суудлын бүсээ чанга бүслээрэй."
+    }
+  ],
+  "谢": [
+    {
+      "chinese": "谢谢你今天帮我这么多忙！",
+      "pinyin": "Xièxie nǐ jīntiān bāng wǒ zhème duō máng!",
+      "mongolian": "Өнөөдөр надад ийм их тусалсанд маш их баярлалаа!"
+    },
+    {
+      "chinese": "我要当面向她表示感谢。",
+      "pinyin": "Wǒ yào dāngmiàn xiàng tā biǎoshì gǎnxiè.",
+      "mongolian": "Би түүнд нүүр тулж талархлаа илэрхийлэхийг хүсэж байна."
+    }
+  ],
+  "包": [
+    {
+      "chinese": "这家早餐店的肉包子特别香。",
+      "pinyin": "Zhè jiā zǎocāndiàn de ròu bāozi tèbié xiāng.",
+      "mongolian": "Энэ өглөөний цайны газрын махтай бууз онцгой сайхан үнэртэй."
+    },
+    {
+      "chinese": "出门别忘了背上你的书包。",
+      "pinyin": "Chūmén bié wàng le bēishàng nǐ de shūbāo.",
+      "mongolian": "Гэрээс гарахдаа цүнхээ үүрэхээ мартуузай."
+    }
+  ],
+  "号": [
+    {
+      "chinese": "请问您的手机号码是多少？",
+      "pinyin": "Qǐngwèn nín de shǒujī hàomǎ shì duōshao?",
+      "mongolian": "Уучлаарай, таны гар утасны дугаар хэд вэ?"
+    },
+    {
+      "chinese": "五月一号我们放三天假。",
+      "pinyin": "Wǔ yuè yī hào wǒmen fàng sān tiān jià.",
+      "mongolian": "Тавдугаар сарын нэгэнд бид гурван өдөр амарна."
+    }
+  ],
+  "鸡": [
+    {
+      "chinese": "冰箱里还有五个鸡蛋。",
+      "pinyin": "Bīngxiāng lǐ hái yǒu wǔ ge jīdàn.",
+      "mongolian": "Хөргөгчинд таван өндөг үлдсэн байна."
+    },
+    {
+      "chinese": "奶奶在院子里养了几只鸡。",
+      "pinyin": "Nǎinai zài yuànzi lǐ yǎng le jǐ zhī jī.",
+      "mongolian": "Эмээ хашаандаа хэдэн тахиа тэжээдэг."
+    }
+  ],
+  "蛋": [
+    {
+      "chinese": "明天我过生日，买个大蛋糕吧。",
+      "pinyin": "Míngtiān wǒ guò shēngrì, mǎi ge dà dàngāo ba.",
+      "mongolian": "Маргааш миний төрсөн өдөр болохоор том бялуу авъя."
+    },
+    {
+      "chinese": "早上吃一个煮鸡蛋很有营养。",
+      "pinyin": "Zǎoshang chī yí ge zhǔ jīdàn hěn yǒu yíngyǎng.",
+      "mongolian": "Өглөө нэг чанасан өндөг идэх нь их шим тэжээлтэй."
+    }
+  ],
+  "喂": [
+    {
+      "chinese": "喂，请问是张先生吗？",
+      "pinyin": "Wèi, qǐngwèn shì Zhāng xiānsheng ma?",
+      "mongolian": "Байна уу, Жан ноёнтон мөн үү?"
+    },
+    {
+      "chinese": "她每天早上都会喂楼下的小猫。",
+      "pinyin": "Tā měitiān zǎoshang dōu huì wèi lóuxià de xiǎomāo.",
+      "mongolian": "Тэр өглөө бүр орцны доорх муужгайг хооллодог."
+    }
+  ],
+  "干": [
+    {
+      "chinese": "周日你打算干什么？",
+      "pinyin": "Zhōurì nǐ dǎsuàn gàn shénme?",
+      "mongolian": "Ням гарагт чи юу хийхээр төлөвлөж байна вэ?"
+    },
+    {
+      "chinese": "把桌子擦干净再吃饭吧。",
+      "pinyin": "Bǎ zhuōzi cā gānjìng zài chīfàn ba.",
+      "mongolian": "Ширээгээ цэвэрхэн арчаад дараа нь хоолоо идье."
+    }
+  ],
+  "记": [
+    {
+      "chinese": "我记不太清他的名字了。",
+      "pinyin": "Wǒ jì bu tài qīng tā de míngzi le.",
+      "mongolian": "Би түүний нэрийг нэг их сайн санахгүй байна."
+    },
+    {
+      "chinese": "出门记得带伞，好像要下雨。",
+      "pinyin": "Chūmén jìde dài sǎn, hǎoxiàng yào xiàyǔ.",
+      "mongolian": "Гарахдаа шүхрээ авахаа бүү мартаарай, бороо орох шинжтэй байна."
+    }
+  ],
+  "教": [
+    {
+      "chinese": "王老师在二号教学楼上课。",
+      "pinyin": "Wáng lǎoshī zài èr hào jiàoxuélóu shàngkè.",
+      "mongolian": "Ван багш 2-р хичээлийн байранд хичээл ордог."
+    },
+    {
+      "chinese": "有空教我几句简单的蒙古语吧。",
+      "pinyin": "Yǒu kòng jiāo wǒ jǐ jù jiǎndān de Měnggǔyǔ ba.",
+      "mongolian": "Зав гарвал надад хэдэн энгийн монгол өгүүлбэр заагаад өгөөч."
+    }
+  ],
+  "楼": [
+    {
+      "chinese": "我的办公室在五楼左侧。",
+      "pinyin": "Wǒ de bàngōngshì zài wǔ lóu zuǒcè.",
+      "mongolian": "Миний ажлын өрөө тавдугаар давхрын зүүн талд байдаг."
+    },
+    {
+      "chinese": "下楼的时候请注意台阶。",
+      "pinyin": "Xià lóu de shíhou qǐng zhùyì táijiē.",
+      "mongolian": "Шатнаас буухдаа гишгүүрээ анхаараарай."
+    }
+  ],
+  "南": [
+    {
+      "chinese": "南边的冬天比北方暖和得多。",
+      "pinyin": "Nánbian de dōngtiān bǐ běifāng nuǎnhuo de duō.",
+      "mongolian": "Өмнөд нутгийн өвөл хойд нутгийг бодвол хамаагүй дулаан."
+    },
+    {
+      "chinese": "从路口往南走两百米就是超市。",
+      "pinyin": "Cóng lùkǒu wǎng nán zǒu liǎngbǎi mǐ jiù shì chāoshì.",
+      "mongolian": "Уулзвараас урагшаа 200 метр алхахад супермаркет бий."
+    }
+  ],
+  "段": [
+    {
+      "chinese": "这段时间我一直在准备考试。",
+      "pinyin": "Zhè duàn shíjiān wǒ yìzhí zài zhǔnbèi kǎoshì.",
+      "mongolian": "Энэ хугацаанд би шалгалтандаа тасралтгүй бэлдэж байгаа."
+    },
+    {
+      "chinese": "请把这一段话大声读出来。",
+      "pinyin": "Qǐng bǎ zhè yí duàn huà dàshēng dú chūlái.",
+      "mongolian": "Энэ хэсэг өгүүлбэрийг чангаар уншаад үзнэ үү."
+    }
+  ],
+  "懂": [
+    {
+      "chinese": "不好意思，刚才那句话我没听懂。",
+      "pinyin": "Bù hǎoyìsi, gāngcái nà jù huà wǒ méi tīngdǒng.",
+      "mongolian": "Уучлаарай, саяын өгүүлбэрийг би сайн ойлгосонгүй."
+    },
+    {
+      "chinese": "多听几次你就能看懂字幕了。",
+      "pinyin": "Duō tīng jǐ cì nǐ jiù néng kàndǒng zìmù le.",
+      "mongolian": "Хэд дахин сонсвол чи хадмал орчуулгыг нь ойлгодог болно."
+    }
+  ],
+  "介": [
+    {
+      "chinese": "请先简单介绍一下你自己吧。",
+      "pinyin": "Qǐng xiān jiǎndān jièshào yíxià nǐ zìjǐ ba.",
+      "mongolian": "Эхлээд өөрийгөө товч танилцуулна уу."
+    },
+    {
+      "chinese": "我给你介绍一位新朋友。",
+      "pinyin": "Wǒ gěi nǐ jièshào yí wèi xīn péngyou.",
+      "mongolian": "Би чамд нэг шинэ найзаа танилцуулъя."
+    }
+  ],
+  "绍": [
+    {
+      "chinese": "这份产品说明书介绍得很清楚。",
+      "pinyin": "Zhè fèn chǎnpǐn shuōmíngshū jièshào de hěn qīngchu.",
+      "mongolian": "Энэ бүтээгдэхүүний гарын авлага дээр маш тодорхой тайлбарласан байна."
+    },
+    {
+      "chinese": "谢谢你介绍这么好的工作机会。",
+      "pinyin": "Xièxie nǐ jièshào zhème hǎo de gōngzuò jīhuì.",
+      "mongolian": "Ийм сайхан ажлын боломж санал болгосонд баярлалаа."
+    }
+  ],
+  "拿": [
+    {
+      "chinese": "进来的时候顺手帮我拿瓶水。",
+      "pinyin": "Jìnlái de shíhou shùnshǒu bāng wǒ ná píng shuǐ.",
+      "mongolian": "Орж ирэхдээ надад замдаа нэг сав ус аваад ирээрэй."
+    },
+    {
+      "chinese": "他手里拿着一束鲜花。",
+      "pinyin": "Tā shǒulǐ názhe yí shù xiānhuā.",
+      "mongolian": "Тэр гартаа нэг баглаа цэцэг барьсан байна."
+    }
+  ],
+  "疼": [
+    {
+      "chinese": "我今天早上起来嗓子有点疼。",
+      "pinyin": "Wǒ jīntiān zǎoshang qǐlái sǎngzi yǒudiǎn téng.",
+      "mongolian": "Өнөөдөр өглөө босоход миний хоолой жаахан өвдөж байлаа."
+    },
+    {
+      "chinese": "走了一天路，两条腿都酸疼了。",
+      "pinyin": "Zǒu le yì tiān lù, liǎng tiáo tuǐ dōu suānténg le.",
+      "mongolian": "Бүтэн өдөр алхаад хоёр хөл чилж өвдөж байна."
+    }
+  ],
+  "跳": [
+    {
+      "chinese": "她从小就喜欢跳民族舞。",
+      "pinyin": "Tā cóngxiǎo jiù xǐhuan tiào mínzúwǔ.",
+      "mongolian": "Тэр багаасаа л ардын бүжиг бүжиглэх дуртай байсан."
+    },
+    {
+      "chinese": "小猫轻轻一跳就上了沙发。",
+      "pinyin": "Xiǎomāo qīngqīng yí tiào jiù shàng le shāfā.",
+      "mongolian": "Жижиг муур зөөлөн үсрээд л буйдан дээр гарчихлаа."
+    }
+  ],
+  "舞": [
+    {
+      "chinese": "广场上有很多阿姨在跳广场舞。",
+      "pinyin": "Guǎngchǎng shang yǒu hěn duō āyí zài tiào guǎngchǎngwǔ.",
+      "mongolian": "Талбай дээр олон эгч нар нийтийн бүжиг хийж байна."
+    },
+    {
+      "chinese": "这场舞台剧的音乐非常震撼。",
+      "pinyin": "Zhè chǎng wǔtáijù de yīnyuè fēicháng zhènhàn.",
+      "mongolian": "Энэ тайзны жүжгийн хөгжим үнэхээр сэтгэл хөдөлгөм юм."
+    }
+  ],
+  "忘": [
+    {
+      "chinese": "哎呀，我把钱包忘在出租车上了！",
+      "pinyin": "Āiyā, wǒ bǎ qiánbāo wàng zài chūzūchē shang le!",
+      "mongolian": "Өө хөөх, би түрийвчээ таксинд мартчихлаа!"
+    },
+    {
+      "chinese": "别忘了每天按时吃药。",
+      "pinyin": "Bié wàng le měitiān ànshí chīyào.",
+      "mongolian": "Өдөр бүр цагтаа эмээ уухаа бүү мартаарай."
+    }
+  ],
+  "洗": [
+    {
+      "chinese": "吃饭前请先去洗手。",
+      "pinyin": "Chīfàn qián qǐng xiān qù xǐshǒu.",
+      "mongolian": "Хоол идэхийн өмнө гараа угаагаарай."
+    },
+    {
+      "chinese": "周末我要把所有脏衣服洗一洗。",
+      "pinyin": "Zhōumò wǒ yào bǎ suǒyǒu zāng yīfu xǐ yì xǐ.",
+      "mongolian": "Амралтын өдрөөр би бүх бохир хувцсаа угаана."
+    }
+  ],
+  "姓": [
+    {
+      "chinese": "请问您贵姓？",
+      "pinyin": "Qǐngwèn nín guìxìng?",
+      "mongolian": "Уучлаарай, таны овог хэн бэ?"
+    },
+    {
+      "chinese": "我姓李，朋友们都叫我小李。",
+      "pinyin": "Wǒ xìng Lǐ, péngyoumen dōu jiào wǒ Xiǎo Lǐ.",
+      "mongolian": "Миний овог Ли, найзууд маань намайг Бяцхан Ли гэж дууддаг."
+    }
+  ],
+  "泳": [
+    {
+      "chinese": "夏天我每周去游泳馆游两次泳。",
+      "pinyin": "Xiàtiān wǒ měizhōu qù yóuyǒngguǎn yóu liǎng cì yǒng.",
+      "mongolian": "Зундаа би долоо хоногт хоёр удаа усан санд сэлдэг."
+    },
+    {
+      "chinese": "你什么时候学会游泳的？",
+      "pinyin": "Nǐ shénme shíhou xuéhuì yóuyǒng de?",
+      "mongolian": "Чи хэзээ сэлж сурсан юм бэ?"
+    }
+  ],
+  "站": [
+    {
+      "chinese": "公交车在下一站停靠。",
+      "pinyin": "Gōngjiāochē zài xià yí zhàn tíngkào.",
+      "mongolian": "Автобус дараагийн буудал дээр зогсоно."
+    },
+    {
+      "chinese": "车上人太多，我一路站着回来。",
+      "pinyin": "Chē shang rén tài duō, wǒ yílù zhànzhe huílái.",
+      "mongolian": "Автобус дүүрэн хүнтэй байсан тул би бүх замдаа зогсоогоороо ирлээ."
+    }
+  ],
+  "搬": [
+    {
+      "chinese": "下个星期我们要搬到新家去了。",
+      "pinyin": "Xià ge xīngqī wǒmen yào bān dào xīn jiā qù le.",
+      "mongolian": "Ирэх долоо хоногт бид шинэ байр руугаа нүүнэ."
+    },
+    {
+      "chinese": "这箱书太重了，我一个人搬不动。",
+      "pinyin": "Zhè xiāng shū tài zhòng le, wǒ yí ge rén bān bu dòng.",
+      "mongolian": "Энэ хайрцагтай ном хэт хүнд тул би ганцаараа өргөж дийлэхгүй нь."
+    }
+  ],
+  "参": [
+    {
+      "chinese": "明天下午我也要参加这个会议。",
+      "pinyin": "Míngtiān xiàwǔ wǒ yě yào cānjiā zhège huìyì.",
+      "mongolian": "Маргааш үдээс хойш би ч бас энэ хуралд оролцоно."
+    },
+    {
+      "chinese": "上周末我们去参观了国家博物馆。",
+      "pinyin": "Shàng zhōumò wǒmen qù cānguān le Guójiā Bówùguǎn.",
+      "mongolian": "Өнгөрсөн амралтын өдрөөр бид Үндэсний музей үзсэн."
+    }
+  ],
+  "查": [
+    {
+      "chinese": "遇到生词的时候可以查一下词典。",
+      "pinyin": "Yùdào shēngcí de shíhou kěyǐ chá yíxià cídiǎn.",
+      "mongolian": "Шинэ үг таарвал толь бичгээс хараарай."
+    },
+    {
+      "chinese": "医生建议他明天去医院检查身体。",
+      "pinyin": "Yīshēng jiànyì tā míngtiān qù yīyuàn jiǎnchá shēntǐ.",
+      "mongolian": "Эмч түүнийг маргааш эмнэлэгт очиж шинжилгээ өгөхийг зөвлөсөн."
+    }
+  ],
+  "尝": [
+    {
+      "chinese": "这道菜刚出锅，快来尝尝味道。",
+      "pinyin": "Zhè dào cài gāng chūguō, kuài lái chángchang wèidào.",
+      "mongolian": "Энэ хоол дөнгөж боллоо, хүрч ирээд амсаад үз дээ."
+    },
+    {
+      "chinese": "到了北京一定要尝尝烤鸭。",
+      "pinyin": "Dào le Běijīng yídìng yào chángchang kǎoyā.",
+      "mongolian": "Бээжинд очсон бол шарсан нугас заавал амсаж үзэх хэрэгтэй."
+    }
+  ],
+  "扫": [
+    {
+      "chinese": "请用微信扫一扫这个二维码。",
+      "pinyin": "Qǐng yòng Wēixìn sǎo yì sǎo zhège èrwéimǎ.",
+      "mongolian": "ВиЧатаар энэ QR кодыг уншуулна уу."
+    },
+    {
+      "chinese": "星期天上午我们一起打扫房间。",
+      "pinyin": "Xīngqītiān shàngwǔ wǒmen yìqǐ dǎsǎo fángjiān.",
+      "mongolian": "Ням гарагийн өглөө хамтдаа өрөөгөө цэвэрлэцгээе."
+    }
+  ],
+  "担": [
+    {
+      "chinese": "一切都很顺利，你不用太担心。",
+      "pinyin": "Yíqiè dōu hěn shùnlì, nǐ bú yòng tài dānxīn.",
+      "mongolian": "Бүх зүйл сайн явж байгаа, чи битгий их санаа зов."
+    },
+    {
+      "chinese": "妈妈总是担心我在外面吃不好。",
+      "pinyin": "Māma zǒngshì dānxīn wǒ zài wàimiàn chī bu hǎo.",
+      "mongolian": "Ээж намайг гадуур сайн хооллож чадахгүй байх вий гэж дандаа санаа зовдог."
+    }
+  ],
+  "丢": [
+    {
+      "chinese": "我的雨伞不知丢在哪里了。",
+      "pinyin": "Wǒ de yǔsǎn bù zhī diū zài nǎlǐ le.",
+      "mongolian": "Шүхрээ хаана гээчихсэнээ мэдэхгүй л байна."
+    },
+    {
+      "chinese": "贵重物品请随身带好，不要弄丢了。",
+      "pinyin": "Guìzhòng wùpǐn qǐng suíshēn dài hǎo, bú yào nòng diū le.",
+      "mongolian": "Үнэт зүйлсээ биедээ сайн авч яваарай, битгий алга болгоорой."
+    }
+  ],
+  "晴": [
+    {
+      "chinese": "雨停了，天空很快就放晴了。",
+      "pinyin": "Yǔ tíng le, tiānkōng hěn kuài jiù fàngqíng le.",
+      "mongolian": "Бороо зогсож, тэнгэр тун удахгүй цэлмэлээ."
+    },
+    {
+      "chinese": "今天是个晴天，适合出去郊游。",
+      "pinyin": "Jīntiān shì ge qíngtiān, shìhé chūqù jiāoyóu.",
+      "mongolian": "Өнөөдөр цэлмэг өдөр тул гадаа зугаалахад яг тохирно."
+    }
+  ],
+  "远": [
+    {
+      "chinese": "火车站离我家不太远，打车十分钟。",
+      "pinyin": "Huǒchēzhàn lí wǒ jiā bú tài yuǎn, dǎchē shí fēnzhōng.",
+      "mongolian": "Галт тэрэгний буудал манай гэрээс холгүй, таксигаар 10 минут явна."
+    },
+    {
+      "chinese": "站在这里可以看见远处的高山。",
+      "pinyin": "Zhàn zài zhèlǐ kěyǐ kànjiàn yuǎnchù de gāoshān.",
+      "mongolian": "Энд зогсоод алсын өндөр уулсыг харж болно."
+    }
+  ],
+  "矮": [
+    {
+      "chinese": "弟弟以前比我矮，现在比我高了。",
+      "pinyin": "Dìdi yǐqián bǐ wǒ ǎi, xiànzài bǐ wǒ gāo le.",
+      "mongolian": "Дүү маань өмнө нь надаас намхан байсан, одоо надаас өндөр болсон."
+    },
+    {
+      "chinese": "院子前面有一堵矮墙。",
+      "pinyin": "Yuànzi qiánmiàn yǒu yì dǔ ǎi qiáng.",
+      "mongolian": "Хашааны урд талд намхан хана бий."
+    }
+  ],
+  "安": [
+    {
+      "chinese": "祝你一路平安，到达后给我发消息。",
+      "pinyin": "Zhù nǐ yílù píng'ān, dàodá hòu gěi wǒ fā xiāoxi.",
+      "mongolian": "Замдаа сайн яваарай, очоод над руу зурвас бичээрэй."
+    },
+    {
+      "chinese": "我在网上订好了酒店，已经安排妥当。",
+      "pinyin": "Wǒ zài wǎngshang dìng hǎo le jiǔdiàn, yǐjīng ānpái tuǒdàng.",
+      "mongolian": "Би онлайнаар зочид буудлаа захиалж, бүгдийг зохицуулчихсан."
+    }
+  ],
+  "静": [
+    {
+      "chinese": "图书馆里很安静，大家都在认真看书。",
+      "pinyin": "Túshūguǎn lǐ hěn ānjìng, dàjiā dōu zài rènzhēn kànshū.",
+      "mongolian": "Номын сан дотор их нам гүм, бүгд анхааралтай ном уншиж байна."
+    },
+    {
+      "chinese": "夜深了，整条街道慢慢安静下来。",
+      "pinyin": "Yè shēn le, zhěng tiáo jiēdào mànmàn ānjìng xiàlái.",
+      "mongolian": "Шөнө орой болж, гудамж тэр чигээрээ аажмаар нам гүм боллоо."
+    }
+  ],
+  "饱": [
+    {
+      "chinese": "谢谢款待，我吃得很饱！",
+      "pinyin": "Xièxie kuǎndài, wǒ chī de hěn bǎo!",
+      "mongolian": "Дайлуулсанд баярлалаа, би үнэхээр их цадлаа!"
+    },
+    {
+      "chinese": "早饭要吃饱，上午才有精神工作。",
+      "pinyin": "Zǎofàn yào chī bǎo, shàngwǔ cái yǒu jīngshen gōngzuò.",
+      "mongolian": "Өглөөний цайгаа цадталаа идвэл үдээс өмнө эрч хүчтэй ажиллана."
+    }
+  ],
+  "较": [
+    {
+      "chinese": "今天风比较大，出门戴顶帽子吧。",
+      "pinyin": "Jīntiān fēng bǐjiào dà, chūmén dài dǐng màozi ba.",
+      "mongolian": "Өнөөдөр салхи харьцангуй их байна, гарахдаа малгай өмсөөрэй."
+    },
+    {
+      "chinese": "两家酒店比较起来，这家离地铁站更近。",
+      "pinyin": "Liǎng jiā jiǔdiàn bǐjiào qǐlái, zhè jiā lí dìtiězhàn gèng jìn.",
+      "mongolian": "Хоёр зочид буудлыг харьцуулж үзвэл энэ нь метроны буудалд илүү ойрхон."
+    }
+  ],
+  "差": [
+    {
+      "chinese": "现在差一刻八点，快出发吧。",
+      "pinyin": "Xiànzài chà yí kè bā diǎn, kuài chūfā ba.",
+      "mongolian": "Одоо найман цаг болоход 15 минут дутуу байна, хурдан хөдөлцгөөе."
+    },
+    {
+      "chinese": "今天信号有点差，听不太清楚。",
+      "pinyin": "Jīntiān xìnhào yǒudiǎn chà, tīng bu tài qīngchu.",
+      "mongolian": "Өнөөдөр сүлжээ жаахан муу байна, сайн сонсогдохгүй юм."
+    }
+  ],
+  "概": [
+    {
+      "chinese": "从这里走过去大概要二十分钟。",
+      "pinyin": "Cóng zhèlǐ zǒu guòqù dàgài yào èrshí fēnzhōng.",
+      "mongolian": "Эндээс алхаад очиход ойролцоогоор 20 минут орно."
+    },
+    {
+      "chinese": "她大概今天晚上八点左右回来。",
+      "pinyin": "Tā dàgài jīntiān wǎnshang bā diǎn zuǒyòu huílái.",
+      "mongolian": "Тэр өнөө орой 8 цагийн орчимд ирэх байх."
+    }
+  ],
+  "冬": [
+    {
+      "chinese": "这里的冬天经常下大雪。",
+      "pinyin": "Zhèlǐ de dōngtiān jīngcháng xià dàxuě.",
+      "mongolian": "Эндхийн өвөл байнга их цас ордог."
+    },
+    {
+      "chinese": "冬天喝一碗热羊肉汤最舒服了。",
+      "pinyin": "Dōngtiān hē yì wǎn rè yángròutāng zuì shūfu le.",
+      "mongolian": "Өвөл халуун хонины махтай шөл уух шиг сайхан зүйл үгүй."
+    }
+  ],
+  "词": [
+    {
+      "chinese": "我每天记十个新词语。",
+      "pinyin": "Wǒ měitiān jì shí ge xīn cíyǔ.",
+      "mongolian": "Би өдөр бүр арван шинэ үг цээжилдэг."
+    },
+    {
+      "chinese": "手机上装着电子词典真方便。",
+      "pinyin": "Shǒujī shang zhuāngzhe diànzǐ cídiǎn zhēn fāngbiàn.",
+      "mongolian": "Утсандаа цахим толь бичигтэй байх их амар юм."
+    }
+  ],
+  "铁": [
+    {
+      "chinese": "早高峰坐地铁比开车快多了。",
+      "pinyin": "Zǎo gāofēng zuò dìtiě bǐ kāichē kuài duō le.",
+      "mongolian": "Өглөөний түгжрэлийн үеэр метрогоор явах нь машин барихаас хамаагүй хурдан."
+    },
+    {
+      "chinese": "地铁站出口就在马路对面。",
+      "pinyin": "Dìtiězhàn chūkǒu jiù zài mǎlù duìmiàn.",
+      "mongolian": "Метроны буудлын гарц замын яг эсрэг талд байгаа."
+    }
+  ],
+  "馆": [
+    {
+      "chinese": "附近有一家正宗的四川饭馆。",
+      "pinyin": "Fùjìn yǒu yì jiā zhèngzōng de Sìchuān fànguǎn.",
+      "mongolian": "Ойрхон жинхэнэ Сычуань хоолны ресторан байдаг."
+    },
+    {
+      "chinese": "我常去市图书馆安静地学习。",
+      "pinyin": "Wǒ cháng qù shì túshūguǎn ānjìng de xuéxí.",
+      "mongolian": "Би хотын номын санд очиж чимээгүй хичээллэх дуртай."
+    }
+  ],
+  "黑": [
+    {
+      "chinese": "天已经黑了，快点回家吧。",
+      "pinyin": "Tiān yǐjīng hēi le, kuàidiǎn huí jiā ba.",
+      "mongolian": "Тэнгэр хэдийн харанхуй боллоо, хурдан гэртээ харьцгаая."
+    },
+    {
+      "chinese": "我买了一件黑色的羽绒服。",
+      "pinyin": "Wǒ mǎi le yí jiàn hēisè de yǔróngfú.",
+      "mongolian": "Би хар өнгийн өдөн хүрэм худалдаж авсан."
+    }
+  ],
+  "画": [
+    {
+      "chinese": "他周末喜欢去公园画风景画。",
+      "pinyin": "Tā zhōumò xǐhuan qù gōngyuán huà fēngjǐnghuà.",
+      "mongolian": "Тэр амралтын өдрөөр цэцэрлэгт хүрээлэнд байгалийн зураг зурах дуртай."
+    },
+    {
+      "chinese": "墙上挂着一幅很漂亮的油画。",
+      "pinyin": "Qiáng shang guàzhe yì fú hěn piàoliang de yóuhuà.",
+      "mongolian": "Ханан дээр их гоё тосон зураг өлгөөтэй байна."
+    }
+  ],
+  "室": [
+    {
+      "chinese": "请大家保持教室的整洁。",
+      "pinyin": "Qǐng dàjiā bǎochí jiàoshì de zhěngjié.",
+      "mongolian": "Бүгдээрээ ангиа цэвэр цэмцгэр байлгаарай."
+    },
+    {
+      "chinese": "经理正在会议室里开会。",
+      "pinyin": "Jīnglǐ zhèngzài huìyìshì lǐ kāihuì.",
+      "mongolian": "Менежер яг одоо хурлын өрөөнд хурал хийж байна."
+    }
+  ],
+  "酒": [
+    {
+      "chinese": "开车千万不能喝酒。",
+      "pinyin": "Kāichē qiānwàn bù néng hē jiǔ.",
+      "mongolian": "Машин барих үедээ хэзээ ч архи ууж болохгүй."
+    },
+    {
+      "chinese": "我们预订了机场附近的一家酒店。",
+      "pinyin": "Wǒmen yùdìng le jīchǎng fùjìn de yì jiā jiǔdiàn.",
+      "mongolian": "Бид нисэх буудлын ойролцоох нэг зочид буудал захиалсан."
+    }
+  ],
+  "咖": [
+    {
+      "chinese": "我早上不喝杯咖啡就觉得困。",
+      "pinyin": "Wǒ zǎoshang bù hē bēi kāfēi jiù juéde kùn.",
+      "mongolian": "Би өглөө аяга кофе уухгүй бол нойрмоглоод байдаг."
+    },
+    {
+      "chinese": "我们去楼下的咖啡馆聊一会儿吧。",
+      "pinyin": "Wǒmen qù lóuxià de kāfēiguǎn liáo yíhuìr ba.",
+      "mongolian": "Доод давхрын кофе шоп орж жаахан ярьж сууцгаая."
+    }
+  ],
+  "啡": [
+    {
+      "chinese": "你要热咖啡还是冰拿铁？",
+      "pinyin": "Nǐ yào rè kāfēi háishi bīng nátiě?",
+      "mongolian": "Чи халуун кофе уух уу эсвэл мөстэй латте авах уу?"
+    },
+    {
+      "chinese": "晚上喝咖啡容易睡不着觉。",
+      "pinyin": "Wǎnshang hē kāfēi róngyì shuì bu zháo jiào.",
+      "mongolian": "Орой кофе уувал нойр хүрэхгүй байх гээд байдаг."
+    }
+  ],
+  "裤": [
+    {
+      "chinese": "这条牛仔裤穿起来很合身。",
+      "pinyin": "Zhè tiáo niúzǎikù chuān qǐlái hěn héshēn.",
+      "mongolian": "Энэ жинсэн өмд өмсөхөд яг сайхан таарч байна."
+    },
+    {
+      "chinese": "天气冷了，记得穿上厚裤子。",
+      "pinyin": "Tiānqì lěng le, jìde chuānshàng hòu kùzi.",
+      "mongolian": "Цаг агаар хүйтэрлээ, зузаан өмдөө өмсөхөө санаарай."
+    }
+  ],
+  "绿": [
+    {
+      "chinese": "饭后喝点绿茶很解腻。",
+      "pinyin": "Fàn hòu hē diǎn lǜchá hěn jiěnì.",
+      "mongolian": "Хоолны дараа бага зэрэг ногоон цай уувал их сайхан шингэнэ."
+    },
+    {
+      "chinese": "春天一到，树叶都变绿了。",
+      "pinyin": "Chūntiān yí dào, shùyè dōu biàn lǜ le.",
+      "mongolian": "Хавар ирэхээр модны навчис бүгд ногоорч эхэлдэг."
+    }
+  ],
+  "鸟": [
+    {
+      "chinese": "清晨窗外的小鸟在欢快地叫。",
+      "pinyin": "Qīngchén chuāngwài de xiǎoniǎo zài huānkuài de jiào.",
+      "mongolian": "Өглөө эрт цонхны гадаа бяцхан шувууд баясгалантай жиргэж байна."
+    },
+    {
+      "chinese": "公园湖面上飞过一群水鸟。",
+      "pinyin": "Gōngyuán húmiàn shang fēiguò yì qún shuǐniǎo.",
+      "mongolian": "Цэцэрлэгийн нуурын мандал дээгүүр сүрэг усны шувуу нисэн өнгөрлөө."
+    }
+  ],
+  "妻": [
+    {
+      "chinese": "周末他和妻子一起去逛超市。",
+      "pinyin": "Zhōumò tā hé qīzi yìqǐ qù guàng chāoshì.",
+      "mongolian": "Амралтын өдрөөр тэр эхнэртэйгээ хамт дэлгүүр хэсдэг."
+    },
+    {
+      "chinese": "他们夫妻俩结婚十年了，感情很好。",
+      "pinyin": "Tāmen fūqī liǎ jiéhūn shí nián le, gǎnqíng hěn hǎo.",
+      "mongolian": "Тэд гэрлээд арван жил болсон ч маш эвтэй найртай хэвээр."
+    }
+  ],
+  "表": [
+    {
+      "chinese": "这块手表是爸爸送给我的毕业礼物。",
+      "pinyin": "Zhè kuài shǒubiǎo shì bàba sònggěi wǒ de bìyè lǐwù.",
+      "mongolian": "Энэ бугуйн цагийг аав маань надад төгсөлтийн бэлэг болгож өгсөн."
+    },
+    {
+      "chinese": "请填写一下这张申请表。",
+      "pinyin": "Qǐng tiánxiě yíxià zhè zhāng shēnqǐngbiǎo.",
+      "mongolian": "Энэ өргөдлийн маягтыг бөглөнө үү."
+    }
+  ],
+  "颜": [
+    {
+      "chinese": "你最喜欢什么颜色的手机？",
+      "pinyin": "Nǐ zuì xǐhuan shénme yánsè de shǒujī?",
+      "mongolian": "Чамд ямар өнгийн гар утас хамгийн их таалагддаг вэ?"
+    },
+    {
+      "chinese": "秋天的树林五颜六色，非常好看。",
+      "pinyin": "Qiūtiān de shùlín wǔyán-liùsè, fēicháng hǎokàn.",
+      "mongolian": "Намрын ой мод олон өнгөөр алаглаад үнэхээр үзэсгэлэнтэй."
+    }
+  ],
+  "眼": [
+    {
+      "chinese": "看电脑时间长了要让眼睛休息一下。",
+      "pinyin": "Kàn diànnǎo shíjiān cháng le yào ràng yǎnjing xiūxi yíxià.",
+      "mongolian": "Компьютер удаан харсны дараа нүдээ жаахан амрааж байх хэрэгтэй."
+    },
+    {
+      "chinese": "她戴着一副黑色框的眼镜。",
+      "pinyin": "Tā dàizhe yí fù hēisè kuàng de yǎnjìng.",
+      "mongolian": "Тэр хар хүрээтэй нүдний шил зүүсэн байна."
+    }
+  ],
+  "睛": [
+    {
+      "chinese": "小宝宝的眼睛又大又亮。",
+      "pinyin": "Xiǎo bǎobao de yǎnjing yòu dà yòu liàng.",
+      "mongolian": "Бяцхан хүүхдийн нүд том бөгөөд гялалзсан харагдаж байна."
+    },
+    {
+      "chinese": "风沙太大，迷了眼睛可不好受。",
+      "pinyin": "Fēngshā tài dà, mí le yǎnjing kě bù hǎoshòu.",
+      "mongolian": "Салхи шороо ихтэй үед нүдэнд элс орох их эвгүй."
+    }
+  ],
+  "爷": [
+    {
+      "chinese": "爷爷每天早上都会去公园打太极。",
+      "pinyin": "Yéye měitiān zǎoshang dōu huì qù gōngyuán dǎ tàijí.",
+      "mongolian": "Өвөө өглөө бүр цэцэрлэгт хүрээлэнд очиж тайжи дасгал хийдэг."
+    },
+    {
+      "chinese": "爷爷戴上老花镜看今天的报纸。",
+      "pinyin": "Yéye dàishàng lǎohuājìng kàn jīntiān de bàozhǐ.",
+      "mongolian": "Өвөө уншлагын шилээ зүүгээд өнөөдрийн сониныг уншиж байна."
+    }
+  ],
+  "鱼": [
+    {
+      "chinese": "今天市场上的鱼很新鲜，买一条吧。",
+      "pinyin": "Jīntiān shìchǎng shang de yú hěn xīnxiān, mǎi yì tiáo ba.",
+      "mongolian": "Өнөөдөр зах дээрх загас их шинэ байна, нэгийг авъя."
+    },
+    {
+      "chinese": "清蒸鱼味道清淡又健康。",
+      "pinyin": "Qīngzhēngyú wèidào qīngdàn yòu jiànkāng.",
+      "mongolian": "Ууранд жигнэсэн загас хөнгөн бөгөөд эрүүл мэндэд тустай."
+    }
+  ],
+  "丈": [
+    {
+      "chinese": "她的丈夫是一名高中数学老师。",
+      "pinyin": "Tā de zhàngfu shì yì míng gāozhōng shùxué lǎoshī.",
+      "mongolian": "Түүний нөхөр ахлах сургуулийн математикийн багш."
+    },
+    {
+      "chinese": "丈夫下班后常帮着一起做晚饭。",
+      "pinyin": "Zhàngfu xiàbān hòu cháng bāngzhe yìqǐ zuò wǎnfàn.",
+      "mongolian": "Нөхөр нь ажлаа тараад оройн хоол хийхэд байнга тусалдаг."
+    }
+  ],
+  "夫": [
+    {
+      "chinese": "大夫说我只要多休息几天就好了。",
+      "pinyin": "Dàifu shuō wǒ zhǐ yào duō xiūxi jǐ tiān jiù hǎo le.",
+      "mongolian": "Эмч намайг хэд хоног сайн амарвал зүгээр болно гэж хэлсэн."
+    },
+    {
+      "chinese": "练好中文发音需要下一番功夫。",
+      "pinyin": "Liànhǎo Zhōngwén fāyīn xūyào xià yì fān gōngfu.",
+      "mongolian": "Хятад хэлний дуудлагыг сайн эзэмшихийн тулд багагүй хичээл зүтгэл гаргах хэрэгтэй."
+    }
+  ],
+  "足": [
+    {
+      "chinese": "周末我和朋友去球场踢足球。",
+      "pinyin": "Zhōumò wǒ hé péngyou qù qiúchǎng tī zúqiú.",
+      "mongolian": "Амралтын өдрөөр би найзуудтайгаа талбайд хөлбөмбөг тоглодог."
+    },
+    {
+      "chinese": "出门前确保手机电量充足。",
+      "pinyin": "Chūmén qián quèbǎo shǒujī diànliàng chōngzú.",
+      "mongolian": "Гарахаасаа өмнө утасныхаа цэнэг хангалттай байгаа эсэхийг шалгаарай."
+    }
+  ],
+  "阿": [
+    {
+      "chinese": "隔壁的李阿姨人特别热情。",
+      "pinyin": "Gébì de Lǐ āyí rén tèbié rèqíng.",
+      "mongolian": "Хажуу айлын Ли эгч үнэхээр найрсаг сайхан сэтгэлтэй хүн."
+    },
+    {
+      "chinese": "阿姨给我们切了一盘西瓜。",
+      "pinyin": "Āyí gěi wǒmen qiē le yì pán xīguā.",
+      "mongolian": "Эгч бидэнд нэг таваг тарвас зүсэж өглөө."
+    }
+  ],
+  "姨": [
+    {
+      "chinese": "过年的时候小姨来看我们了。",
+      "pinyin": "Guònián de shíhou xiǎoyí lái kàn wǒmen le.",
+      "mongolian": "Цагаан сараар нагац эгч маань биднийг эргэж ирсэн."
+    },
+    {
+      "chinese": "保洁阿姨每天把楼道打扫得很干净。",
+      "pinyin": "Bǎojié āyí měitiān bǎ lóudào dǎsǎo de hěn gānjìng.",
+      "mongolian": "Цэвэрлэгч эгч өдөр бүр орцыг маш цэвэрхэн цэвэрлэдэг."
+    }
+  ],
+  "级": [
+    {
+      "chinese": "我们班级的同学来自不同的国家。",
+      "pinyin": "Wǒmen bānjí de tóngxué láizì bùtóng de guójiā.",
+      "mongolian": "Манай ангийнхан өөр өөр улс орноос ирсэн оюутнууд."
+    },
+    {
+      "chinese": "这学期我通过了汉语四级考试。",
+      "pinyin": "Zhè xuéqī wǒ tōngguò le Hànyǔ sì jí kǎoshì.",
+      "mongolian": "Энэ улиралд би HSK 4-р түвшний шалгалтад тэнцлээ."
+    }
+  ],
+  "纸": [
+    {
+      "chinese": "请递给我一张餐巾纸，谢谢。",
+      "pinyin": "Qǐng dì gěi wǒ yì zhāng cānjīnzhǐ, xièxie.",
+      "mongolian": "Надад амны цаас нэг ширхэгийг өгөөч, баярлалаа."
+    },
+    {
+      "chinese": "爸爸每天吃早饭时都要看报纸。",
+      "pinyin": "Bàba měitiān chī zǎofàn shí dōu yào kàn bàozhǐ.",
+      "mongolian": "Аав өдөр бүр өглөөний цайгаа уунгаа сонин уншдаг."
+    }
+  ],
+  "宾": [
+    {
+      "chinese": "这家宾馆离地铁站只有五分钟路程。",
+      "pinyin": "Zhè jiā bīnguǎn lí dìtiězhàn zhǐ yǒu wǔ fēnzhōng lùchéng.",
+      "mongolian": "Энэ зочид буудал метроны буудлаас ердөө таван минутын зайд байдаг."
+    },
+    {
+      "chinese": "欢迎各位来宾出席今天的活动。",
+      "pinyin": "Huānyíng gèwèi láibīn chūxí jīntiān de huódòng.",
+      "mongolian": "Өнөөдрийн арга хэмжээнд хүрэлцэн ирсэн эрхэм зочид та бүхнийг угтан авъя."
+    }
+  ],
+  "冰": [
+    {
+      "chinese": "大热天的喝一杯冰水真解渴。",
+      "pinyin": "Dàrètiān de hē yì bēi bīngshuǐ zhēn jiěkě.",
+      "mongolian": "Ийм халуун өдөр аяга мөстэй ус уухад цангаа сайн тайлагддаг."
+    },
+    {
+      "chinese": "湖面结了厚厚的冰，孩子们去滑冰了。",
+      "pinyin": "Húmiàn jié le hòuhòu de bīng, háizimen qù huábīng le.",
+      "mongolian": "Нуурын гадаргуу зузаан хөлдсөн тул хүүхдүүд тэшүүрээр гулгахаар явсан."
+    }
+  ],
+  "箱": [
+    {
+      "chinese": "把买来的牛奶放进冰箱里吧。",
+      "pinyin": "Bǎ mǎi lái de niúnǎi fàngjìn bīngxiāng lǐ ba.",
+      "mongolian": "Худалдаж авсан сүүгээ хөргөгчинд хийгээрэй."
+    },
+    {
+      "chinese": "出发前先收拾好你的行李箱。",
+      "pinyin": "Chūfā qián xiān shōushi hǎo nǐ de xínglixiāng.",
+      "mongolian": "Хөдлөхийнхөө өмнө чемоданаа сайн цэгцлээрэй."
+    }
+  ],
+  "草": [
+    {
+      "chinese": "春天草原上的青草绿油油的。",
+      "pinyin": "Chūntiān cǎoyuán shang de qīngcǎo lǜyóuyóu de.",
+      "mongolian": "Хавар тал нутгийн ногоон өвс ногоорч харагддаг."
+    },
+    {
+      "chinese": "盒子里装着刚洗好的新鲜草莓。",
+      "pinyin": "Hézi lǐ zhuāngzhe gāng xǐ hǎo de xīnxiān cǎoméi.",
+      "mongolian": "Хайрцаг дотор дөнгөж угаасан шинэхэн гүзээлзгэнэ байна."
+    }
+  ],
+  "衬": [
+    {
+      "chinese": "他面试时穿了一件白色长袖衬衫。",
+      "pinyin": "Tā miànshì shí chuān le yí jiàn báisè chángxiù chènshān.",
+      "mongolian": "Тэр ажлын ярилцлагад орохдоо цагаан урт ханцуйтай цамц өмссөн."
+    },
+    {
+      "chinese": "这件衬衫的面料很透气。",
+      "pinyin": "Zhè jiàn chènshān de miànliào hěn tòuqì.",
+      "mongolian": "Энэ цамцны материал агаар сайн нэвтрүүлдэг юм байна."
+    }
+  ],
+  "衫": [
+    {
+      "chinese": "夏天穿纯棉T恤衫最凉快。",
+      "pinyin": "Xiàtiān chuān chúnmián T-xùshān zuì liángkuai.",
+      "mongolian": "Зуны улиралд цэвэр хөвөн даавуун футболк өмсөх хамгийн сэрүүхэн."
+    },
+    {
+      "chinese": "衬衫洗完请挂在阳台上晾干。",
+      "pinyin": "Chènshān xǐ wán qǐng guà zài yángtái shang liànggān.",
+      "mongolian": "Цамцаа угаасны дараа тагтан дээр өлгөж хатаагаарай."
+    }
+  ],
+  "绩": [
+    {
+      "chinese": "这次期末考试她的成绩提高很快。",
+      "pinyin": "Zhè cì qīmò kǎoshì tā de chéngjì tígāo hěn kuài.",
+      "mongolian": "Энэ улирлын шалгалтаар түүний дүн маш хурдан ахисан."
+    },
+    {
+      "chinese": "只要每天坚持练习，就能取得好成绩。",
+      "pinyin": "Zhǐyào měitiān jiānchí liànxí, jiù néng qǔdé hǎo chéngjì.",
+      "mongolian": "Өдөр бүр тууштай дасгал хийвэл сайн үр дүнд хүрч чадна."
+    }
+  ],
+  "初": [
+    {
+      "chinese": "我们月初交一次房租。",
+      "pinyin": "Wǒmen yuèchū jiāo yí cì fángzū.",
+      "mongolian": "Бид сарын эхээр байрны түрээсээ төлдөг."
+    },
+    {
+      "chinese": "他今年刚升入初中二年级。",
+      "pinyin": "Tā jīnnián gāng shēngrù chūzhōng èr niánjí.",
+      "mongolian": "Тэр энэ жил дунд сургуулийн 2-р ангид дэвшин орсон."
+    }
+  ],
+  "船": [
+    {
+      "chinese": "我们坐游船欣赏湖两岸的夜景。",
+      "pinyin": "Wǒmen zuò yóuchuán xīnshǎng hú liǎng'àn de yèjǐng.",
+      "mongolian": "Бид аяллын завиар нуурын хоёр эргийн шөнийн үзэмжийг сонирхсон."
+    },
+    {
+      "chinese": "那艘大船正缓缓驶离港口。",
+      "pinyin": "Nà sōu dàchuán zhèng huǎnhuǎn shǐlí gǎngkǒu.",
+      "mongolian": "Тэр том усан онгоц боомтоос аажмаар хөдөлж байна."
+    }
+  ],
+  "典": [
+    {
+      "chinese": "这本汉蒙词典非常实用。",
+      "pinyin": "Zhè běn Hàn-Měng cídiǎn fēicháng shíyòng.",
+      "mongolian": "Энэ хятад-монгол толь бичиг үнэхээр хэрэгцээтэй юм."
+    },
+    {
+      "chinese": "我最喜欢听那些经典的中文老歌。",
+      "pinyin": "Wǒ zuì xǐhuan tīng nàxiē jīngdiǎn de Zhōngwén lǎogē.",
+      "mongolian": "Би тэр сонгодог хуучны хятад дуунуудыг сонсох хамгийн дуртай."
+    }
+  ],
+  "糕": [
+    {
+      "chinese": "这家面包店的芝士蛋糕很有名。",
+      "pinyin": "Zhè jiā miànbāodiàn de zhīshì dàngāo hěn yǒumíng.",
+      "mongolian": "Энэ нарийн боовны газрын бяслагтай бялуу маш алдартай."
+    },
+    {
+      "chinese": "糟糕，我忘记带电脑充电器了！",
+      "pinyin": "Zāogāo, wǒ wàngjì dài diànnǎo chōngdiànqì le!",
+      "mongolian": "Балласан юм бэ, би компьютерийн цэнэглэгчээ авч явахаа мартчихаж!"
+    }
+  ],
+  "图": [
+    {
+      "chinese": "打开手机地图看看附近怎么走。",
+      "pinyin": "Dǎkāi shǒujī dìtú kànkan fùjìn zěnme zǒu.",
+      "mongolian": "Гар утасны газрын зургаа нээгээд ойр орчим руу яаж орохыг харъя."
+    },
+    {
+      "chinese": "我在网上下载了几张高清图片。",
+      "pinyin": "Wǒ zài wǎngshang xiàzài le jǐ zhāng gāoqīng túpiàn.",
+      "mongolian": "Би интернэтээс хэдэн тод зураг татаж авсан."
+    }
+  ],
+  "灯": [
+    {
+      "chinese": "离开房间的时候请顺手关灯。",
+      "pinyin": "Líkāi fángjiān de shíhou qǐng shùnshǒu guāndēng.",
+      "mongolian": "Өрөөнөөс гарахдаа гэрлээ унтраахаа мартуузай."
+    },
+    {
+      "chinese": "前面路口红灯亮了，先停一下。",
+      "pinyin": "Qiánmiàn lùkǒu hóngdēng liàng le, xiān tíng yíxià.",
+      "mongolian": "Урд уулзвар дээр улаан гэрэл асчихлаа, түр зогсоорой."
+    }
+  ],
+  "梯": [
+    {
+      "chinese": "购物中心的一楼和二楼有自动扶梯。",
+      "pinyin": "Gòuwù zhōngxīn de yī lóu hé èr lóu yǒu zìdòng fútī.",
+      "mongolian": "Худалдааны төвийн 1 ба 2-р давхарт урсдаг шат бий."
+    },
+    {
+      "chinese": "为了锻炼身体，我经常走楼梯上下班。",
+      "pinyin": "Wèile duànliàn shēntǐ, wǒ jīngcháng zǒu lóutī shàng xiàbān.",
+      "mongolian": "Биеэ чийрэгжүүлэхийн тулд би ажилдаа ирж очихдоо шатаар явах дуртай."
+    }
+  ],
+  "旁": [
+    {
+      "chinese": "银行旁边就是一家大型超市。",
+      "pinyin": "Yínháng pángbiān jiù shì yì jiā dàxíng chāoshì.",
+      "mongolian": "Банкны хажууд яг том супермаркет байгаа."
+    },
+    {
+      "chinese": "请把背包放在座位旁边的空地上。",
+      "pinyin": "Qǐng bǎ bēibāo fàng zài zuòwèi pángbiān de kòngdì shang.",
+      "mongolian": "Үүргэвчээ суудлын хажуугийн зайнд тавина уу."
+    }
+  ],
+  "右": [
+    {
+      "chinese": "到前面的十字路口往右拐就到了。",
+      "pinyin": "Dào qiánmiàn de shízì lùkǒu wǎng yòu guǎi jiù dào le.",
+      "mongolian": "Урд талын дөрвөн замын уулзвараас баруун эргээд л хүрнэ."
+    },
+    {
+      "chinese": "大家习惯用右手拿筷子吃饭。",
+      "pinyin": "Dàjiā xíguàn yòng yòushǒu ná kuàizi chīfàn.",
+      "mongolian": "Хүмүүс голчлон баруун гараараа савх барьж хооллодог."
+    }
+  ],
+  "左": [
+    {
+      "chinese": "我大概十点左右到你办公室。",
+      "pinyin": "Wǒ dàgài shí diǎn zuǒyòu dào nǐ bàngōngshì.",
+      "mongolian": "Би арван цагийн орчимд чиний ажлын өрөөнд очно."
+    },
+    {
+      "chinese": "邮局就在马路左边那栋大楼里。",
+      "pinyin": "Yóujú jiù zài mǎlù zuǒbian nà dòng dàlóu lǐ.",
+      "mongolian": "Шуудангийн газар замын зүүн талын тэр том барилга дотор байгаа."
+    }
+  ],
+  "啊": [
+    {
+      "chinese": "哇，这里的夜景真美啊！",
+      "pinyin": "Wā, zhèlǐ de yèjǐng zhēn měi a!",
+      "mongolian": "Пөөх, эндхийн шөнийн үзэмж үнэхээр үзэсгэлэнтэй юм аа!"
+    },
+    {
+      "chinese": "时间过得真快啊，转眼就周末了。",
+      "pinyin": "Shíjiān guò de zhēn kuài a, zhuǎnyǎn jiù zhōumò le.",
+      "mongolian": "Цаг хугацаа үнэхээр хурдан өнгөрөх юм аа, нүд ирмэхийн зуур л амралтын өдөр болчихлоо."
+    }
+  ],
+  "跟": [
+    {
+      "chinese": "周六我跟同学一起去爬山。",
+      "pinyin": "Zhōuliù wǒ gēn tóngxué yìqǐ qù páshān.",
+      "mongolian": "Бямба гарагт би ангийнхантайгаа хамт ууланд авирна."
+    },
+    {
+      "chinese": "请跟着录音再读一遍这句话。",
+      "pinyin": "Qǐng gēnzhe lùyīn zài dú yíbiàn zhè jù huà.",
+      "mongolian": "Дуу бичлэгийг дагаад энэ өгүүлбэрийг дахин нэг уншаарай."
+    }
+  ],
+  "离": [
+    {
+      "chinese": "你家离公司远不远？",
+      "pinyin": "Nǐ jiā lí gōngsī yuǎn bu yuǎn?",
+      "mongolian": "Танай гэр ажлаас чинь хол уу, ойр уу?"
+    },
+    {
+      "chinese": "离期末考试只剩下两周了。",
+      "pinyin": "Lí qīmò kǎoshì zhǐ shèngxià liǎng zhōu le.",
+      "mongolian": "Улирлын шалгалт болоход ердөө хоёрхон долоо хоног үлдлээ."
+    }
+  ],
+  "阴": [
+    {
+      "chinese": "今天是阴天，出门记得带件外套。",
+      "pinyin": "Jīntiān shì yīntiān, chūmén jìde dài jiàn wàitào.",
+      "mongolian": "Өнөөдөр бүрхэг өдөр байна, гарахдаа гадуур хувцас авахаа санаарай."
+    },
+    {
+      "chinese": "天气转阴了，可能要下小雨。",
+      "pinyin": "Tiānqì zhuǎn yīn le, kěnéng yào xià xiǎoyǔ.",
+      "mongolian": "Тэнгэр бүрхээд ирлээ, шиврээ бороо орж магадгүй."
+    }
+  ],
+  "赛": [
+    {
+      "chinese": "昨晚的足球比赛真精彩！",
+      "pinyin": "Zuówǎn de zúqiú bǐsài zhēn jīngcǎi!",
+      "mongolian": "Өчигдөр оройн хөлбөмбөгийн тэмцээн үнэхээр сонирхолтой байлаа!"
+    },
+    {
+      "chinese": "她报名参加了学校的演讲比赛。",
+      "pinyin": "Tā bàomíng cānjiā le xuéxiào de yǎnjiǎng bǐsài.",
+      "mongolian": "Тэр сургуулийн илтгэлийн тэмцээнд оролцохоор бүртгүүлсэн."
+    }
+  ],
+  "演": [
+    {
+      "chinese": "今晚体育馆有一场精彩的文艺表演。",
+      "pinyin": "Jīnwǎn tǐyùguǎn yǒu yì chǎng jīngcǎi de wényì biǎoyǎn.",
+      "mongolian": "Өнөө орой спорт цогцолборт сонирхолтой урлагийн тоглолт болно."
+    },
+    {
+      "chinese": "这位演员把角色演得非常真实。",
+      "pinyin": "Zhè wèi yǎnyuán bǎ juésè yǎn de fēicháng zhēnshí.",
+      "mongolian": "Энэ жүжигчин дүрээ маш бодитой бүтээжээ."
+    }
+  ],
+  "熊": [
+    {
+      "chinese": "动物园里的大熊猫正在吃竹子。",
+      "pinyin": "Dòngwùyuán lǐ de dàxióngmāo zhèngzài chī zhúzi.",
+      "mongolian": "Амьтны хүрээлэнгийн аварга панда хулс идэж байна."
+    },
+    {
+      "chinese": "桌子上摆着一只毛茸茸的小熊玩偶。",
+      "pinyin": "Zhuōzi shang bǎizhe yì zhī máoróngróng de xiǎoxióng wán'ǒu.",
+      "mongolian": "Ширээн дээр үслэг зөөлөн бамбарууш тоглоом тавиастай байна."
+    }
+  ],
+  "数": [
+    {
+      "chinese": "大多数学生都喜欢这门选修课。",
+      "pinyin": "Dà duōshù xuésheng dōu xǐhuan zhè mén xuǎnxiūkè.",
+      "mongolian": "Ихэнх оюутнууд энэ сонгон суралцах хичээлд дуртай."
+    },
+    {
+      "chinese": "请把账单上的数字再核对一遍。",
+      "pinyin": "Qǐng bǎ zhàngdān shang de shùzì zài héduì yíbiàn.",
+      "mongolian": "Тооцооны хуудас дээрх тоонуудыг дахин нэг шалгаад өгнө үү."
+    }
+  ],
+  "海": [
+    {
+      "chinese": "夏天我最想去海边吹海风。",
+      "pinyin": "Xiàtiān wǒ zuì xiǎng qù hǎibiān chuī hǎifēng.",
+      "mongolian": "Зун би далайн эрэг дээр очиж далайн сэвшээ салхи мэдрэхийг хамгийн их хүсдэг."
+    },
+    {
+      "chinese": "朋友送了我一些海鲜特产。",
+      "pinyin": "Péngyou sòng le wǒ yìxiē hǎixiān tèchǎn.",
+      "mongolian": "Найз маань надад далайн гаралтай амттан бэлэглэсэн."
+    }
+  ],
+  "云": [
+    {
+      "chinese": "今天多云转晴，适合晒被子。",
+      "pinyin": "Jīntiān duōyún zhuǎn qíng, shìhé shài bèizi.",
+      "mongolian": "Өнөөдөр үүлэрхэг байснаа цэлмэнэ, хөнжлөө наранд гаргаж хатаахад тохиромжтой."
+    },
+    {
+      "chinese": "天上的白云飘来飘去，像棉花一样。",
+      "pinyin": "Tiānshang de báiyún piāolái-piāoqù, xiàng miánhua yíyàng.",
+      "mongolian": "Тэнгэрийн цагаан үүлс яг хөвөн шиг нааш цааш хөвж байна."
+    }
+  ],
+  "接": [
+    {
+      "chinese": "下午四点我要去机场接一位客户。",
+      "pinyin": "Xiàwǔ sì diǎn wǒ yào qù jīchǎng jiē yí wèi kèhù.",
+      "mongolian": "Үдээс хойш 4 цагт би нисэх буудал дээр нэг үйлчлүүлэгчийг тосож авна."
+    },
+    {
+      "chinese": "手机响了，快去接电话吧。",
+      "pinyin": "Shǒujī xiǎng le, kuài qù jiē diànhuà ba.",
+      "mongolian": "Утас дуугарч байна, хурдан утсаа аваарай."
+    }
+  ],
+  "爬": [
+    {
+      "chinese": "秋高气爽的时候去爬山最舒服。",
+      "pinyin": "Qiūgāo-qìshuǎng de shíhou qù páshān zuì shūfu.",
+      "mongolian": "Намрын сэрүүн тунгалаг өдрүүдээр ууланд авирах хамгийн сайхан."
+    },
+    {
+      "chinese": "我们一口气爬到了山顶看日出。",
+      "pinyin": "Wǒmen yìkǒuqì pá dào le shāndǐng kàn rìchū.",
+      "mongolian": "Бид амьсгаа даран уулын оргил дээр гарч нар мандахыг харлаа."
+    }
+  ],
+  "山": [
+    {
+      "chinese": "那座山上的树秋天会变成金黄色。",
+      "pinyin": "Nà zuò shān shang de shù qiūtiān huì biànchéng jīnhuángsè.",
+      "mongolian": "Тэр уулын модод намар алтан шаргал өнгөтэй болдог."
+    },
+    {
+      "chinese": "山脚下有一条清澈的小溪。",
+      "pinyin": "Shānjiǎo xià yǒu yì tiáo qīngchè de xiǎoxī.",
+      "mongolian": "Уулын бэлд тунгалаг жижиг горхи урсдаг."
+    }
+  ],
+  "碰": [
+    {
+      "chinese": "真巧，今天在超市碰见老同学了！",
+      "pinyin": "Zhēn qiǎo, jīntiān zài chāoshì pèngjiàn lǎo tóngxué le!",
+      "mongolian": "Ямар сонин тохиол вэ, өнөөдөр супермаркетад хуучин ангийнхантайгаа таарчихлаа!"
+    },
+    {
+      "chinese": "小心点，别把桌子上的杯子碰倒了。",
+      "pinyin": "Xiǎoxīn diǎn, bié bǎ zhuōzi shang de bēizi pèng dǎo le.",
+      "mongolian": "Болгоомжтой байгаарай, ширээн дээрх аягыг шүргээд унагачив."
+    }
+  ],
+  "骑": [
+    {
+      "chinese": "天气好时我喜欢骑共享单车上班。",
+      "pinyin": "Tiānqì hǎo shí wǒ xǐhuan qí gòngxiǎng dānchē shàngbān.",
+      "mongolian": "Цаг агаар сайхан үед би түрээсийн дугуй унаад ажилдаа явах дуртай."
+    },
+    {
+      "chinese": "在蒙古草原上骑马是一种享受。",
+      "pinyin": "Zài Měnggǔ cǎoyuán shang qímǎ shì yì zhǒng xiǎngshòu.",
+      "mongolian": "Монголын тал нутагт морь унах нь үнэхээр таатай мэдрэмж."
+    }
+  ],
+  "青": [
+    {
+      "chinese": "现在越来越多的青少年喜欢打羽毛球。",
+      "pinyin": "Xiànzài yuèláiyuè duō de qīngshàonián xǐhuan dǎ yǔmáoqiú.",
+      "mongolian": "Одоо улам олон өсвөр насныхан бадминтон тоглох дуртай болж байна."
+    },
+    {
+      "chinese": "请多吃点绿色蔬菜和青菜。",
+      "pinyin": "Qǐng duō chī diǎn lǜsè shūcài hé qīngcài.",
+      "mongolian": "Ногоон хүнсний ногоо, байцаа сайн идээрэй."
+    }
+  ],
+  "鞋": [
+    {
+      "chinese": "这双白色运动鞋既轻便又好看。",
+      "pinyin": "Zhè shuāng báisè yùndòngxié jì qīngbiàn yòu hǎokàn.",
+      "mongolian": "Энэ цагаан пүүз хөнгөн бөгөөд гоёмсог харагдаж байна."
+    },
+    {
+      "chinese": "进门后请先换上拖鞋。",
+      "pinyin": "Jìnmén hòu qǐng xiān huànshàng tuōxié.",
+      "mongolian": "Хаалгаар орсныхоо дараа гэрийн шаахайгаа өмсөөрэй."
+    }
+  ],
+  "育": [
+    {
+      "chinese": "学校体育场每天早上六点对外开放。",
+      "pinyin": "Xuéxiào tǐyùchǎng měitiān zǎoshang liù diǎn duìwài kāifàng.",
+      "mongolian": "Сургуулийн цэнгэлдэх хүрээлэн өглөө бүр 6 цагт нээгддэг."
+    },
+    {
+      "chinese": "家庭教育对孩子的成长非常关键。",
+      "pinyin": "Jiātíng jiàoyù duì háizi de chéngzhǎng fēicháng guānjiàn.",
+      "mongolian": "Гэр бүлийн хүмүүжил хүүхдийн өсөлт хөгжилд туйлын чухал."
+    }
+  ],
+  "讲": [
+    {
+      "chinese": "王教授讲课非常生动有趣。",
+      "pinyin": "Wáng jiàoshòu jiǎngkè fēicháng shēngdòng yǒuqù.",
+      "mongolian": "Ван профессор хичээлээ маш амьд сонирхолтой заадаг."
+    },
+    {
+      "chinese": "有空给我讲讲你在国外留学的经历吧。",
+      "pinyin": "Yǒu kòng gěi wǒ jiǎngjiang nǐ zài guówài liúxué de jīnglì ba.",
+      "mongolian": "Зав гарвал надад гадаадад суралцсан туршлагаасаа ярьж өгөөч."
+    }
+  ],
+  "挺": [
+    {
+      "chinese": "这家店的服务态度挺好的。",
+      "pinyin": "Zhè jiā diàn de fúwù tàidù tǐng hǎo de.",
+      "mongolian": "Энэ дэлгүүрийн үйлчилгээний соёл тун сайн юм."
+    },
+    {
+      "chinese": "今天工作任务挺重，可能要加会儿班。",
+      "pinyin": "Jīntiān gōngzuò rènwu tǐng zhòng, kěnéng yào jiāhuìr bān.",
+      "mongolian": "Өнөөдрийн ажил нэлээд их байна, жаахан илүү цагаар сууж магадгүй."
+    }
+  ],
+  "夜": [
+    {
+      "chinese": "昨天夜里下了一场暴雨。",
+      "pinyin": "Zuótiān yèlǐ xià le yì chǎng bàoyǔ.",
+      "mongolian": "Өнгөрсөн шөнө ширүүн аадар бороо орлоо."
+    },
+    {
+      "chinese": "不要经常熬夜，早睡早起身体好。",
+      "pinyin": "Bú yào jīngcháng áoyè, zǎoshuì-zǎoqǐ shēntǐ hǎo.",
+      "mongolian": "Байнга шөнө орой болтол сэрүүн бүү суу, эрт унтаж эрт босвол эрүүл мэндэд сайн."
+    }
+  ],
+  "音": [
+    {
+      "chinese": "学习汉语时声调和发音很重要。",
+      "pinyin": "Xuéxí Hànyǔ shí shēngdiào hé fāyīn hěn zhòngyào.",
+      "mongolian": "Хятад хэл сурахад хөг болон дуудлага их чухал."
+    },
+    {
+      "chinese": "周末我买到了音乐会的门票。",
+      "pinyin": "Zhōumò wǒ mǎidào le yīnyuèhuì de ménpiào.",
+      "mongolian": "Амралтын өдрөөр би концертын тасалбар авч чадлаа."
+    }
+  ],
+  "咱": [
+    {
+      "chinese": "走吧，咱们去楼下喝杯热茶。",
+      "pinyin": "Zǒu ba, zánmen qù lóuxià hē bēi rè chá.",
+      "mongolian": "Явъя даа, бид доошоо бууж халуун цай ууцгаая."
+    },
+    {
+      "chinese": "咱们俩想到一块儿去了！",
+      "pinyin": "Zánmen liǎ xiǎngdào yíkuàir qù le!",
+      "mongolian": "Хоёулаа яг адилхан бодож байна шүү!"
+    }
+  ],
+  "组": [
+    {
+      "chinese": "明天小组讨论由张组长主持。",
+      "pinyin": "Míngtiān xiǎozǔ tǎolùn yóu Zhāng zǔzhǎng zhǔchí.",
+      "mongolian": "Маргаашийн багийн хэлэлцүүлгийг Жан ахлагч удирдана."
+    },
+    {
+      "chinese": "请试着用这三个生词组成一个句子。",
+      "pinyin": "Qǐng shìzhe yòng zhè sān ge shēngcí zǔchéng yí ge jùzi.",
+      "mongolian": "Энэ гурван шинэ үгийг ашиглаад нэг өгүүлбэр зохиож үзнэ үү."
+    }
+  ],
+  "饿": [
+    {
+      "chinese": "快到中午了，我肚子都饿得咕咕叫了。",
+      "pinyin": "Kuài dào zhōngwǔ le, wǒ dùzi dōu è de gūgū jiào le.",
+      "mongolian": "Үд болчих гээд гэдэс өлсөөд хоржигнож эхэллээ."
+    },
+    {
+      "chinese": "别饿着肚子工作，先吃点饼干垫垫。",
+      "pinyin": "Bié èzhe dùzi gōngzuò, xiān chī diǎn bǐnggān diàndian.",
+      "mongolian": "Өлөн ходоодтой битгий ажилла, эхлээд жаахан жигнэмэг идчих."
+    }
+  ],
+  "耳": [
+    {
+      "chinese": "冬天出门戴上耳罩，耳朵就不会冻疼了。",
+      "pinyin": "Dōngtiān chūmén dàishàng ěrzhào, ěrduo jiù bú huì dòngténg le.",
+      "mongolian": "Өвөл гарахдаа чихэвч зүүвэл чих даарч өвдөхгүй."
+    },
+    {
+      "chinese": "地铁上请戴上耳机听视频。",
+      "pinyin": "Dìtiě shang qǐng dàishàng ěrjī tīng shìpín.",
+      "mongolian": "Метронд бичлэг үзэхдээ чихэвчээ зүүнэ үү."
+    }
+  ],
+  "朵": [
+    {
+      "chinese": "他送了妈妈一朵漂亮的康乃馨。",
+      "pinyin": "Tā sòng le māma yì duǒ piàoliang de kāngnǎixīn.",
+      "mongolian": "Тэр ээждээ гоё баглаа цэцэг бэлэглэжээ."
+    },
+    {
+      "chinese": "小兔子的两只耳朵长长的。",
+      "pinyin": "Xiǎotùzi de liǎng zhī ěrduo chángcháng de.",
+      "mongolian": "Бяцхан туулайн хоёр чих урт урт байдаг."
+    }
+  ],
+  "烧": [
+    {
+      "chinese": "他昨晚有点发烧，今天请假在家休息。",
+      "pinyin": "Tā zuówǎn yǒudiǎn fāshāo, jīntiān qǐngjià zài jiā xiūxi.",
+      "mongolian": "Тэр өнгөрсөн шөнө жаахан халуурсан тул өнөөдөр чөлөө авч гэртээ амарч байна."
+    },
+    {
+      "chinese": "请把这壶水烧开再泡茶。",
+      "pinyin": "Qǐng bǎ zhè hú shuǐ shāo kāi zài pàochá.",
+      "mongolian": "Энэ данхтай усыг буцалгасны дараа цайгаа идээшүүлээрэй."
+    }
+  ],
+  "假": [
+    {
+      "chinese": "下个月学校放假一周，你打算去哪儿玩？",
+      "pinyin": "Xià ge yuè xuéxiào fàngjià yì zhōu, nǐ dǎsuàn qù nǎr wán?",
+      "mongolian": "Ирэх сард сургууль долоо хоног амарна, чи хаашаа аялах бодолтой байна?"
+    },
+    {
+      "chinese": "他家里有事，向公司请了一天假。",
+      "pinyin": "Tā jiālǐ yǒu shì, xiàng gōngsī qǐng le yì tiān jià.",
+      "mongolian": "Тэр гэр бүлийн ажил гарсан тул ажлаасаа нэг өдрийн чөлөө авлаа."
+    }
+  ],
+  "封": [
+    {
+      "chinese": "请帮我把这封挂号信寄出去。",
+      "pinyin": "Qǐng bāng wǒ bǎ zhè fēng guàhàoxìn jì chūqù.",
+      "mongolian": "Надад энэ баталгаат захидлыг илгээгээд өгнө үү."
+    },
+    {
+      "chinese": "大雪过后，高速公路暂时封闭了。",
+      "pinyin": "Dàxuě guòhòu, gāosù gōnglù zànshí fēngbì le.",
+      "mongolian": "Их цасны дараа хурдны замыг түр хаалаа."
+    }
+  ],
+  "净": [
+    {
+      "chinese": "刚拖完地，屋里看起来特别干净。",
+      "pinyin": "Gāng tuō wán dì, wūlǐ kàn qǐlái tèbié gānjìng.",
+      "mongolian": "Саяхан шалаа арчсаны дараа өрөө үнэхээр цэвэрхэн харагдаж байна."
+    },
+    {
+      "chinese": "洗完的衣服要确保冲干净洗衣液。",
+      "pinyin": "Xǐ wán de yīfu yào quèbǎo chōng gānjìng xǐyīyè.",
+      "mongolian": "Хувцсаа угаасны дараа угаалгын шингэнийг нь бүрэн зайлж арилгаарай."
+    }
+  ],
+  "刚": [
+    {
+      "chinese": "真可惜，公交车刚刚开走。",
+      "pinyin": "Zhēn kěxī, gōngjiāochē gānggāng kāizǒu.",
+      "mongolian": "Харамсалтай юм, автобус дөнгөж сая хөдлөөд явчихлаа."
+    },
+    {
+      "chinese": "我刚下飞机，正准备取行李。",
+      "pinyin": "Wǒ gāng xià fēijī, zhèng zhǔnbèi qǔ xíngli.",
+      "mongolian": "Би дөнгөж онгоцноос буулаа, ачаагаа авахаар бэлдэж байна."
+    }
+  ],
+  "根": [
+    {
+      "chinese": "根据天气预报，明后两天有中雨。",
+      "pinyin": "Gēnjù tiānqì yùbào, míng hòu liǎng tiān yǒu zhōngyǔ.",
+      "mongolian": "Цаг агаарын урьдчилсан мэдээгээр маргааш нөгөөдөр дунд зэргийн бороотой."
+    },
+    {
+      "chinese": "他递给我一根香蕉当加餐。",
+      "pinyin": "Tā dì gěi wǒ yì gēn xiāngjiāo dāng jiācān.",
+      "mongolian": "Тэр надад зууш болгоод нэг банан өглөө."
+    }
+  ],
+  "据": [
+    {
+      "chinese": "买东西时记得保留好小票凭据。",
+      "pinyin": "Mǎi dōngxi shí jìde bǎoliú hǎo xiǎopiào píngjù.",
+      "mongolian": "Юм худалдаж авахдаа баримтаа сайн хадгалж аваарай."
+    },
+    {
+      "chinese": "据说这家面馆已经有三十年历史了。",
+      "pinyin": "Jùshuō zhè jiā miànguǎn yǐjīng yǒu sānshí nián lìshǐ le.",
+      "mongolian": "Ярианаас үзэхэд энэ гоймонгийн газар хэдийн 30 жилийн түүхтэй гэнэ."
+    }
+  ],
+  "斤": [
+    {
+      "chinese": "请问这种苹果多少钱一斤？",
+      "pinyin": "Qǐngwèn zhè zhǒng píngguǒ duōshao qián yì jīn?",
+      "mongolian": "Уучлаарай, энэ төрлийн алим хагас килограмм нь хэд вэ?"
+    },
+    {
+      "chinese": "这箱樱桃大概有两公斤重。",
+      "pinyin": "Zhè xiāng yīngtáo dàgài yǒu liǎng gōngjīn zhòng.",
+      "mongolian": "Энэ хайрцагтай интоор ойролцоогоор хоёр килограмм жинтэй."
+    }
+  ],
+  "故": [
+    {
+      "chinese": "爷爷睡前常给小孙子讲民间故事。",
+      "pinyin": "Yéye shuìqián cháng gěi xiǎo sūnzi jiǎng mínjiān gùshi.",
+      "mongolian": "Өвөө унтахын өмнө ач хүүдээ ардын үлгэр ярьж өгдөг."
+    },
+    {
+      "chinese": "好久不见，我的故乡变化真大啊。",
+      "pinyin": "Hǎojiǔ bú jiàn, wǒ de gùxiāng biànhuà zhēn dà a.",
+      "mongolian": "Уулзалгүй удлаа, миний төрсөн нутаг үнэхээр их өөрчлөгджээ."
+    }
+  ],
+  "刮": [
+    {
+      "chinese": "今天风刮得特别大，帽子差点吹跑。",
+      "pinyin": "Jīntiān fēng guā de tèbié dà, màozi chàdiǎn chuīpǎo.",
+      "mongolian": "Өнөөдөр салхи үнэхээр ширүүн үлээж, малгай маань хийсэх дөхлөө."
+    },
+    {
+      "chinese": "每天早上爸爸都会用电动剃须刀刮胡子。",
+      "pinyin": "Měitiān zǎoshang bàba dōu huì yòng diàndòng tìxūdāo guā húzi.",
+      "mongolian": "Аав өглөө бүр цахилгаан сахлын машинаар сахлаа авдаг."
+    }
+  ],
+  "害": [
+    {
+      "chinese": "别害怕，有我陪着你一起上去。",
+      "pinyin": "Bié hàipà, yǒu wǒ péizhe nǐ yìqǐ shàngqù.",
+      "mongolian": "Бүү ай, би чамтай хамт гарна шүү дээ."
+    },
+    {
+      "chinese": "抽烟对肺部健康危害很大。",
+      "pinyin": "Chōuyān duì fèibù jiànkāng wēihài hěn dà.",
+      "mongolian": "Тамхи татах нь уушгины эрүүл мэндэд маш их хор хөнөөлтэй."
+    }
+  ],
+  "怕": [
+    {
+      "chinese": "我最怕冬天的早上离开被窝。",
+      "pinyin": "Wǒ zuì pà dōngtiān de zǎoshang líkāi bèiwō.",
+      "mongolian": "Өвлийн өглөө дулаан хөнжлөөсөө босохоос л хамгийн их халширдаг."
+    },
+    {
+      "chinese": "快一点，我怕路上堵车会迟到。",
+      "pinyin": "Kuài yìdiǎn, wǒ pà lùshang dǔchē huì chídào.",
+      "mongolian": "Хурдлаарай, зам түгжрээд хоцорчих вий гэж санаа зовж байна."
+    }
+  ],
+  "像": [
+    {
+      "chinese": "外面好像开始下小雨了。",
+      "pinyin": "Wàimiàn hǎoxiàng kāishǐ xià xiǎoyǔ le.",
+      "mongolian": "Гадаа шиврээ бороо орж эхэлсэн бололтой."
+    },
+    {
+      "chinese": "大家都说她笑起来很像她妈妈。",
+      "pinyin": "Dàjiā dōu shuō tā xiào qǐlái hěn xiàng tā māma.",
+      "mongolian": "Хүмүүс түүнийг инээхээрээ ээжтэйгээ яг адилхан гэдэг."
+    }
+  ],
+  "码": [
+    {
+      "chinese": "请问我的取件码是多少？",
+      "pinyin": "Qǐngwèn wǒ de qǔjiànmǎ shì duōshao?",
+      "mongolian": "Уучлаарай, миний илгээмж авах код хэд вэ?"
+    },
+    {
+      "chinese": "这双鞋42码的还有货吗？",
+      "pinyin": "Zhè shuāng xié sìshí'èr mǎ de hái yǒu huò ma?",
+      "mongolian": "Энэ гуталны 42 размер нь байгаа юу?"
+    }
+  ],
+  "适": [
+    {
+      "chinese": "这件毛衣大小刚刚合适。",
+      "pinyin": "Zhè jiàn máoyī dàxiǎo gānggāng héshì.",
+      "mongolian": "Энэ ноосон цамц хэмжээ нь яг сайхан таарч байна."
+    },
+    {
+      "chinese": "周末找个合适的时间我们见一面。",
+      "pinyin": "Zhōumò zhǎo ge héshì de shíjiān wǒmen jiàn yí miàn.",
+      "mongolian": "Амралтын өдрөөр тохиромжтой цаг олоод уулзацгаая."
+    }
+  ],
+  "河": [
+    {
+      "chinese": "晚饭后沿着河边散步特别惬意。",
+      "pinyin": "Wǎnfàn hòu yánzhe hébiān sànbù tèbié qièyì.",
+      "mongolian": "Оройн хоолны дараа голын эрэг даган алхах үнэхээр таатай."
+    },
+    {
+      "chinese": "那条小河里的水清澈见底。",
+      "pinyin": "Nà tiáo xiǎohé lǐ de shuǐ qīngchè jiàndǐ.",
+      "mongolian": "Тэр жижиг голын ус ёроол нь харагдах шахам тунгалаг."
+    }
+  ],
+  "板": [
+    {
+      "chinese": "老师在黑板上写了几个例句。",
+      "pinyin": "Lǎoshī zài hēibǎn shang xiě le jǐ ge lìjù.",
+      "mongolian": "Багш самбар дээр хэдэн жишээ өгүүлбэр бичлээ."
+    },
+    {
+      "chinese": "公司的老板对员工非常关照。",
+      "pinyin": "Gōngsī de lǎobǎn duì yuángōng fēicháng guānzhào.",
+      "mongolian": "Компанийн захирал ажилчиддаа маш анхаарал халамж тавьдаг."
+    }
+  ],
+  "护": [
+    {
+      "chinese": "出国旅行一定要保管好护照。",
+      "pinyin": "Chūguó lǚxíng yídìng yào bǎoguǎn hǎo hùzhào.",
+      "mongolian": "Гадаадад аялахдаа гадаад паспортоо заавал сайн хадгалж яваарай."
+    },
+    {
+      "chinese": "保护环境需要每个人从身边小事做起。",
+      "pinyin": "Bǎohù huánjìng xūyào měi ge rén cóng shēnbiān xiǎoshì zuòqǐ.",
+      "mongolian": "Байгаль орчноо хамгаалахын тулд хүн бүр энгийн жижиг зүйлээс эхлэх хэрэгтэй."
+    }
+  ],
+  "迎": [
+    {
+      "chinese": "欢迎大家随时来内蒙古做客。",
+      "pinyin": "Huānyíng dàjiā suíshí lái Nèiměnggǔ zuòkè.",
+      "mongolian": "Та бүхнийг хэзээ ч ирж зочлоход баяртай байх болно."
+    },
+    {
+      "chinese": "这种物美价廉的商品很受顾客欢迎。",
+      "pinyin": "Zhè zhǒng wùměi-jiàlián de shāngpǐn hěn shòu gùkè huānyíng.",
+      "mongolian": "Чанартай бөгөөд хямд үнэтэй энэ бараа үйлчлүүлэгчдийн таашаалд их нийцдэг."
+    }
+  ],
+  "黄": [
+    {
+      "chinese": "我买了一件明亮的黄色雨衣。",
+      "pinyin": "Wǒ mǎi le yí jiàn míngliàng de huángsè yǔyī.",
+      "mongolian": "Би тод шар өнгийн борооны цув худалдаж авсан."
+    },
+    {
+      "chinese": "秋天马路两旁落满了金黄的银杏叶。",
+      "pinyin": "Qiūtiān mǎlù liǎngpáng luòmǎn le jīnhuáng de yínxìng yè.",
+      "mongolian": "Намар замын хоёр талаар алтан шар гинкго навчис унаж дүүрдэг."
+    }
+  ],
+  "答": [
+    {
+      "chinese": "这个问题谁能站起来回答一下？",
+      "pinyin": "Zhège wèntí shéi néng zhàn qǐlái huídá yíxià?",
+      "mongolian": "Энэ асуултад хэн босоод хариулж чадах вэ?"
+    },
+    {
+      "chinese": "请先把试卷后面的选择题答完。",
+      "pinyin": "Qǐng xiān bǎ shìjuàn hòumiàn de xuǎnzétí dáwán.",
+      "mongolian": "Эхлээд шалгалтын хуудасны арын сонгох асуултуудыг дуусгаарай."
+    }
+  ],
+  "或": [
+    {
+      "chinese": "周末我们可以去看电影或者去逛公园。",
+      "pinyin": "Zhōumò wǒmen kěyǐ qù kàn diànyǐng huòzhě qù guàng gōngyuán.",
+      "mongolian": "Амралтын өдрөөр бид кино үзэж эсвэл цэцэрлэгт хүрээлэнгээр зугаалж болно."
+    },
+    {
+      "chinese": "你喝热茶或者凉白开都可以。",
+      "pinyin": "Nǐ hē rè chá huòzhě liáng báikāi dōu kěyǐ.",
+      "mongolian": "Чи халуун цай эсвэл буцалгасан хүйтэн ус аль алийг нь ууж болно."
+    }
+  ],
+  "急": [
+    {
+      "chinese": "别着急，慢慢想一定能找到办法。",
+      "pinyin": "Bié zháojí, mànmàn xiǎng yídìng néng zhǎodào bànfǎ.",
+      "mongolian": "Битгий яар, тайван бодвол заавал арга нь олдоно."
+    },
+    {
+      "chinese": "不好意思，我有点急事得先走一步。",
+      "pinyin": "Bù hǎoyìsi, wǒ yǒudiǎn jíshì děi xiān zǒu yí bù.",
+      "mongolian": "Уучлаарай, яаралтай ажил гарчихлаа, түрүүлээд явах хэрэгтэй байна."
+    }
+  ],
+  "乎": [
+    {
+      "chinese": "今天的考题几乎都是课堂上讲过的。",
+      "pinyin": "Jīntiān de kǎotí jīhū dōu shì kètáng shang jiǎngguo de.",
+      "mongolian": "Өнөөдрийн шалгалтын асуултууд бараг бүгд хичээл дээр үзсэн сэдвүүд байлаа."
+    },
+    {
+      "chinese": "真正的朋友会在乎你的感受。",
+      "pinyin": "Zhēnzhèng de péngyou huì zàihu nǐ de gǎnshòu.",
+      "mongolian": "Жинхэнэ найз чиний мэдрэмжийг анхаарч ойлгодог."
+    }
+  ],
+  "季": [
+    {
+      "chinese": "一年有春夏秋冬四个季节。",
+      "pinyin": "Yì nián yǒu chūn xià qiū dōng sì ge jìjié.",
+      "mongolian": "Нэг жилд хавар, зун, намар, өвөл гэсэн дөрвөн улирал бий."
+    },
+    {
+      "chinese": "换季的时候容易感冒，注意保暖。",
+      "pinyin": "Huànjì de shíhou róngyì gǎnmào, zhùyì bǎonuǎn.",
+      "mongolian": "Улирал солигдох үеэр ханиад хүрэх амархан тул дулаан хувцаслаарай."
+    }
+  ],
+  "检": [
+    {
+      "chinese": "发邮件之前再仔细检查一遍附件。",
+      "pinyin": "Fā yóujiàn zhīqián zài zǐxì jiǎnchá yíbiàn fùjiàn.",
+      "mongolian": "Имэйл илгээхийнхээ өмнө хавсралт файлаа дахин нягталж шалгаарай."
+    },
+    {
+      "chinese": "乘坐地铁需要通过安全检查。",
+      "pinyin": "Chéngzuò dìtiě xūyào tōngguò ānquán jiǎnchá.",
+      "mongolian": "Метронд суухын тулд аюулгүй байдлын шалгалтаар орох шаардлагатай."
+    }
+  ],
+  "角": [
+    {
+      "chinese": "以前坐公交车只要几角钱。",
+      "pinyin": "Yǐqián zuò gōngjiāochē zhǐ yào jǐ jiǎo qián.",
+      "mongolian": "Өмнө нь автобусанд суухад хэдхэн мөнгө ордог байсан."
+    },
+    {
+      "chinese": "书架放在客厅的东北角。",
+      "pinyin": "Shūjià fàng zài kètīng de dōngběijiǎo.",
+      "mongolian": "Номын тавиурыг зочны өрөөний зүүн хойд буланд тавьсан."
+    }
+  ],
+  "脚": [
+    {
+      "chinese": "新买的皮鞋有点磨脚，贴个创可贴吧。",
+      "pinyin": "Xīn mǎi de píxié yǒudiǎn mó jiǎo, tiē ge chuāngkětiē ba.",
+      "mongolian": "Шинэ арьсан гутал хөл жаахан холгоод байна, шархны наалт наая."
+    },
+    {
+      "chinese": "进门脱鞋后可以把脚放在软垫上。",
+      "pinyin": "Jìnmén tuōxié hòu kěyǐ bǎ jiǎo fàng zài ruǎndiàn shang.",
+      "mongolian": "Орж ирээд гутлаа тайлсны дараа зөөлөн дэвсгэр дээр гишгээрэй."
+    }
+  ],
+  "街": [
+    {
+      "chinese": "这条商业街晚上灯火通明，非常热闹。",
+      "pinyin": "Zhè tiáo shāngyèjiē wǎnshang dēnghuǒ-tōngmíng, fēicháng rènào.",
+      "mongolian": "Энэ худалдааны гудамж орой гэрэлтүүлэг дүүрэн, маш хөл хөдөлгөөнтэй байдаг."
+    },
+    {
+      "chinese": "周日我约了闺蜜去逛街买秋装。",
+      "pinyin": "Zhōurì wǒ yuē le guīmì qù guàngjiē mǎi qiūzhuāng.",
+      "mongolian": "Ням гарагт би дотнын найзтайгаа дэлгүүр хэсэж намрын хувцас авахаар тохирсон."
+    }
+  ],
+  "婚": [
+    {
+      "chinese": "我表哥下个月十号要结婚了。",
+      "pinyin": "Wǒ biǎogē xià ge yuè shí hào yào jiéhūn le.",
+      "mongolian": "Миний үеэл ах ирэх сарын 10-нд хуримлаж гэрлэнэ."
+    },
+    {
+      "chinese": "祝贺你们新婚快乐，白头偕老！",
+      "pinyin": "Zhùhè nǐmen xīnhūn kuàilè, báitóu-xiélǎo!",
+      "mongolian": "Та хоёрт хуримын баярын мэнд хүргэж, урт удаан жаргалтай амьдралыг хүсье!"
+    }
+  ],
+  "束": [
+    {
+      "chinese": "电影晚上十点钟结束。",
+      "pinyin": "Diànyǐng wǎnshang shí diǎnzhōng jiéshù.",
+      "mongolian": "Кино орой 10 цагт дуусна."
+    },
+    {
+      "chinese": "毕业那天朋友送了我一大束向日葵。",
+      "pinyin": "Bìyè nà tiān péngyou sòng le wǒ yí dà shù xiàngrìkuí.",
+      "mongolian": "Төгсөлтийн өдөр найз маань надад том баглаа наранцэцэг бэлэглэсэн."
+    }
+  ],
+  "借": [
+    {
+      "chinese": "我从图书馆借了两本关于历史的书。",
+      "pinyin": "Wǒ cóng túshūguǎn jiè le liǎng běn guānyú lìshǐ de shū.",
+      "mongolian": "Би номын сангаас түүхийн тухай хоёр ном зээлж авсан."
+    },
+    {
+      "chinese": "借你的充电宝用一下行吗？",
+      "pinyin": "Jiè nǐ de chōngdiànbǎo yòng yíxià xíng ma?",
+      "mongolian": "Зөөврийн цэнэглэгчийг чинь түр хэрэглэж болох уу?"
+    }
+  ],
+  "句": [
+    {
+      "chinese": "这句俗语用在这里非常恰当。",
+      "pinyin": "Zhè jù súyǔ yòng zài zhèlǐ fēicháng qiàdàng.",
+      "mongolian": "Энэ зүйр үгийг энд хэрэглэх нь маш оновчтой байна."
+    },
+    {
+      "chinese": "请问这句话用中文怎么说？",
+      "pinyin": "Qǐngwèn zhège huà yòng Zhōngwén zěnme shuō?",
+      "mongolian": "Энэ өгүүлбэрийг хятадаар яаж хэлдэг вэ?"
+    }
+  ],
+  "卡": [
+    {
+      "chinese": "坐地铁刷交通卡或者手机都可以。",
+      "pinyin": "Zuò dìtiě shuā jiāotōngkǎ huòzhě shǒujī dōu kěyǐ.",
+      "mongolian": "Метронд суухдаа тээврийн карт эсвэл утсаа уншуулж болно."
+    },
+    {
+      "chinese": "这里的网络有点卡，视频加载很慢。",
+      "pinyin": "Zhèlǐ de wǎngluò yǒudiǎn kǎ, shìpín jiāzài hěn màn.",
+      "mongolian": "Эндхийн интернэт жаахан гацаад бичлэг удаан уншиж байна."
+    }
+  ],
+  "渴": [
+    {
+      "chinese": "走了这么久，我好渴，买瓶水吧。",
+      "pinyin": "Zǒu le zhème jiǔ, wǒ hǎo kě, mǎi píng shuǐ ba.",
+      "mongolian": "Ийм удаан алхаад ам цангачихлаа, нэг ус худалдаж авъя."
+    },
+    {
+      "chinese": "口渴的时候喝白开水比喝甜饮料好。",
+      "pinyin": "Kǒukě de shíhou hē báikāishuǐ bǐ hē tián yǐnliào hǎo.",
+      "mongolian": "Цангасан үед чихэртэй ундаанаас илүү энгийн ус уусан нь дээр."
+    }
+  ],
+  "刻": [
+    {
+      "chinese": "现在三点一刻，离出发还有半小时。",
+      "pinyin": "Xiànzài sān diǎn yí kè, lí chūfā hái yǒu bàn xiǎoshí.",
+      "mongolian": "Одоо 3 цаг 15 минут болж байна, хөдлөхөд хагас цаг үлдлээ."
+    },
+    {
+      "chinese": "那次难忘的旅行给我留下了深刻的印象。",
+      "pinyin": "Nà cì nánwàng de lǚxíng gěi wǒ liúxià le shēnkè de yìnxiàng.",
+      "mongolian": "Тэр мартагдашгүй аялал надад гүн сэтгэгдэл үлдээсэн."
+    }
+  ],
+  "哭": [
+    {
+      "chinese": "小弟弟摔了一跤，委屈得哭了起来。",
+      "pinyin": "Xiǎo dìdi shuāi le yì jiāo, wěiqu de kū le qǐlái.",
+      "mongolian": "Бага дүү маань унаад гомдсондоо уйлчихлаа."
+    },
+    {
+      "chinese": "这部电影的结局感动得我差点哭了。",
+      "pinyin": "Zhè bù diànyǐng de jiéjú gǎndòng de wǒ chàdiǎn kū le.",
+      "mongolian": "Энэ киноны төгсгөл сэтгэл хөдөлгөөд би уйлах дөхлөө."
+    }
+  ],
+  "筷": [
+    {
+      "chinese": "他来中国不久就学会了用筷子。",
+      "pinyin": "Tā lái Zhōngguó bùjiǔ jiù xuéhuì le yòng kuàizi.",
+      "mongolian": "Тэр Хятадад ирээд удаагүй ч савх барьж сурсан."
+    },
+    {
+      "chinese": "桌子上少了一双筷子，我去厨房拿。",
+      "pinyin": "Zhuōzi shang shǎo le yì shuāng kuàizi, wǒ qù chúfáng ná.",
+      "mongolian": "Ширээн дээр нэг хос савх дутуу байна, гал тогооноос аваад ирье."
+    }
+  ],
+  "矿": [
+    {
+      "chinese": "爬山的时候每人最好带两瓶矿泉水。",
+      "pinyin": "Páshān de shíhou měirén zuìhǎo dài liǎng píng kuàngquánshuǐ.",
+      "mongolian": "Ууланд авирахдаа хүн бүр хоёр сав эрдэст ус авч явбал сайн."
+    },
+    {
+      "chinese": "超市冷柜里的冰矿泉水卖得最快。",
+      "pinyin": "Chāoshì lěngguì lǐ de bīng kuàngquánshuǐ mài de zuì kuài.",
+      "mongolian": "Дэлгүүрийн хөргөгчний хүйтэн эрдэст ус хамгийн хурдан зарагддаг."
+    }
+  ],
+  "泉": [
+    {
+      "chinese": "冬天和家人一起去泡温泉真放松。",
+      "pinyin": "Dōngtiān hé jiārén yìqǐ qù pào wēnquán zhēn fàngsōng.",
+      "mongolian": "Өвөл гэр бүлээрээ халуун рашаанд орох нь үнэхээр сайхан амралт болдог."
+    },
+    {
+      "chinese": "山谷里有一股清甜的泉水。",
+      "pinyin": "Shāngǔ lǐ yǒu yì gǔ qīngtián de quánshuǐ.",
+      "mongolian": "Уулын хөндийд цэнгэг амттай булаг ундардаг."
+    }
+  ],
+  "礼": [
+    {
+      "chinese": "我给妈妈挑了一份生日礼物。",
+      "pinyin": "Wǒ gěi māma tiāo le yí fèn shēngrì lǐwù.",
+      "mongolian": "Би ээждээ төрсөн өдрийн бэлэг сонголоо."
+    },
+    {
+      "chinese": "见了长辈要懂得基本礼貌。",
+      "pinyin": "Jiàn le zhǎngbèi yào dǒngde jīběn lǐmào.",
+      "mongolian": "Ахмад хүмүүстэй уулзахдаа үндсэн хүндэтгэлийн ёсыг мэддэг байх хэрэгтэй."
+    }
+  ],
+  "历": [
+    {
+      "chinese": "我桌子上放着一本新的台历。",
+      "pinyin": "Wǒ zhuōzi shang fàngzhe yì běn xīn de táilì.",
+      "mongolian": "Миний ширээн дээр шинэ ширээний хуанли тавиастай байгаа."
+    },
+    {
+      "chinese": "西安是一座拥有悠久历史的城市。",
+      "pinyin": "Xī'ān shì yí zuò yōngyǒu yōujiǔ lìshǐ de chéngshì.",
+      "mongolian": "Сиань бол эртний баялаг түүхтэй хот юм."
+    }
+  ],
+  "史": [
+    {
+      "chinese": "我很喜欢看中国古代历史故事。",
+      "pinyin": "Wǒ hěn xǐhuan kàn Zhōngguó gǔdài lìshǐ gùshi.",
+      "mongolian": "Би эртний Хятадын түүхэн түүх унших дуртай."
+    },
+    {
+      "chinese": "图书馆三楼全是历史类图书。",
+      "pinyin": "Túshūguǎn sān lóu quán shì lìshǐ lèi túshū.",
+      "mongolian": "Номын сангийн 3-р давхар бүхэлдээ түүхийн номнуудтай."
+    }
+  ],
+  "脸": [
+    {
+      "chinese": "每天早晚我都会用温水洗脸。",
+      "pinyin": "Měitiān zǎowǎn wǒ dōu huì yòng wēnshuǐ xǐliǎn.",
+      "mongolian": "Өглөө орой бүр би бүлээн усаар нүүрээ угаадаг."
+    },
+    {
+      "chinese": "小姑娘听完夸奖，脸一下子红了。",
+      "pinyin": "Xiǎo gūniang tīngwán kuājiǎng, liǎn yíxiàzi hóng le.",
+      "mongolian": "Охин магтаал сонсоод царай нь гэнэт улайчихлаа."
+    }
+  ],
+  "凉": [
+    {
+      "chinese": "秋风一吹，屋子里变得凉快多了。",
+      "pinyin": "Qiūfēng yì chuī, wūzi lǐ biànde liángkuai duō le.",
+      "mongolian": "Намрын сэрүүн салхи үлээхээр өрөө дотор хамаагүй сэрүүхэн болдог."
+    },
+    {
+      "chinese": "菜凉了不好吃，趁热吃吧。",
+      "pinyin": "Cài liáng le bù hǎochī, chèn rè chī ba.",
+      "mongolian": "Хоол хөрчихвөл амтгүй болно шүү, халуун дээр нь идээрэй."
+    }
+  ],
+  "辆": [
+    {
+      "chinese": "爸爸去年新买了一辆家用轿车。",
+      "pinyin": "Bàba qùnián xīn mǎi le yí liàng jiāyòng jiàochē.",
+      "mongolian": "Аав маань өнгөрсөн жил гэр бүлийн шинэ суудлын машин авсан."
+    },
+    {
+      "chinese": "楼下停着几辆共享单车。",
+      "pinyin": "Lóuxià tíngzhe jǐ liàng gòngxiǎng dānchē.",
+      "mongolian": "Орцны доор хэдэн түрээсийн дугуй зогсож байна."
+    }
+  ],
+  "聊": [
+    {
+      "chinese": "下班后我们找家茶馆坐下来聊聊。",
+      "pinyin": "Xiàbān hòu wǒmen zhǎo jiā cháguǎn zuò xiàlái liáoliao.",
+      "mongolian": "Ажлаа тараад цайны газар сууж жаахан яриа өрнүүлье."
+    },
+    {
+      "chinese": "周末一个人在家看电视真无聊。",
+      "pinyin": "Zhōumò yí ge rén zài jiā kàn diànshì zhēn wúliáo.",
+      "mongolian": "Амралтын өдрөөр гэртээ ганцаараа зурагт үзэх үнэхээр уйтгартай юм."
+    }
+  ],
+  "邻": [
+    {
+      "chinese": "新搬来的邻居非常热心，常帮我们收快递。",
+      "pinyin": "Xīn bān lái de línjū fēicháng rèxīn, cháng bāng wǒmen shōu kuàidì.",
+      "mongolian": "Шинээр нүүж ирсэн хөрш их сайхан сэтгэлтэй, бидний илгээмжийг байнга хүлээж авч өгдөг."
+    },
+    {
+      "chinese": "邻居家的小狗每天早上都跟我打招呼。",
+      "pinyin": "Línjū jiā de xiǎogǒu měitiān zǎoshang dōu gēn wǒ dǎ zhāohu.",
+      "mongolian": "Хөршийн жижиг нохой өглөө бүр надтай мэндэлдэг юм шиг харагддаг."
+    }
+  ],
+  "居": [
+    {
+      "chinese": "这里的居住环境十分安静舒适。",
+      "pinyin": "Zhèlǐ de jūzhù huánjìng shífēn ānjìng shūshì.",
+      "mongolian": "Эндхийн амьдрах орчин тун нам гүм, тав тухтай."
+    },
+    {
+      "chinese": "他居然在这么短的时间内就学会了骑车！",
+      "pinyin": "Tā jūrán zài zhème duǎn de shíjiān nèi jiù xuéhuì le qíchē!",
+      "mongolian": "Тэр ийм богино хугацаанд дугуй унаж сурчихна гэж хэн санах билээ!"
+    }
+  ],
+  "留": [
+    {
+      "chinese": "他来中国留学已经三年了。",
+      "pinyin": "Tā lái Zhōngguó liúxué yǐjīng sān nián le.",
+      "mongolian": "Тэр Хятадад суралцахаар ирээд хэдийн гурван жил болжээ."
+    },
+    {
+      "chinese": "方便的话请留一下您的联系方式。",
+      "pinyin": "Fāngbiàn dehuà qǐng liú yíxià nín de liánxì fāngshì.",
+      "mongolian": "Боломжтой бол та холбогдох дугаараа үлдээнэ үү."
+    }
+  ],
+  "马": [
+    {
+      "chinese": "请稍等一下，我马上就下去。",
+      "pinyin": "Qǐng shāoděng yíxià, wǒ mǎshàng jiù xiàqù.",
+      "mongolian": "Түр хүлээгээрэй, би яг одоо доошоо буулаа."
+    },
+    {
+      "chinese": "在宽阔的草原上骑马奔跑太爽了。",
+      "pinyin": "Zài kuānkuò de cǎoyuán shang qímǎ bēnpǎo tài shuǎng le.",
+      "mongolian": "Уудам талд морь унаад давхих үнэхээр гайхалтай."
+    }
+  ],
+  "满": [
+    {
+      "chinese": "顾客对这家酒店的服务非常满意。",
+      "pinyin": "Gùkè duì zhè jiā jiǔdiàn de fúwù fēicháng mǎnyì.",
+      "mongolian": "Үйлчлүүлэгчид энэ зочид буудлын үйлчилгээнд сэтгэл хангалуун байдаг."
+    },
+    {
+      "chinese": "杯子里倒满了热气腾腾的奶茶。",
+      "pinyin": "Bēizi lǐ dàomǎn le rèqì-téngténg de nǎichá.",
+      "mongolian": "Аяганд халуун уур савссан сүүтэй цай дүүрэн хийжээ."
+    }
+  ],
+  "毛": [
+    {
+      "chinese": "外面的天气这么冷，穿件厚毛衣吧。",
+      "pinyin": "Wàimiàn de tiānqì zhème lěng, chuān jiàn hòu máoyī ba.",
+      "mongolian": "Гадаа ийм хүйтэн байна, зузаан ноосон цамц өмсөөрэй."
+    },
+    {
+      "chinese": "这只小白猫的毛摸起来特别软。",
+      "pinyin": "Zhè zhī xiǎo báimāo de máo mō qǐlái tèbié ruǎn.",
+      "mongolian": "Энэ цагаан муурын үс нь хүрэхэд их зөөлхөн."
+    }
+  ],
+  "拍": [
+    {
+      "chinese": "站在这里拍照背景特别好看！",
+      "pinyin": "Zhàn zài zhèlǐ pāizhào bèijǐng tèbié hǎokàn!",
+      "mongolian": "Энд зогсоод зураг авахуулбал арын дэвсгэр нь үнэхээр гоё гарна!"
+    },
+    {
+      "chinese": "麻烦您帮我们俩拍一张合影好吗？",
+      "pinyin": "Máfan nín bāng wǒmen liǎ pāi yì zhāng héyǐng hǎo ma?",
+      "mongolian": "Уучлаарай, бид хоёрын хамт зургийг дараад өгөөч?"
+    }
+  ],
+  "盘": [
+    {
+      "chinese": "请给我们端一盘清炒时蔬。",
+      "pinyin": "Qǐng gěi wǒmen duān yì pán qīngchǎo shíshū.",
+      "mongolian": "Бидэнд нэг таваг шинэ ногооны хуурга авчирч өгнө үү."
+    },
+    {
+      "chinese": "电脑重要资料别忘了存到移动硬盘里。",
+      "pinyin": "Diànnǎo zhòngyào zīliào bié wàng le cún dào yídòng yìngpán lǐ.",
+      "mongolian": "Компьютерийн чухал мэдээллээ зөөврийн дискэндээ хуулж хадгалахаа бүү мартаарай."
+    }
+  ],
+  "胖": [
+    {
+      "chinese": "过节吃得太多，感觉自己胖了两斤。",
+      "pinyin": "Guòjié chī de tài duō, gǎnjué zìjǐ pàng le liǎng jīn.",
+      "mongolian": "Баяраар хэтэрхий их идээд нэг килограмм таргалчихсан шиг санагдаж байна."
+    },
+    {
+      "chinese": "那只胖乎乎的橘猫天天在院子里晒太阳。",
+      "pinyin": "Nà zhī pànghūhū de júmāo tiāntiān zài yuànzi lǐ shài tàiyáng.",
+      "mongolian": "Тэр бүдүүн шар муур өдөр бүр хашаанд наранд ээж хэвтдэг."
+    }
+  ],
+  "啤": [
+    {
+      "chinese": "夏天晚上吃烧烤的时候大家都喜欢喝冰啤酒。",
+      "pinyin": "Xiàtiān wǎnshang chī shāokǎo de shíhou dàjiā dōu xǐhuan hē bīng píjiǔ.",
+      "mongolian": "Зуны орой шорлог идэхдээ хүмүүс хүйтэн шар айраг уух дуртай."
+    },
+    {
+      "chinese": "服务员，请来两瓶冰镇啤酒。",
+      "pinyin": "Fúwùyuán, qǐng lái liǎng píng bīngzhèn píjiǔ.",
+      "mongolian": "Үйлчлэгч ээ, хоёр шил хүйтэн шар айраг авъя."
+    }
+  ],
+  "奇": [
+    {
+      "chinese": "真奇怪，钥匙刚才明明还放在桌上呢。",
+      "pinyin": "Zhēn qíguài, yàoshi gāngcái míngmíng hái fàng zài zhuō shang ne.",
+      "mongolian": "Ямар хачин юм бэ, саяхан л ширээн дээр байсан түлхүүр алга болчихлоо."
+    },
+    {
+      "chinese": "小孩子对世界上的事物总是充满好奇。",
+      "pinyin": "Xiǎo háizi duì shìjiè shang de shìwù zǒngshì chōngmǎn hàoqí.",
+      "mongolian": "Бага насны хүүхэд дэлхий ертөнцийн зүйлсийг үргэлж сониучирхан хардаг."
+    }
+  ],
+  "怪": [
+    {
+      "chinese": "别怪他，其实他也是无心的。",
+      "pinyin": "Bié guài tā, qíshí tā yě shì wúxīn de.",
+      "mongolian": "Түүнийг бүү буруутгаарай, үнэндээ санаатай биш байсан юм."
+    },
+    {
+      "chinese": "今天天气怪冷的，出门别忘了围围巾。",
+      "pinyin": "Jīntiān tiānqì guài lěng de, chūmén bié wàng le wéi wéijīn.",
+      "mongolian": "Өнөөдөр цаг агаар их л жихүүн байна, гарахдаа ороолтоо зүүгээрэй."
+    }
+  ],
+  "铅": [
+    {
+      "chinese": "做数学草稿的时候最好用铅笔写。",
+      "pinyin": "Zuò shùxué cǎogǎo de shíhou zuìhǎo yòng qiānbǐ xiě.",
+      "mongolian": "Математикийн ноорог хийхдээ харандаагаар бичих нь хамгийн тохиромжтой."
+    },
+    {
+      "chinese": "请问谁有削铅笔刀可以借我用一下？",
+      "pinyin": "Qǐngwèn shéi yǒu xiāo qiānbǐdāo kěyǐ jiè wǒ yòng yíxià?",
+      "mongolian": "Хэнд харандаа үзүүрлэгч байгаа вэ, түр хэрэглүүлээч?"
+    }
+  ],
+  "清": [
+    {
+      "chinese": "清晨的空气特别清新，让人神清气爽。",
+      "pinyin": "Qīngchén de kōngqì tèbié qīngxīn, ràng rén shénqīng-qìshuǎng.",
+      "mongolian": "Өглөө эрт агаар туйлын цэвэр тунгалаг, сэргэг байдаг."
+    },
+    {
+      "chinese": "请把地址写清楚，免得快递送错。",
+      "pinyin": "Qǐng bǎ dìzhǐ xiě qīngchu, miǎnde kuàidì sòngcuò.",
+      "mongolian": "Илгээмж андуурагдаж очихоос сэргийлээд хаягаа тодорхой бичээрэй."
+    }
+  ],
+  "楚": [
+    {
+      "chinese": "电话里声音太小，我没听清楚。",
+      "pinyin": "Diànhuà lǐ shēngyīn tài xiǎo, wǒ méi tīng qīngchu.",
+      "mongolian": "Утасны дуу хэтэрхий сул болохоор би тод сонсож чадсангүй."
+    },
+    {
+      "chinese": "这件事的来龙去脉我现在才搞清楚。",
+      "pinyin": "Zhè jiàn shì de láilóng-qùmài wǒ xiànzài cái gǎo qīngchu.",
+      "mongolian": "Энэ хэргийн учир шалтгааныг би сая л нэг тодорхой ойлголоо."
+    }
+  ],
+  "秋": [
+    {
+      "chinese": "秋天不冷不热，是一年中最舒适的季节。",
+      "pinyin": "Qiūtiān bù lěng bú rè, shì yì nián zhōng zuì shūshì de jìjié.",
+      "mongolian": "Намар сэрүүхэн ч биш халуун ч биш, жилийн хамгийн таатай улирал."
+    },
+    {
+      "chinese": "今年中秋节我们全家一起赏月吃月饼。",
+      "pinyin": "Jīnnián Zhōngqiūjié wǒmen quánjiā yìqǐ shǎngyuè chī yuèbǐng.",
+      "mongolian": "Энэ жилийн намрын дунд сарын баяраар манай гэр бүлээрээ сар харж сарны боов иднэ."
+    }
+  ],
+  "裙": [
+    {
+      "chinese": "这条浅蓝色的连衣裙很衬你的肤色。",
+      "pinyin": "Zhè tiáo qiǎnlánsè de liányīqún hěn chèn nǐ de fūsè.",
+      "mongolian": "Энэ цайвар цэнхэр даашинз чиний царайнд их гоё зохиж байна."
+    },
+    {
+      "chinese": "这条裙子夏天穿起来又凉爽又大方。",
+      "pinyin": "Zhè tiáo qúnzi xiàtiān chuān qǐlái yòu liángshuǎng yòu dàfāng.",
+      "mongolian": "Энэ юбка зундаа өмсөхөд сэрүүхэн бөгөөд их дэгжин харагддаг."
+    }
+  ],
+  "伞": [
+    {
+      "chinese": "看天色要下雨了，门口有伞记得拿着。",
+      "pinyin": "Kàn tiānsè yào xiàyǔ le, ménkǒu yǒu sǎn jìde názhe.",
+      "mongolian": "Тэнгэр бүрхэж бороо орох гэж байна, үүдэнд байгаа шүхрийг аваад яваарай."
+    },
+    {
+      "chinese": "阳光太刺眼时可以撑一把遮阳伞。",
+      "pinyin": "Yángguāng tài cìyǎn shí kěyǐ chēng yì bǎ zhēyángsǎn.",
+      "mongolian": "Нар хэт хурц үед нарны шүхэр барьж болно."
+    }
+  ],
+  "沙": [
+    {
+      "chinese": "客厅的新沙发坐起来特别软。",
+      "pinyin": "Kètīng de xīn shāfā zuò qǐlái tèbié ruǎn.",
+      "mongolian": "Зочны өрөөний шинэ буйдан суухад үнэхээр зөөлхөн."
+    },
+    {
+      "chinese": "夏天孩子们在海边沙滩上堆城堡。",
+      "pinyin": "Xiàtiān háizimen zài hǎibiān shātān shang duī chéngbǎo.",
+      "mongolian": "Зуны цагт хүүхдүүд далайн эргийн элсэн дээр цайз барьж тоглодог."
+    }
+  ],
+  "勺": [
+    {
+      "chinese": "喝汤的时候用这个小勺子比较方便。",
+      "pinyin": "Hētāng de shíhou yòng zhège xiǎo sháozi bǐjiào fāngbiàn.",
+      "mongolian": "Шөл уухдаа энэ жижиг халбагыг хэрэглэвэл илүү эвтэйхэн."
+    },
+    {
+      "chinese": "咖啡里加一勺糖和一点牛奶刚刚好。",
+      "pinyin": "Kāfēi lǐ jiā yì sháo táng hé yìdiǎn niúnǎi gānggāng hǎo.",
+      "mongolian": "Кофендоо нэг халбага элсэн чихэр, бага зэрэг сүү нэмбэл яг таарна."
+    }
+  ],
+  "世": [
+    {
+      "chinese": "世界这么大，我想多出去看看。",
+      "pinyin": "Shìjiè zhème dà, wǒ xiǎng duō chūqù kànkan.",
+      "mongolian": "Дэлхий ертөнц ийм том болохоор олон газраар аялж үзэхийг хүсдэг."
+    },
+    {
+      "chinese": "世界杯足球赛每四年举办一次。",
+      "pinyin": "Shìjièbēi zúqiúsài měi sì nián jǔbàn yí cì.",
+      "mongolian": "Хөлбөмбөгийн дэлхийн аварга шалгаруулах тэмцээн дөрвөн жилд нэг удаа болдог."
+    }
+  ],
+  "瘦": [
+    {
+      "chinese": "坚持跑步两个月后，他明显瘦了。",
+      "pinyin": "Jiānchí pǎobù liǎng ge yuè hòu, tā míngxiǎn shòu le.",
+      "mongolian": "Хоёр сар тууштай гүйсний дараа тэр мэдэгдэхүйц турсан байна."
+    },
+    {
+      "chinese": "我买了一块比较瘦的猪里脊肉做菜。",
+      "pinyin": "Wǒ mǎi le yí kuài bǐjiào shòu de zhū lǐjǐròu zuòcài.",
+      "mongolian": "Хоол хийх гээд би харьцангуй өөх багатай гахайн мах худалдаж авлаа."
+    }
+  ],
+  "叔": [
+    {
+      "chinese": "门卫王叔叔每天早上都会笑着问好。",
+      "pinyin": "Ménwèi Wáng shūshu měitiān zǎoshang dōu huì xiàozhe wènhǎo.",
+      "mongolian": "Жижүүр Ван ах өглөө бүр инээмсэглэн мэндэлдэг."
+    },
+    {
+      "chinese": "叔叔周末开车带我们去郊外钓鱼。",
+      "pinyin": "Shūshu zhōumò kāichē dài wǒmen qù jiāowài diàoyú.",
+      "mongolian": "Ах амралтын өдрөөр биднийг машинаар хотын зах руу загасчлахаар авч явсан."
+    }
+  ],
+  "树": [
+    {
+      "chinese": "炎热的下午大家喜欢坐在大树下乘凉。",
+      "pinyin": "Yánrè de xiàwǔ dàjiā xǐhuan zuò zài dàshù xià chéngliáng.",
+      "mongolian": "Халуун үдээс хойш хүмүүс том модны сүүдэрт сууж сэрүүцэх дуртай."
+    },
+    {
+      "chinese": "春天我们在院子里种了两棵小苹果树。",
+      "pinyin": "Chūntiān wǒmen zài yuànzi lǐ zhòng le liǎng kē xiǎo píngguǒshù.",
+      "mongolian": "Хавар бид хашаандаа хоёр жижиг алимны мод суулгасан."
+    }
+  ],
+  "刷": [
+    {
+      "chinese": "早晚刷牙是保护牙齿的好习惯。",
+      "pinyin": "Zǎowǎn shuāyá shì bǎohù yáchǐ de hǎo xíguàn.",
+      "mongolian": "Өглөө орой шүдээ угаах нь шүдээ хамгаалах сайн зуршил."
+    },
+    {
+      "chinese": "进地铁站时把手机刷卡码对准机器。",
+      "pinyin": "Jìn dìtiězhàn shí bǎ shǒujī shuākǎmǎ duìzhǔn jīqì.",
+      "mongolian": "Метронд орохдоо утасныхаа кодыг уншигчид ойртуулаарай."
+    }
+  ],
+  "阳": [
+    {
+      "chinese": "今天阳光明媚，把湿衣服拿去阳台晒吧。",
+      "pinyin": "Jīntiān yángguāng míngmèi, bǎ shī yīfu ná qù yángtái shài ba.",
+      "mongolian": "Өнөөдөр нарлаг сайхан байна, чийгтэй хувцсаа тагт дээр гаргаж хатаая."
+    },
+    {
+      "chinese": "夏天的太阳很毒，出门记得涂防晒霜。",
+      "pinyin": "Xiàtiān de tàiyáng hěn dú, chūmén jìde tú fángshàishuāng.",
+      "mongolian": "Зуны нар их хурц тул гарахдаа нарны тос түрхэхээ санаарай."
+    }
+  ],
+  "糖": [
+    {
+      "chinese": "奶奶给我抓了一把水果糖。",
+      "pinyin": "Nǎinai gěi wǒ zhuā le yì bǎ shuǐguǒtáng.",
+      "mongolian": "Эмээ надад атга жимсний чихэр өглөө."
+    },
+    {
+      "chinese": "我喝奶茶一般点三分糖，不想太甜。",
+      "pinyin": "Wǒ hē nǎichá yìbān diǎn sānfēn táng, bù xiǎng tài tián.",
+      "mongolian": "Би сүүтэй цай уухдаа хэт чихэрлэг биш, гучин хувийн сахартайгаар захиалдаг."
+    }
+  ],
+  "甜": [
+    {
+      "chinese": "这个季节的西瓜又沙又甜。",
+      "pinyin": "Zhège jìjié de xīguā yòu shā yòu tián.",
+      "mongolian": "Энэ улирлын тарвас үйрмэг бөгөөд үнэхээр чихэрлэг юм."
+    },
+    {
+      "chinese": "小宝宝熟睡的时候嘴角带着甜甜的笑。",
+      "pinyin": "Xiǎo bǎobao shúshuì de shíhou zuǐjiǎo dàizhe tiántián de xiào.",
+      "mongolian": "Бяцхан хүүхэд бөх унтаж байхдаа амныхаа буланд эгдүүтэй инээмсэглэл тодруулжээ."
+    }
+  ],
+  "腿": [
+    {
+      "chinese": "昨天爬了五个小时山，今天腿还有点酸。",
+      "pinyin": "Zuótiān pá le wǔ ge xiǎoshí shān, jīntiān tuǐ hái yǒudiǎn suān.",
+      "mongolian": "Өчигдөр таван цаг ууланд авирсан чинь өнөөдөр хөл маань хөндүүр хэвээр байна."
+    },
+    {
+      "chinese": "这家炸鸡店的香辣鸡腿堡很好吃。",
+      "pinyin": "Zhè jiā zhájīdiàn de xiānglà jītuǐbǎo hěn hǎochī.",
+      "mongolian": "Энэ шарсан тахианы газрын халуун ногоотой тахианы гуятай бургер их амттай."
+    }
+  ],
+  "碗": [
+    {
+      "chinese": "刚出锅的拉面好香，我能吃两大碗。",
+      "pinyin": "Gāng chūguō de lāmiàn hǎo xiāng, wǒ néng chī liǎng dà wǎn.",
+      "mongolian": "Дөнгөж чанасан татсан гоймон сайхан үнэртэж байна, би хоёр том аягыг ч идчихнэ."
+    },
+    {
+      "chinese": "晚饭后我负责洗碗，弟弟负责擦桌子。",
+      "pinyin": "Wǎnfàn hòu wǒ fùzé xǐwǎn, dìdi fùzé cā zhuōzi.",
+      "mongolian": "Оройн хоолны дараа би аяга тавгаа угааж, дүү маань ширээгээ арчдаг."
+    }
+  ],
+  "屋": [
+    {
+      "chinese": "外边风大，快进屋里暖和暖和。",
+      "pinyin": "Wàibian fēng dà, kuài jìn wūlǐ nuǎnhuo-nuǎnhuo.",
+      "mongolian": "Гадаа салхи их байна, хурдан өрөөндөө орж дулаац."
+    },
+    {
+      "chinese": "这间小屋虽然不大，但布置得很温馨。",
+      "pinyin": "Zhè jiān xiǎowū suīrán bú dà, dàn bùzhì de hěn wēnxīn.",
+      "mongolian": "Энэ жижиг өрөө хэдий жижигхэн ч маш дулаахан тохилог засагджээ."
+    }
+  ],
+  "澡": [
+    {
+      "chinese": "踢完球出了一身汗，回家先洗个热水澡。",
+      "pinyin": "Tī wán qiú chū le yì shēn hàn, huí jiā xiān xǐ ge rèshuǐzǎo.",
+      "mongolian": "Хөлбөмбөг тоглоод бүх бие хөлөрчихлөө, гэртээ ороод халуун шүршүүрт оръё."
+    },
+    {
+      "chinese": "睡前洗个澡会让你睡得更踏实。",
+      "pinyin": "Shuìqián xǐ ge zǎo huì ràng nǐ shuì de gèng tāshi.",
+      "mongolian": "Унтахынхаа өмнө усанд орвол илүү тайван бөх унтдаг."
+    }
+  ],
+  "瓜": [
+    {
+      "chinese": "冰镇西瓜是夏天的标配水果。",
+      "pinyin": "Bīngzhèn xīguā shì xiàtiān de biāopèi shuǐguǒ.",
+      "mongolian": "Хүйтэн тарвас бол зуны салшгүй жимс юм."
+    },
+    {
+      "chinese": "今天炒一盘黄瓜炒鸡蛋吧。",
+      "pinyin": "Jīntiān chǎo yì pán huángguā chǎo jīdàn ba.",
+      "mongolian": "Өнөөдөр өргөст хэмх өндөгтэй хууръя."
+    }
+  ],
+  "夏": [
+    {
+      "chinese": "夏天夜里大家喜欢去夜市逛逛。",
+      "pinyin": "Xiàtiān yèlǐ dàjiā xǐhuan qù yèshì guàngguang.",
+      "mongolian": "Зуны орой хүмүүс шөнийн захаар зугаалах дуртай."
+    },
+    {
+      "chinese": "今年夏季我打算在一家书店兼职。",
+      "pinyin": "Jīnnián xiàjì wǒ dǎsuàn zài yì jiā shūdiàn jiānzhí.",
+      "mongolian": "Энэ зун би номын дэлгүүрт цагийн ажил хийх бодолтой байгаа."
+    }
+  ],
+  "香": [
+    {
+      "chinese": "剥开一根熟透的香蕉闻起来好香。",
+      "pinyin": "Bāokāi yì gēn shútòu de xiāngjiāo wén qǐlái hǎo xiāng.",
+      "mongolian": "Сайн боловсорсон бананыг хальслахад ямар сайхан үнэртдэг юм бэ."
+    },
+    {
+      "chinese": "厨房里飘出阵阵红烧肉的香味。",
+      "pinyin": "Chúfáng lǐ piāochū zhènzhèn hóngshāoròu de xiāngwèi.",
+      "mongolian": "Гал тогооноос жигнэсэн гахайн махны сайхан үнэр ханхалж байна."
+    }
+  ],
+  "蕉": [
+    {
+      "chinese": "运动前吃一根香蕉可以快速补充能量。",
+      "pinyin": "Yùndòng qián chī yì gēn xiāngjiāo kěyǐ kuàisù bǔchōng néngliàng.",
+      "mongolian": "Дасгал хийхийн өмнө банан идэхэд эрч хүч хурдан сэргэдэг."
+    },
+    {
+      "chinese": "果盘里放着苹果、橙子和香蕉。",
+      "pinyin": "Guǒpán lǐ fàngzhe píngguǒ, chéngzi hé xiāngjiāo.",
+      "mongolian": "Жимсний тавган дээр алим, жүрж, банан тавиастай байна."
+    }
+  ],
+  "区": [
+    {
+      "chinese": "我们小区门口就有公交车站，出行很方便。",
+      "pinyin": "Wǒmen xiǎoqū ménkǒu jiù yǒu gōngjiāochēzhàn, chūxíng hěn fāngbiàn.",
+      "mongolian": "Манай хотхоны үүдэнд автобусны буудал байдаг тул явахад их амар."
+    },
+    {
+      "chinese": "这两张图片的区别其实非常明显。",
+      "pinyin": "Zhè liǎng zhāng túpiàn de qūbié qíshí fēicháng míngxiǎn.",
+      "mongolian": "Энэ хоёр зургийн ялгаа үнэндээ маш тод харагдаж байна."
+    }
+  ],
+  "闻": [
+    {
+      "chinese": "我每天早晨边喝咖啡边看手机新闻。",
+      "pinyin": "Wǒ měitiān zǎochén biān hē kāfēi biān kàn shǒujī xīnwén.",
+      "mongolian": "Би өглөө бүр кофе уунгаа утсаараа мэдээ уншдаг."
+    },
+    {
+      "chinese": "刚出炉的面包闻上去特别诱人。",
+      "pinyin": "Gāng chūlú de miànbāo wén shàngqù tèbié yòurén.",
+      "mongolian": "Шарах шүүгээнээс дөнгөж гарсан талх үнэхээр арааны шүлс асгаруулам үнэртэж байна."
+    }
+  ],
+  "鲜": [
+    {
+      "chinese": "菜市场早上六点送来的蔬菜最新鲜。",
+      "pinyin": "Càishìchǎng zǎoshang liù diǎn sònglái de shūcài zuì xīnxiān.",
+      "mongolian": "Зах дээр өглөө 6 цагт ирдэг ногоонууд хамгийн шинэхэн байдаг."
+    },
+    {
+      "chinese": "这道清汤鱼丸尝起来又鲜又嫩。",
+      "pinyin": "Zhè dào qīngtāng yúwán cháng qǐlái yòu xiān yòu nèn.",
+      "mongolian": "Энэ загасны бөөрөнхий махтай шөл амттай бөгөөд зөөлөн юм."
+    }
+  ],
+  "李": [
+    {
+      "chinese": "在机场托运完大件行李，我们就轻松了。",
+      "pinyin": "Zài jīchǎng tuōyùn wán dàjiàn xíngli, wǒmen jiù qīngsōng le.",
+      "mongolian": "Нисэх буудал дээр том ачаагаа бүртгүүлчихвэл бидний гар суларна."
+    },
+    {
+      "chinese": "夏天的李子酸酸甜甜的，很开胃。",
+      "pinyin": "Xiàtiān de lǐzi suānsuān-tiántián de, hěn kāiwèi.",
+      "mongolian": "Зуны чавга исгэлэн чихэрлэг амттай, хоолны дуршил сайн нэмдэг."
+    }
+  ],
+  "选": [
+    {
+      "chinese": "这学期我选了一门中国书法课。",
+      "pinyin": "Zhè xuéqī wǒ xuǎn le yì mén Zhōngguó shūfǎ kè.",
+      "mongolian": "Энэ улиралд би Хятад уран бичлэгийн хичээл сонгож авсан."
+    },
+    {
+      "chinese": "网上商品太多了，都不知道选哪家好。",
+      "pinyin": "Wǎngshang shāngpǐn tài duō le, dōu bù zhīdào xuǎn nǎ jiā hǎo.",
+      "mongolian": "Онлайн дэлгүүрт бараа хэт олон болохоор алийг нь сонгохоо мэдэхээ байлаа."
+    }
+  ],
+  "择": [
+    {
+      "chinese": "面对这么多机会，做出选择并不容易。",
+      "pinyin": "Miànduì zhème duō jīhuì, zuòchū xuǎnzé bìng bù róngyì.",
+      "mongolian": "Ийм олон боломж дундаас зөв сонголт хийх амаргүй."
+    },
+    {
+      "chinese": "如果可以重新选择，你还会来这里吗？",
+      "pinyin": "Rúguǒ kěyǐ chóngxīn xuǎnzé, nǐ hái huì lái zhèlǐ ma?",
+      "mongolian": "Хэрэв дахин сонгох боломж байсан бол чи дахиад энд ирэх үү?"
+    }
+  ],
+  "牙": [
+    {
+      "chinese": "晚上吃完甜食一定要记得刷牙。",
+      "pinyin": "Wǎnshang chīwán tiánshí yídìng yào jìde shuāyá.",
+      "mongolian": "Орой чихэрлэг зүйл идсэний дараа заавал шүдээ угаагаарай."
+    },
+    {
+      "chinese": "我约了周六上午去医院洗牙。",
+      "pinyin": "Wǒ yuē le zhōuliù shàngwǔ qù yīyuàn xǐyá.",
+      "mongolian": "Би бямба гарагийн өглөө эмнэлэгт шүдээ цэвэрлүүлэхээр цаг авсан."
+    }
+  ],
+  "羊": [
+    {
+      "chinese": "蒙古的手抓羊肉做法简单但特别香。",
+      "pinyin": "Měnggǔ de shǒuzhuā yángròu zuòfǎ jiǎndān dàn tèbié xiāng.",
+      "mongolian": "Монголын чанасан хонины мах хийхэд энгийн боловч маш сайхан амттай."
+    },
+    {
+      "chinese": "小山坡上有一群白色的绵羊在吃草。",
+      "pinyin": "Xiǎo shānpō shang yǒu yì qún báisè de miányáng zài chīcǎo.",
+      "mongolian": "Жижиг толгод дээр сүрэг цагаан хонь өвс идэж байна."
+    }
+  ],
+  "养": [
+    {
+      "chinese": "我家里养了一只非常粘人的布偶猫。",
+      "pinyin": "Wǒ jiālǐ yǎng le yì zhī fēicháng niánrén de bù'ǒumāo.",
+      "mongolian": "Манайх гэртээ их эрх муур тэжээдэг."
+    },
+    {
+      "chinese": "每天保持喝足够水的好习惯，非常养人。",
+      "pinyin": "Měitiān bǎochí hē zúgòu shuǐ de hǎo xíguàn, fēicháng yǎngrén.",
+      "mongolian": "Өдөр бүр хангалттай ус уух зуршил бие махбодийг сайн тэтгэдэг."
+    }
+  ],
+  "求": [
+    {
+      "chinese": "公司对这个职位要求会说流利中文。",
+      "pinyin": "Gōngsī duì zhège zhíwèi yāoqiú huì shuō liúlì Zhōngwén.",
+      "mongolian": "Компани энэ албан тушаалд хятадаар чөлөөтэй ярьдаг байх шаардлага тавьдаг."
+    },
+    {
+      "chinese": "如果遇到困难，别不好意思向朋友求助。",
+      "pinyin": "Rúguǒ yùdào kùnnan, bié bù hǎoyìsi xiàng péngyou qiúzhù.",
+      "mongolian": "Бэрхшээл тулгарвал найзуудаасаа тусламж гуйхаас бүү санаа зов."
+    }
+  ],
+  "页": [
+    {
+      "chinese": "请把书翻到第四十五页。",
+      "pinyin": "Qǐng bǎ shū fān dào dì sìshíwǔ yè.",
+      "mongolian": "Номоо 45-р хуудас руу эргүүлнэ үү."
+    },
+    {
+      "chinese": "这份合同总共只有三页，很快就能看完。",
+      "pinyin": "Zhè fèn hétong zǒnggòng zhǐ yǒu sān yè, hěn kuài jiù néng kànwán.",
+      "mongolian": "Энэ гэрээ нийт гурван хуудастай тул хурдан уншиж дуусгана."
+    }
+  ],
+  "般": [
+    {
+      "chinese": "周末我一般九点多才起床。",
+      "pinyin": "Zhōumò wǒ yìbān jiǔ diǎn duō cái qǐchuáng.",
+      "mongolian": "Амралтын өдрүүдээр би ихэвчлэн 9 цаг өнгөрөөж босдог."
+    },
+    {
+      "chinese": "这家新开的餐厅味道很一般，没网上说的那么好。",
+      "pinyin": "Zhè jiā xīn kāi de cāntīng wèidào hěn yìbān, méi wǎngshang shuō de nàme hǎo.",
+      "mongolian": "Энэ шинэ зоогийн газрын хоол дундаж л юм, интернэтээр бичсэн шиг сүртэй биш байна."
+    }
+  ],
+  "直": [
+    {
+      "chinese": "从路口一直往前走大概五百米就是地铁站。",
+      "pinyin": "Cóng lùkǒu yìzhí wǎng qián zǒu dàgài wǔbǎi mǐ jiù shì dìtiězhàn.",
+      "mongolian": "Уулзвараас чигээрээ 500 метр алхахад метроны буудал бий."
+    },
+    {
+      "chinese": "他整个上午一直在忙着改报告。",
+      "pinyin": "Tā zhěnggè shàngwǔ yìzhí zài mángzhe gǎi bàogào.",
+      "mongolian": "Тэр бүтэн өглөөжин тайлангаа засаад завгүй байсан."
+    }
+  ],
+  "银": [
+    {
+      "chinese": "请问附近哪儿有工商银行的取款机？",
+      "pinyin": "Qǐngwèn fùjìn nǎr yǒu Gōngshāng Yínháng de qǔkuǎnjī?",
+      "mongolian": "Уучлаарай, ойрхон хаана банкны бэлэн мөнгөний машин байдаг вэ?"
+    },
+    {
+      "chinese": "她脖子上戴着一条精致的银项链。",
+      "pinyin": "Tā bózi shang dàizhe yì tiáo jīngzhì de yín xiàngliàn.",
+      "mongolian": "Тэр хүзүүндээ гоёмсог мөнгөн гинж зүүсэн байна."
+    }
+  ],
+  "饮": [
+    {
+      "chinese": "少喝碳酸饮料，对牙齿和肠胃都好。",
+      "pinyin": "Shǎo hē tànsuān yǐnliào, duì yáchǐ hé chángwèi dōu hǎo.",
+      "mongolian": "Хийжүүлсэн ундаа бага уувал шүд болон ходоодонд сайн."
+    },
+    {
+      "chinese": "健康饮食要注重荤素搭配。",
+      "pinyin": "Jiànkāng yǐnshí yào zhùzhòng hūnsù dāpèi.",
+      "mongolian": "Эрүүл зөв хооллолтод мах болон ногооны зохистой харьцааг анхаарах хэрэгтэй."
+    }
+  ],
+  "响": [
+    {
+      "chinese": "熬夜工作会影响第二天的工作效率。",
+      "pinyin": "Áoyè gōngzuò huì yǐngxiǎng dì èr tiān de gōngzuò xiàolǜ.",
+      "mongolian": "Шөнө орой сууж ажиллах нь маргаашийн ажлын бүтээмжид нөлөөлдөг."
+    },
+    {
+      "chinese": "门铃响了，去看看是不是快递到了。",
+      "pinyin": "Ménlíng xiǎng le, qù kànkan shì bu shì kuàidì dào le.",
+      "mongolian": "Хаалганы хонх дуугарлаа, хүргэлт ирсэн эсэхийг шалгаарай."
+    }
+  ],
+  "邮": [
+    {
+      "chinese": "我刚才把材料通过电子邮件发给你了。",
+      "pinyin": "Wǒ gāngcái bǎ cáiliào tōngguò diànzǐ yóujiàn fā gěi nǐ le.",
+      "mongolian": "Би дөнгөж сая материалаа чам руу имэйлээр илгээчихлээ."
+    },
+    {
+      "chinese": "这张老邮票我收藏了好多年。",
+      "pinyin": "Zhè zhāng lǎo yóupiào wǒ shōucáng le hǎoduō nián.",
+      "mongolian": "Би энэ хуучны шуудангийн маркийг олон жил цуглуулж хадгалсан."
+    }
+  ],
+  "戏": [
+    {
+      "chinese": "休息时间他喜欢玩一会儿手机游戏。",
+      "pinyin": "Xiūxi shíjiān tā xǐhuan wán yíhuìr shǒujī yóuxì.",
+      "mongolian": "Амралтын цагаараа тэр гар утасны тоглоом жаахан тоглох дуртай."
+    },
+    {
+      "chinese": "周末朋友叫我去剧院看京剧戏曲。",
+      "pinyin": "Zhōumò péngyou jiào wǒ qù jùyuàn kàn Jīngjù xìqǔ.",
+      "mongolian": "Амралтын өдрөөр найз маань намайг театрт Бээжин дуурь үзэхээр урьсан."
+    }
+  ],
+  "又": [
+    {
+      "chinese": "这家店的面条又便宜又好吃。",
+      "pinyin": "Zhè jiā diàn de miàntiáo yòu piányi yòu hǎochī.",
+      "mongolian": "Энэ газрын гоймон хямд бөгөөд үнэхээр амттай."
+    },
+    {
+      "chinese": "天阴沉沉的，好像又要下雨了。",
+      "pinyin": "Tiān yīnchénchén de, hǎoxiàng yòu yào xiàyǔ le.",
+      "mongolian": "Тэнгэр бүрхээд байна, дахиад бороо орох гээд байгаа бололтой."
+    }
+  ],
+  "羽": [
+    {
+      "chinese": "每周三下班后我都会和同事打羽毛球。",
+      "pinyin": "Měizhōu sān xiàbān hòu wǒ dōu huì hé tóngshì dǎ yǔmáoqiú.",
+      "mongolian": "Долоо хоног бүрийн лхагва гарагт ажлын дараа би хамт олонтойгоо бадминтон тоглодог."
+    },
+    {
+      "chinese": "北方的冬天必须要穿一件保暖的羽绒服。",
+      "pinyin": "Běifāng de dōngtiān bìxū yào chuān yí jiàn bǎonuǎn de yǔróngfú.",
+      "mongolian": "Хойд нутгийн өвөл заавал дулаан өдөн хүрэм өмсөх шаардлагатай."
+    }
+  ],
+  "言": [
+    {
+      "chinese": "多跟当地人交流对提高语言水平很有帮助。",
+      "pinyin": "Duō gēn dāngdìrén jiāoliú duì tígāo yǔyán shuǐpíng hěn yǒu bāngzhù.",
+      "mongolian": "Нутгийн хүмүүстэй их ярилцах нь хэлний түвшинг дээшлүүлэхэд их тустай."
+    },
+    {
+      "chinese": "掌握一门新语言就像打开了一扇新窗户。",
+      "pinyin": "Zhǎngwò yì mén xīn yǔyán jiù xiàng dǎkāi le yí shàn xīn chuānghu.",
+      "mongolian": "Шинэ хэл сурах нь яг л шинэ цонх нээхтэй адил."
+    }
+  ],
+  "遇": [
+    {
+      "chinese": "没想到在这座陌生的城市能遇到老乡。",
+      "pinyin": "Méi xiǎngdào zài zhè zuò mòshēng de chéngshì néng yùdào lǎoxiāng.",
+      "mongolian": "Ийм танихгүй хотод нутгийн хүнтэйгээ таарна гэж бодсонгүй."
+    },
+    {
+      "chinese": "学习过程中遇到不懂的问题要及时问老师。",
+      "pinyin": "Xuéxí guòchéng zhōng yùdào bù dǒng de wèntí yào jíshí wèn lǎoshī.",
+      "mongolian": "Суралцах явцдаа ойлгохгүй асуулт гарвал тэр дор нь багшаасаа асууж байгаарай."
+    }
+  ],
+  "愿": [
+    {
+      "chinese": "你愿意周末和我一起去图书馆自习吗？",
+      "pinyin": "Nǐ yuànyì zhōumò hé wǒ yìqǐ qù túshūguǎn zìxí ma?",
+      "mongolian": "Амралтын өдрөөр надтай хамт номын санд хичээл давтах уу?"
+    },
+    {
+      "chinese": "新年到了，我祝愿全家身体健康。",
+      "pinyin": "Xīnnián dào le, wǒ zhùyuàn quánjiā shēntǐ jiànkāng.",
+      "mongolian": "Шинэ жил ирлээ, гэр бүлийн бүх гишүүдэд эрүүл энхийг хүсэн ерөөе."
+    }
+  ],
+  "脏": [
+    {
+      "chinese": "下雨天走路小心点，别把白鞋弄脏了。",
+      "pinyin": "Xiàyǔtiān zǒulù xiǎoxīn diǎn, bié bǎ báixiē nòng zāng le.",
+      "mongolian": "Бороотой өдөр болгоомжтой алхаарай, цагаан пүүзээ бүү бохирдуулчихаарай."
+    },
+    {
+      "chinese": "规律运动对心脏健康特别有益。",
+      "pinyin": "Guīlǜ yùndòng duì xīnzàng jiànkāng tèbié yǒuyì.",
+      "mongolian": "Тогтмол дасгал хөдөлгөөн зүрхний эрүүл мэндэд онцгой тустай."
+    }
+  ],
+  "顾": [
+    {
+      "chinese": "奶奶生病了，妈妈留在家照顾她。",
+      "pinyin": "Nǎinai shēngbìng le, māma liú zài jiā zhàogù tā.",
+      "mongolian": "Эмээгийн бие өвдсөн тул ээж гэртээ үлдэж асарч байна."
+    },
+    {
+      "chinese": "我是这家咖啡馆的老顾客了。",
+      "pinyin": "Wǒ shì zhè jiā kāfēiguǎn de lǎo gùkè le.",
+      "mongolian": "Би энэ кофе шопын байнгын үйлчлүүлэгч."
+    }
+  ],
+  "终": [
+    {
+      "chinese": "努力准备了半年，终于通过了HSK考试！",
+      "pinyin": "Nǔlì zhǔnbèi le bàn nián, zhōngyú tōngguò le HSK kǎoshì!",
+      "mongolian": "Хагас жил хичээнгүй бэлдсэний эцэст HSK шалгалтандаа тэнцлээ!"
+    },
+    {
+      "chinese": "不管发生什么事，我都始终支持你。",
+      "pinyin": "Bùguǎn fāshēng shénme shì, wǒ dōu shǐzhōng zhīchí nǐ.",
+      "mongolian": "Юу ч тохиолдсон би үргэлж чамайг дэмжих болно."
+    }
+  ],
+  "种": [
+    {
+      "chinese": "这种新型笔记本电脑又轻续航又长。",
+      "pinyin": "Zhè zhǒng xīnxíng bǐjìběn diànnǎo yòu qīng xùháng yòu cháng.",
+      "mongolian": "Энэ төрлийн шинэ зөөврийн компьютер хөнгөн бөгөөд цэнэгээ удаан барьдаг."
+    },
+    {
+      "chinese": "爷爷在阳台的花盆里种了几棵绿植。",
+      "pinyin": "Yéye zài yángtái de huāpén lǐ zhòng le jǐ kē lǜzhí.",
+      "mongolian": "Өвөө тагтан дээрх цэцгийн саванд хэдэн ногоон ургамал тарьсан."
+    }
+  ],
+  "末": [
+    {
+      "chinese": "这个周末你打算在家休息还是出去玩？",
+      "pinyin": "Zhège zhōumò nǐ dǎsuàn zài jiā xiūxi háishi chūqù wán?",
+      "mongolian": "Энэ амралтын өдрөөр чи гэртээ амрах уу эсвэл гадагш гарч зугаалах уу?"
+    },
+    {
+      "chinese": "期末考试快到了，图书馆每天都坐满了人。",
+      "pinyin": "Qīmò kǎoshì kuài dào le, túshūguǎn měitiān dōu zuòmǎn le rén.",
+      "mongolian": "Улирлын шалгалт дөхөж байгаа тул номын сан өдөр бүр дүүрэн хүнтэй байна."
+    }
+  ],
+  "总": [
+    {
+      "chinese": "不管多忙，他每天总是抽出半小时看书。",
+      "pinyin": "Bùguǎn duō máng, tā měitiān zǒngshì chōuchū bàn xiǎoshí kànshū.",
+      "mongolian": "Хэдий завгүй байсан ч тэр өдөр бүр хагас цаг ном унших цаг заавал гаргадаг."
+    },
+    {
+      "chinese": "总的来说，这次旅行玩得非常开心。",
+      "pinyin": "Zǒngde láishuō, zhè cì lǚxíng wán de fēicháng kāixīn.",
+      "mongolian": "Ерөнхийд нь дүгнэхэд энэ удаагийн аялал үнэхээр хөгжилтэй сайхан байлаа."
+    }
+  ],
+  "嘴": [
+    {
+      "chinese": "刚出锅的饺子很烫，小心烫到嘴。",
+      "pinyin": "Gāng chūguō de jiǎozi hěn tàng, xiǎoxīn tàngdào zuǐ.",
+      "mongolian": "Дөнгөж чанасан банш их халуун шүү, амаа түлчихэв ээ."
+    },
+    {
+      "chinese": "她嘴上说不吃甜食，其实偷偷买了块蛋糕。",
+      "pinyin": "Tā zuǐ shang shuō bù chī tiánshí, qíshí tōutōu mǎi le kuài dàngāo.",
+      "mongolian": "Тэр амттан идэхгүй гэж хэлдэг мөртлөө нууцаар бялуу авчихсан байна."
+    }
+  ],
+  "播": [
+    {
+      "chinese": "晚上八点中央台会播出纪录片。",
+      "pinyin": "Wǎnshang bā diǎn Zhōngyāngtái huì bōchū jìlùpiàn.",
+      "mongolian": "Орой 8 цагт төв телевизээр баримтат кино гарна."
+    },
+    {
+      "chinese": "早上开车上班时我喜欢听广播电台。",
+      "pinyin": "Zǎoshang kāichē shàngbān shí wǒ xǐhuan tīng guǎngbō diàntái.",
+      "mongolian": "Өглөө машин барьж ажилдаа явахдаа би радио сонсох дуртай."
+    }
+  ],
+  "团": [
+    {
+      "chinese": "下周有一个来自蒙古的文化代表团来访。",
+      "pinyin": "Xiàzhōu yǒu yí ge láizì Měnggǔ de wénhuà dàibiǎotuán láifǎng.",
+      "mongolian": "Ирэх долоо хоногт Монголоос соёлын төлөөлөгчид айлчилж ирнэ."
+    },
+    {
+      "chinese": "春节最大的意义就是全家人欢聚一堂团圆。",
+      "pinyin": "Chūnjié zuì dà de yìyì jiù shì quánjiā rén huānjù-yìtáng tuányuán.",
+      "mongolian": "Цагаан сарын хамгийн том утга учир бол гэр бүлээрээ цуглан баясах юм."
+    }
+  ],
+  "台": [
+    {
+      "chinese": "我非常喜欢这个体育电台的早晨节目。",
+      "pinyin": "Wǒ fēicháng xǐhuan zhège tǐyù diàntái de zǎochén jiémù.",
+      "mongolian": "Би энэ спортын радио сувгийн өглөөний нэвтрүүлэгт маш дуртай."
+    },
+    {
+      "chinese": "阳台上养着几盆漂亮的绿萝和茉莉花。",
+      "pinyin": "Yángtái shang yǎngzhe jǐ pén piàoliang de lǜluó hé mòlìhuā.",
+      "mongolian": "Тагтан дээр хэдэн сав гоёмсог ургамал, мэлрэг цэцэг тарьсан байгаа."
+    }
+  ],
+  "赶": [
+    {
+      "chinese": "时间不多了，我们得快点走才能赶上火车。",
+      "pinyin": "Shíjiān bù duō le, wǒmen děi kuàidiǎn zǒu cái néng gǎnshàng huǒchē.",
+      "mongolian": "Цаг бага үлдлээ, хурдан алхвал галт тэргэндээ амжиж сууна."
+    },
+    {
+      "chinese": "听到消息后，他第一时间赶到了现场。",
+      "pinyin": "Tīngdào xiāoxi hòu, tā dì yī shíjiān gǎndào le xiànchǎng.",
+      "mongolian": "Мэдээг сонссон даруйдаа тэр хамгийн түрүүнд газар дээр нь яарч очжээ."
+    }
+  ],
+  "迷": [
+    {
+      "chinese": "第一次来这座大城市，一不小心就迷路了。",
+      "pinyin": "Dì yī cì lái zhè zuò dà chéngshì, yì bù xiǎoxīn jiù mílù le.",
+      "mongolian": "Энэ том хотод анх удаа ирээд анзааргагүйгээс болж төөрчихлөө."
+    },
+    {
+      "chinese": "他是这个乐队的忠实歌迷，每场演唱会都看。",
+      "pinyin": "Tā shì zhège yuèduì de zhōngshí gēmí, měi chǎng yǎnchànghuì dōu kàn.",
+      "mongolian": "Тэр энэ хамтлагийн үнэнч шүтэн бишрэгч, тоглолт болгоныг нь үздэг."
+    }
+  ],
+  "哈": [
+    {
+      "chinese": "大家听了这个笑话都哈哈大笑起来。",
+      "pinyin": "Dàjiā tīng le zhège xiàohua dōu hāhā dàxiào qǐlái.",
+      "mongolian": "Бүгд энэ онигоог сонсоод тачигнатал инээлдлээ."
+    },
+    {
+      "chinese": "冬天外面太冷，他不停地往手上哈热气。",
+      "pinyin": "Dōngtiān wàimiàn tài lěng, tā bùtíng de wǎng shǒu shang hā rèqì.",
+      "mongolian": "Өвөл гадаа их хүйтэн тул тэр гар руугаа байнга бүлээн амьсгалаараа үлээж байлаа."
+    }
+  ],
+  "华": [
+    {
+      "chinese": "许多海外华人过年时依然保留着贴春联的习惯。",
+      "pinyin": "Xǔduō hǎiwài Huárén guònián shí yīrán bǎoliúzhe tiē chūnlián de xíguàn.",
+      "mongolian": "Гадаадад амьдардаг олон хятад хүмүүс шинэ жилээр хаалганы бичиг наах уламжлалаа хадгалсаар байдаг."
+    },
+    {
+      "chinese": "这座城市最繁华的商业区就在市中心。",
+      "pinyin": "Zhè zuò chéngshì zuì fánhuá de shāngyèqū jiù zài shì zhōngxīn.",
+      "mongolian": "Энэ хотын хамгийн хөл хөдөлгөөнтэй худалдааны төв нь хотын төвд байдаг."
+    }
+  ],
+  "队": [
+    {
+      "chinese": "排队买奶茶的人好多，大概要等十分钟。",
+      "pinyin": "Páiduì mǎi nǎichá de rén hǎo duō, dàgài yào děng shí fēnzhōng.",
+      "mongolian": "Сүүтэй цай авахаар дугаарлаж байгаа хүн их байна, 10 минут орчим хүлээх байх."
+    },
+    {
+      "chinese": "他大学时加入了校篮球队。",
+      "pinyin": "Tā dàxué shí jiārù le xiào lánqiúduì.",
+      "mongolian": "Тэр их сургуульд байхдаа сургуулийн сагсан бөмбөгийн багт элссэн."
+    }
+  ],
+  "另": [
+    {
+      "chinese": "一方面我想多学点本领，另一方面我也想早点工作。",
+      "pinyin": "Yì fāngmiàn wǒ xiǎng duō xué diǎn běnlǐng, lìng yì fāngmiàn wǒ yě xiǎng zǎodiǎn gōngzuò.",
+      "mongolian": "Нэг талаас би ихийг сурмаар байна, нөгөө талаас эртхэн ажилд ормоор байна."
+    },
+    {
+      "chinese": "这件颜色太深，请拿另外一件浅色的给我试试。",
+      "pinyin": "Zhè jiàn yánsè tài shēn, qǐng ná lìngwài yí jiàn qiǎnsè de gěi wǒ shìshi.",
+      "mongolian": "Энэ нь хэтэрхий бараан өнгөтэй байна, нөгөө цайвар өнгөтэйг нь авчраад өмсөж үзүүлээч."
+    }
+  ],
+  "美": [
+    {
+      "chinese": "内蒙古的大草原夏天美丽极了。",
+      "pinyin": "Nèiměnggǔ de dà cǎoyuán xiàtiān měilì jíle.",
+      "mongolian": "Зуны улиралд тал нутаг үнэхээр үзэсгэлэнтэй байдаг."
+    },
+    {
+      "chinese": "兑换一百美元大概能换多少人民币？",
+      "pinyin": "Duìhuàn yìbǎi Měiyuán dàgài néng huàn duōshao Rénmínbì?",
+      "mongolian": "100 ам.доллар солиулбал ойролцоогоор хэдэн юань болох вэ?"
+    }
+  ],
+  "皮": [
+    {
+      "chinese": "这只黑色的真皮皮包结实又耐用。",
+      "pinyin": "Zhè zhī hēisè de zhēnpí píbāo jiēshi yòu nàiyòng.",
+      "mongolian": "Энэ хар жинхэнэ арьсан цүнх бат бөх бөгөөд эдэлгээ сайтай."
+    },
+    {
+      "chinese": "吃苹果之前我习惯把果皮削掉。",
+      "pinyin": "Chī píngguǒ zhīqián wǒ xíguàn bǎ guǒpí xiāodiào.",
+      "mongolian": "Алим идэхийнхээ өмнө би хальсыг нь арилгах зуршилтай."
+    }
+  ],
+  "架": [
+    {
+      "chinese": "买回来几个新衣架用来挂大衣。",
+      "pinyin": "Mǎi huílái jǐ ge xīn yījià yònglái guà dàyī.",
+      "mongolian": "Пальто өлгөх гээд хэдэн шинэ хувцасны өлгүүр худалдаж авлаа."
+    },
+    {
+      "chinese": "书架最上层放着我的几本汉英词典。",
+      "pinyin": "Shūjià zuì shàngcéng fàngzhe wǒ de jǐ běn Hàn-Yīng cídiǎn.",
+      "mongolian": "Номын тавиурын хамгийн дээд тавцан дээр миний хэдэн толь бичиг бий."
+    }
+  ],
+  "志": [
+    {
+      "chinese": "上个月我报名当了一次马拉松志愿者。",
+      "pinyin": "Shàng ge yuè wǒ bàomíng dāng le yí cì mǎlāsōng zhìyuànzhě.",
+      "mongolian": "Өнгөрсөн сард би марафон гүйлтийн сайн дурын ажилтнаар бүртгүүлсэн."
+    },
+    {
+      "chinese": "她从小就立志成为一名优秀的医生。",
+      "pinyin": "Tā cóngxiǎo jiù lìzhì chéngwéi yì míng yōuxiù de yīshēng.",
+      "mongolian": "Тэр багаасаа л шилдэг эмч болохыг зорьсон."
+    }
+  ],
+  "抓": [
+    {
+      "chinese": "快点出发吧，我们要抓紧时间赶公交。",
+      "pinyin": "Kuàidiǎn chūfā ba, wǒmen yào zhuājǐn shíjiān gǎn gōngjiāo.",
+      "mongolian": "Хурдан гарцгаая, автобусандаа амжихын тулд цагаа сайн барих хэрэгтэй."
+    },
+    {
+      "chinese": "警察及时抓住了那个偷手机的人。",
+      "pinyin": "Jǐngchá jíshí zhuāzhù le nàge tōu shǒujī de rén.",
+      "mongolian": "Цагдаа нар утас хулгайлсан тэр этгээдийг цаг алдалгүй баривчилжээ."
+    }
+  ],
+  "篇": [
+    {
+      "chinese": "这篇文章写得非常生动。",
+      "pinyin": "Zhè piān wénzhāng xiě de fēicháng shēngdòng.",
+      "mongolian": "Энэ өгүүллийг маш амьд сонирхолтой бичжээ."
+    },
+    {
+      "chinese": "今天我需要背诵两篇课文。",
+      "pinyin": "Jīntiān wǒ xūyào bèisòng liǎng piān kèwén.",
+      "mongolian": "Өнөөдөр би хоёр хичээлийн эх цээжлэх хэрэгтэй байна."
+    }
+  ],
+  "克": [
+    {
+      "chinese": "这袋苹果一共五百克。",
+      "pinyin": "Zhè dài píngguǒ yígòng wǔbǎi kè.",
+      "mongolian": "Энэ уут алим нийт 500 грамм байна."
+    },
+    {
+      "chinese": "我们要勇敢克服学习上的困难。",
+      "pinyin": "Wǒmen yào yǒnggǎn kèfú xuéxí shang de kùnnan.",
+      "mongolian": "Бид суралцахад тулгарах бэрхшээлийг зоригтой даван туулах хэрэгтэй."
+    }
+  ],
+  "套": [
+    {
+      "chinese": "她买了一套漂亮的运动服。",
+      "pinyin": "Tā mǎi le yí tào piàoliang de yùndòngfú.",
+      "mongolian": "Тэр нэг хос гоё биеийн тамирын хувцас авлаа."
+    },
+    {
+      "chinese": "这套房子采光很好。",
+      "pinyin": "Zhè tào fángzi cǎiguāng hěn hǎo.",
+      "mongolian": "Энэ байрны гэрэл тусалт маш сайн юм."
+    }
+  ],
+  "亿": [
+    {
+      "chinese": "这座城市有一亿左右的游客记录。",
+      "pinyin": "Zhè zuò chéngshì yǒu yí yì zuǒyòu de yóukè jìlù.",
+      "mongolian": "Энэ хот 100 сая орчим жуулчин хүлээн авсан бүртгэлтэй."
+    },
+    {
+      "chinese": "全球已经有几十亿人使用智能手机。",
+      "pinyin": "Quánqiú yǐjīng yǒu jǐshí yì rén shǐyòng zhìnéng shǒujī.",
+      "mongolian": "Дэлхий даяар хэдийн хэдэн тэрбум хүн ухаалаг утас хэрэглэж байна."
+    }
+  ],
+  "称": [
+    {
+      "chinese": "请帮忙称一下这些香蕉有多重。",
+      "pinyin": "Qǐng bāngmáng chēng yíxià zhèxiē xiāngjiāo yǒu duō zhòng.",
+      "mongolian": "Энэ гадил жимсийг хэдэн килограмм байгааг жигнээд өгөөч."
+    },
+    {
+      "chinese": "大家都称他为最热心的邻居。",
+      "pinyin": "Dàjiā dōu chēng tā wéi zuì rèxīn de línjū.",
+      "mongolian": "Хүн бүр түүнийг хамгийн тусархуу хөрш гэж дууддаг."
+    }
+  ],
+  "吹": [
+    {
+      "chinese": "今天外面的风吹得很大。",
+      "pinyin": "Jīntiān wàimiàn de fēng chuī de hěn dà.",
+      "mongolian": "Өнөөдөр гадаа салхи их ширүүн үлээж байна."
+    },
+    {
+      "chinese": "过生日时，她一口气吹灭了蜡烛。",
+      "pinyin": "Guò shēngrì shí, tā yì kǒuqì chuīmiè le làzhú.",
+      "mongolian": "Төрсөн өдрөөрөө тэр нэг амьсгаагаар лаагаа үлээж унтраав."
+    }
+  ],
+  "掉": [
+    {
+      "chinese": "你的手机掉在地上了，快捡起来。",
+      "pinyin": "Nǐ de shǒujī diào zài dìshang le, kuài jiǎn qǐlái.",
+      "mongolian": "Таны утас газар уначихлаа, хурдан аваарай."
+    },
+    {
+      "chinese": "出门前别忘了关掉空调。",
+      "pinyin": "Chūmén qián bié wàng le guāndiào kōngtiáo.",
+      "mongolian": "Гарахаасаа өмнө агааржуулагчаа унтраахаа бүү мартаарай."
+    }
+  ],
+  "喊": [
+    {
+      "chinese": "外面太吵了，我大声喊他也没听见。",
+      "pinyin": "Wàimiàn tài chǎo le, wǒ dàshēng hǎn tā yě méi tīngjiàn.",
+      "mongolian": "Гадаа хэт шуугиантай байсан тул би чанга дуудаад ч тэр сонссонгүй."
+    },
+    {
+      "chinese": "妈妈喊我们下去吃早饭。",
+      "pinyin": "Māma hǎn wǒmen xiàqù chī zǎofàn.",
+      "mongolian": "Ээж биднийг доош бууж өглөөний цайгаа уу гэж дуудаж байна."
+    }
+  ],
+  "靠": [
+    {
+      "chinese": "请把椅子往墙边靠一点儿。",
+      "pinyin": "Qǐng bǎ yǐzi wǎng qiángbiān kào yìdiǎnr.",
+      "mongolian": "Сандлыг хана руу жаахан нааж тавиарай."
+    },
+    {
+      "chinese": "地铁站靠着商场，出门很方便。",
+      "pinyin": "Dìtiězhàn kàozhe shāngchǎng, chūmén hěn fāngbiàn.",
+      "mongolian": "Метроны буудал их дэлгүүрийн хажууханд тул гадуур явахад маш амар."
+    }
+  ],
+  "拉": [
+    {
+      "chinese": "请拉一下门把手，门就开了。",
+      "pinyin": "Qǐng lā yíxià mén bǎshou, mén jiù kāi le.",
+      "mongolian": "Хаалганы бариулыг татаарай, тэгвэл хаалга онгойно."
+    },
+    {
+      "chinese": "天黑了，快把窗帘拉上吧。",
+      "pinyin": "Tiān hēi le, kuài bǎ chuānglián lā shang ba.",
+      "mongolian": "Харанхуй болчихлоо, хөшгөө татаж хаагаарай."
+    }
+  ],
+  "例": [
+    {
+      "chinese": "比如，多喝水就是一个好例子。",
+      "pinyin": "Bǐrú, duō hē shuǐ jiù shì yí ge hǎo lìzi.",
+      "mongolian": "Жишээлбэл, их ус уух нь сайн жишээ юм."
+    },
+    {
+      "chinese": "按惯例，我们每周五开一次会。",
+      "pinyin": "Àn guànlì, wǒmen měi zhōuwǔ kāi yí cì huì.",
+      "mongolian": "Тогтсон жишгээр бид баасан гараг бүр нэг удаа хуралддаг."
+    }
+  ],
+  "弄": [
+    {
+      "chinese": "不小心把衣服弄脏了。",
+      "pinyin": "Bù xiǎoxīn bǎ yīfu nòng zāng le.",
+      "mongolian": "Санамсаргүй хувцсаа бохирдуулчихлаа."
+    },
+    {
+      "chinese": "这个问题我已经弄明白了。",
+      "pinyin": "Zhè ge wèntí wǒ yǐjīng nòng míngbai le.",
+      "mongolian": "Би энэ асуудлыг бүрэн ойлгож авлаа."
+    }
+  ],
+  "占": [
+    {
+      "chinese": "这张桌子已经有人占了。",
+      "pinyin": "Zhè zhāng zhuōzi yǐjīng yǒu rén zhàn le.",
+      "mongolian": "Энэ ширээг аль хэдийн хүн эзэлчихсэн байна."
+    },
+    {
+      "chinese": "学习占用了我大部分周末时间。",
+      "pinyin": "Xuéxí zhànyòng le wǒ dà bùfen zhōumò shíjiān.",
+      "mongolian": "Хичээл миний амралтын өдрийн ихэнх цагийг эзэлдэг."
+    }
+  ],
+  "装": [
+    {
+      "chinese": "背包里装着笔记本和水杯。",
+      "pinyin": "Bēibāo lǐ zhuāngzhe bǐjìběn hé shuǐbēi.",
+      "mongolian": "Үүргэвчинд дэвтэр болон усны сав хийсэн байгаа."
+    },
+    {
+      "chinese": "新房已经装好空调了。",
+      "pinyin": "Xīnfáng yǐjīng zhuānghǎo kōngtiáo le.",
+      "mongolian": "Шинэ байранд эйр кондишн суурилуулчихсан."
+    }
+  ],
+  "熟": [
+    {
+      "chinese": "饭已经煮熟了，快来吃吧。",
+      "pinyin": "Fàn yǐjīng zhǔshú le, kuài lái chī ba.",
+      "mongolian": "Хоол болчихлоо, хүрч ирж идээрэй."
+    },
+    {
+      "chinese": "我对这一带的路非常熟。",
+      "pinyin": "Wǒ duì zhè yídài de lù fēicháng shú.",
+      "mongolian": "Би энэ хавийн замыг маш сайн мэддэг."
+    }
+  ],
+  "湖": [
+    {
+      "chinese": "周末我们去湖边散步吧。",
+      "pinyin": "Zhōumò wǒmen qù húbiān sànbù ba.",
+      "mongolian": "Амралтын өдрөөр нуурын эргээр зугаалцгаая."
+    },
+    {
+      "chinese": "清晨的湖面非常平静。",
+      "pinyin": "Qīngchén de húmiàn fēicháng píngjìng.",
+      "mongolian": "Өглөө эрт нуурын мандал маш нам гүм байдаг."
+    }
+  ],
+  "庭": [
+    {
+      "chinese": "她有一个幸福温暖的家庭。",
+      "pinyin": "Tā yǒu yí ge xìngfú wēnnuǎn de jiātíng.",
+      "mongolian": "Тэр аз жаргалтай, халуун дулаан гэр бүлтэй."
+    },
+    {
+      "chinese": "周末家庭聚餐总是最热闹的。",
+      "pinyin": "Zhōumò jiātíng jùcān zǒng shì zuì rènao de.",
+      "mongolian": "Амралтын өдрийн гэр бүлийн оройн хоол үргэлж хамгийн хөгжилтэй байдаг."
+    }
+  ],
+  "堂": [
+    {
+      "chinese": "午饭时间食堂里人特别多。",
+      "pinyin": "Wǔfàn shíjiān shítáng lǐ rén tèbié duō.",
+      "mongolian": "Үдийн хоолны цагаар цайны газар маш олон хүнтэй байдаг."
+    },
+    {
+      "chinese": "今天这堂汉语课很有趣。",
+      "pinyin": "Jīntiān zhè táng Hànyǔ kè hěn yǒuqù.",
+      "mongolian": "Өнөөдрийн энэ хятад хэлний хичээл их сонирхолтой байлаа."
+    }
+  ],
+  "餐": [
+    {
+      "chinese": "这里的早餐既便宜又美味。",
+      "pinyin": "Zhèlǐ de zǎocān jì piányi yòu měiwèi.",
+      "mongolian": "Эндхийн өглөөний цай хямд бөгөөд амттай."
+    },
+    {
+      "chinese": "今晚我们在市中心餐厅吃饭。",
+      "pinyin": "Jīnwǎn wǒmen zài shìzhōngxīn cāntīng chīfàn.",
+      "mongolian": "Өнөө орой бид хотын төвийн ресторанд хооллоно."
+    }
+  ],
+  "味": [
+    {
+      "chinese": "这道菜的味道真香！",
+      "pinyin": "Zhè dào cài de wèidao zhēn xiāng!",
+      "mongolian": "Энэ хоолны амт үнэр үнэхээр сайхан юм!"
+    },
+    {
+      "chinese": "我比较喜欢清淡一点儿的口味。",
+      "pinyin": "Wǒ bǐjiào xǐhuan qīngdàn yìdiǎnr de kǒuwèi.",
+      "mongolian": "Би илүү хөнгөн амттай хоолонд дуртай."
+    }
+  ],
+  "忽": [
+    {
+      "chinese": "刚才还是晴天，忽然就下起雨来了。",
+      "pinyin": "Gāngcái hái shì qíngtiān, hūrán jiù xiàqǐ yǔ lái le.",
+      "mongolian": "Саяхан цэлмэг байснаа гэнэт бороо орж эхэллээ."
+    },
+    {
+      "chinese": "走路看手机很容易忽略路况。",
+      "pinyin": "Zǒulù kàn shǒujī hěn róngyì hūlüè lùkuàng.",
+      "mongolian": "Алхаж явахдаа утас харвал замын нөхцөлийг анзаарахгүй орхих амархан."
+    }
+  ],
+  "永": [
+    {
+      "chinese": "我永远不会忘记你的帮助。",
+      "pinyin": "Wǒ yǒngyuǎn bú huì wàngjì nǐ de bāngzhù.",
+      "mongolian": "Таны тусламжийг би хэзээ ч мартахгүй."
+    },
+    {
+      "chinese": "安全永远是第一位的。",
+      "pinyin": "Ānquán yǒngyuǎn shì dì yī wèi de.",
+      "mongolian": "Аюулгүй байдал үргэлж нэгдүгээрт тавигддаг."
+    }
+  ],
+  "彩": [
+    {
+      "chinese": "节日的街道上挂满了彩色灯笼。",
+      "pinyin": "Jiérì de jiēdào shang guàmǎn le cǎisè dēnglong.",
+      "mongolian": "Баярын гудамжаар дүүрэн өнгөт дэнлүү өлгөсөн байна."
+    },
+    {
+      "chinese": "昨晚的演出真是太精彩了。",
+      "pinyin": "Zuówǎn de yǎnchū zhēn shì tài jīngcǎi le.",
+      "mongolian": "Өчигдөр оройн тоглолт үнэхээр гайхалтай болсон."
+    }
+  ],
+  "吵": [
+    {
+      "chinese": "外面太吵了，请把窗户关上。",
+      "pinyin": "Wàimiàn tài chǎo le, qǐng bǎ chuānghu guān shang.",
+      "mongolian": "Гадаа хэт чимээ шуугиантай байна, цонхоо хаана уу."
+    },
+    {
+      "chinese": "他们俩很少因为小事吵架。",
+      "pinyin": "Tāmen liǎ hěn shǎo yīnwèi xiǎoshì chǎojià.",
+      "mongolian": "Тэр хоёр жижиг зүйлээс болж маргах нь тун ховор."
+    }
+  ],
+  "朝": [
+    {
+      "chinese": "这条路一直朝前走就到了。",
+      "pinyin": "Zhè tiáo lù yìzhí cháo qián zǒu jiù dào le.",
+      "mongolian": "Энэ замаар чигээрээ урагш явахад л хүрнэ."
+    },
+    {
+      "chinese": "卧室的窗户朝南，冬天很暖和。",
+      "pinyin": "Wòshì de chuānghu cháo nán, dōngtiān hěn nuǎnhuo.",
+      "mongolian": "Унтлагын өрөөний цонх урагшаа харсан тул өвөл их дулаахан."
+    }
+  ],
+  "村": [
+    {
+      "chinese": "爷爷奶奶一直住在乡下农村。",
+      "pinyin": "Yéye nǎinai yìzhí zhù zài xiāngxia nóngcūn.",
+      "mongolian": "Өвөө эмээ хоёр хөдөө тосгонд амьдарсаар ирсэн."
+    },
+    {
+      "chinese": "那个小山村的空气特别清新。",
+      "pinyin": "Nàge xiǎo shāncūn de kōngqì tèbié qīngxīn.",
+      "mongolian": "Тэр жижиг уулын тосгоны агаар үнэхээр цэнгэг."
+    }
+  ],
+  "刀": [
+    {
+      "chinese": "用水果刀切苹果时要小心手。",
+      "pinyin": "Yòng shuǐguǒdāo qiē píngguǒ shí yào xiǎoxīn shǒu.",
+      "mongolian": "Жимсний хутгаар алим хэрчихдээ гараа болгоомжлоорой."
+    },
+    {
+      "chinese": "切菜前先把刀洗干净。",
+      "pinyin": "Qiē cài qián xiān bǎ dāo xǐ gānjìng.",
+      "mongolian": "Ногоо хэрчихээсээ өмнө хутгаа цэвэрхэн угаагаарай."
+    }
+  ],
+  "顿": [
+    {
+      "chinese": "他一天吃三顿饭，很有规律。",
+      "pinyin": "Tā yì tiān chī sān dùn fàn, hěn yǒu guīlǜ.",
+      "mongolian": "Тэр өдөрт гурван удаа тогтмол хооллодог."
+    },
+    {
+      "chinese": "累了就停下来整顿休息一下。",
+      "pinyin": "Lèi le jiù tíng xiàlái zhěngdùn xiūxi yíxià.",
+      "mongolian": "Ядарсан бол түр зогсоод амарч ав."
+    }
+  ],
+  "访": [
+    {
+      "chinese": "周末我去拜访了一位老朋友。",
+      "pinyin": "Zhōumò wǒ qù bàifǎng le yí wèi lǎo péngyou.",
+      "mongolian": "Амралтын өдрөөр би эртний найздаа зочилж очсон."
+    },
+    {
+      "chinese": "记者正在采访那位运动员。",
+      "pinyin": "Jìzhě zhèngzài cǎifǎng nà wèi yùndòngyuán.",
+      "mongolian": "Сурвалжлагч тэр тамирчнаас ярилцлага авч байна."
+    }
+  ],
+  "止": [
+    {
+      "chinese": "图书馆里禁止大声说话。",
+      "pinyin": "Túshūguǎn lǐ jìnzhǐ dàshēng shuōhuà.",
+      "mongolian": "Номын санд чанга ярихыг хориглодог."
+    },
+    {
+      "chinese": "下雨了，我们得想办法防止淋湿。",
+      "pinyin": "Xiàyǔ le, wǒmen děi xiǎng bànfǎ fángzhǐ línshī.",
+      "mongolian": "Бороо орж байна, норохоос сэргийлэх арга бодох хэрэгтэй."
+    }
+  ],
+  "范": [
+    {
+      "chinese": "这次考试的范围都在前三课里。",
+      "pinyin": "Zhè cì kǎoshì de fànwéi dōu zài qián sān kè lǐ.",
+      "mongolian": "Энэ удаагийн шалгалтын хүрээ эхний гурван хичээлд багтаж байгаа."
+    },
+    {
+      "chinese": "她是大家学习的模范。",
+      "pinyin": "Tā shì dàjiā xuéxí de mófàn.",
+      "mongolian": "Тэр бол бүгдийн үлгэр дуурайлал болсон хүн."
+    }
+  ],
+  "围": [
+    {
+      "chinese": "冬天出门记得戴上暖和的围巾。",
+      "pinyin": "Dōngtiān chūmén jìde dài shang nuǎnhuo de wéijīn.",
+      "mongolian": "Өвөл гадуур гарахдаа дулаан ороолтоо зүүхээ санаарай."
+    },
+    {
+      "chinese": "学校周围有很多好吃的小饭馆。",
+      "pinyin": "Xuéxiào zhōuwéi yǒu hěn duō hǎochī de xiǎo fànguǎn.",
+      "mongolian": "Сургуулийн орчимд амттай жижиг цайны газрууд олон бий."
+    }
+  ],
+  "配": [
+    {
+      "chinese": "这件外套配那条裤子很好看。",
+      "pinyin": "Zhè jiàn wàitào pèi nà tiáo kùzi hěn hǎokàn.",
+      "mongolian": "Энэ хүрэм тэр өмдтэй тун сайхан зохицож байна."
+    },
+    {
+      "chinese": "请按照人数合理分配任务。",
+      "pinyin": "Qǐng ànzhào rénshù hélǐ fēnpèi rènwu.",
+      "mongolian": "Хүний тоонд тааруулж ажлаа зохистой хуваарилаарай."
+    }
+  ],
+  "父": [
+    {
+      "chinese": "我的父母都很支持我的决定。",
+      "pinyin": "Wǒ de fùmǔ dōu hěn zhīchí wǒ de juédìng.",
+      "mongolian": "Миний аав ээж хоёр хоёулаа миний шийдвэрийг дэмждэг."
+    },
+    {
+      "chinese": "每年六月我们都会庆祝父亲节。",
+      "pinyin": "Měinián liù yuè wǒmen dōu huì qìngzhù Fùqīnjié.",
+      "mongolian": "Жил бүрийн 6-р сард бид Аавуудын өдрийг тэмдэглэдэг."
+    }
+  ],
+  "母": [
+    {
+      "chinese": "母亲每天早上都为我们做早饭。",
+      "pinyin": "Mǔqīn měitiān zǎoshang dōu wèi wǒmen zuò zǎofàn.",
+      "mongolian": "Ээж өглөө бүр бидэнд зориулж өглөөний цай бэлддэг."
+    },
+    {
+      "chinese": "父母健康是子女最大的心愿。",
+      "pinyin": "Fùmǔ jiànkāng shì zǐnǚ zuì dà de xīnyuàn.",
+      "mongolian": "Аав ээжийн эрүүл энх байх нь үр хүүхдүүдийн хамгийн том хүсэл билээ."
+    }
+  ],
+  "民": [
+    {
+      "chinese": "人民公园周末来散步的人很多。",
+      "pinyin": "Rénmín gōngyuán zhōumò lái sànbù de rén hěn duō.",
+      "mongolian": "Амралтын өдрөөр Ардын цэцэрлэгт хүрээлэнд зугаалах хүн олон байдаг."
+    },
+    {
+      "chinese": "每个公民都应该爱护公共环境。",
+      "pinyin": "Měi ge gōngmín dōu yīnggāi àihù gōnggòng huánjìng.",
+      "mongolian": "Иргэн бүр нийтийн орчин тойрноо хайрлан хамгаалах ёстой."
+    }
+  ],
+  "古": [
+    {
+      "chinese": "西安有许多著名的古代建筑。",
+      "pinyin": "Xī'ān yǒu xǔduō zhùmíng de gǔdài jiànzhù.",
+      "mongolian": "Сиань хотод алдартай эртний барилга байгууламжууд олон бий."
+    },
+    {
+      "chinese": "这座古镇保留了传统的风貌。",
+      "pinyin": "Zhè zuò gǔzhèn bǎoliú le chuántǒng de fēngmào.",
+      "mongolian": "Энэ эртний суурин уламжлалт өнгө төрхөө хадгалж үлджээ."
+    }
+  ],
+  "乡": [
+    {
+      "chinese": "不管走多远，我都很想念家乡。",
+      "pinyin": "Bùguǎn zǒu duō yuǎn, wǒ dōu hěn xiǎngniàn jiāxiāng.",
+      "mongolian": "Хэдий хол явсан ч би төрсөн нутгаа их санадаг."
+    },
+    {
+      "chinese": "假期我回乡下看望外婆。",
+      "pinyin": "Jiàqī wǒ huí xiāngxia kànwàng wàipó.",
+      "mongolian": "Амралтаараа би хөдөө нутагтаа очиж эмээгээ эргэдэг."
+    }
+  ],
+  "众": [
+    {
+      "chinese": "表演结束后，观众都站起来鼓掌。",
+      "pinyin": "Biǎoyǎn jiéshù hòu, guānzhòng dōu zhàn qǐlái gǔzhǎng.",
+      "mongolian": "Тоглолт дууссаны дараа үзэгчид бүгд босож алга ташив."
+    },
+    {
+      "chinese": "乘坐公共交通既环保又省钱。",
+      "pinyin": "Chéngzuò gōnggòng jiāotōng jì huánbǎo yòu shěngqián.",
+      "mongolian": "Нийтийн тээврээр зорчих нь байгальд ээлтэй бөгөөд мөнгө хэмнэдэг."
+    }
+  ],
+  "姑": [
+    {
+      "chinese": "那位姑娘笑起来特别温柔。",
+      "pinyin": "Nà wèi gūniang xiào qǐlái tèbié wēnróu.",
+      "mongolian": "Тэр бүсгүй инээхдээ их эелдэг зөөлөн харагддаг."
+    },
+    {
+      "chinese": "周末我姑姑会来家里做客。",
+      "pinyin": "Zhōumò wǒ gūgu huì lái jiāli zuòkè.",
+      "mongolian": "Амралтын өдрөөр манай авга эгч гэрт зочилж ирнэ."
+    }
+  ],
+  "娘": [
+    {
+      "chinese": "婚礼上新娘穿着雪白的婚纱。",
+      "pinyin": "Hūnlǐ shang xīnniáng chuānzhe xuěbái de hūnshā.",
+      "mongolian": "Хуриман дээр сүйт бүсгүй цасан цагаан даашинз өмссөн байлаа."
+    },
+    {
+      "chinese": "这位新疆姑娘能歌善舞。",
+      "pinyin": "Zhè wèi Xīnjiāng gūniang nénggē-shànwǔ.",
+      "mongolian": "Энэ Шинжаан бүсгүй дуулж бүжиглэхдээ маш авьяастай."
+    }
+  ],
+  "庆": [
+    {
+      "chinese": "我们今晚去吃大餐庆祝一下吧！",
+      "pinyin": "Wǒmen jīnwǎn qù chī dàcān qìngzhù yíxià ba!",
+      "mongolian": "Өнөө орой баяраа тэмдэглэж сайхан хоол идэцгээе!"
+    },
+    {
+      "chinese": "十月一日是中国国庆节。",
+      "pinyin": "Shí yuè yī rì shì Zhōngguó Guóqìngjié.",
+      "mongolian": "10-р сарын 1 бол Хятадын Үндэсний баярын өдөр."
+    }
+  ],
+  "汁": [
+    {
+      "chinese": "夏天喝一杯冰鲜橙汁真舒服。",
+      "pinyin": "Xiàtiān hē yì bēi bīng xiān chéngzhī zhēn shūfu.",
+      "mongolian": "Зун нэг аяга шинэхэн хүйтэн жүржийн шүүс уух үнэхээр таатай."
+    },
+    {
+      "chinese": "早餐你想喝牛奶还是果汁？",
+      "pinyin": "Zǎocān nǐ xiǎng hē niúnǎi háishi guǒzhī?",
+      "mongolian": "Өглөөний цайндаа сүү уух уу, эсвэл жимсний шүүс уух уу?"
+    }
+  ],
+  "警": [
+    {
+      "chinese": "遇到紧急情况可以打报警电话。",
+      "pinyin": "Yùdào jǐnjí qíngkuàng kěyǐ dǎ bàojǐng diànhuà.",
+      "mongolian": "Яаралтай үед цагдаагийн дугаар руу залгаж болно."
+    },
+    {
+      "chinese": "交警正在路口指挥交通。",
+      "pinyin": "Jiāojǐng zhèngzài lùkǒu zhǐhuī jiāotōng.",
+      "mongolian": "Замын цагдаа уулзвар дээр хөдөлгөөн зохицуулж байна."
+    }
+  ],
+  "属": [
+    {
+      "chinese": "这些物品属于公司的财产。",
+      "pinyin": "Zhèxiē wùpǐn shǔyú gōngsī de cáichǎn.",
+      "mongolian": "Эдгээр зүйлс компанийн өмчид харьяалагддаг."
+    },
+    {
+      "chinese": "请问你是属龙的还是属马的？",
+      "pinyin": "Qǐngwèn nǐ shì shǔ lóng de háishi shǔ mǎ de?",
+      "mongolian": "Та луу жилтэй юу эсвэл морь жилтэй юу?"
+    }
+  ],
+  "础": [
+    {
+      "chinese": "学好拼音是学习汉语的基础。",
+      "pinyin": "Xuéhǎo pīnyīn shì xuéxí Hànyǔ de jīchǔ.",
+      "mongolian": "Пиньинийг сайн сурах нь хятад хэл сурах суурь юм."
+    },
+    {
+      "chinese": "新区的交通基础设施越来越完善。",
+      "pinyin": "Xīnqū de jiāotōng jīchǔ shèshī yuèláiyuè wánshàn.",
+      "mongolian": "Шинэ дүүргийн замын дэд бүтэц улам бүр сайжирч байна."
+    }
+  ],
+  "纪": [
+    {
+      "chinese": "二十一世纪科技发展得非常快。",
+      "pinyin": "Èrshíyī shìjì kējì fāzhǎn de fēicháng kuài.",
+      "mongolian": "Хорин нэгдүгээр зуунд шинжлэх ухаан технологи маш хурдан хөгжиж байна."
+    },
+    {
+      "chinese": "她刷新了学校百米跑的纪录。",
+      "pinyin": "Tā shuāxīn le xuéxiào bǎi mǐ pǎo de jìlù.",
+      "mongolian": "Тэр сургуулийн 100 метрийн гүйлтийн дээд амжилтыг шинэчиллээ."
+    }
+  ],
+  "牌": [
+    {
+      "chinese": "请看清楚路牌上的方向。",
+      "pinyin": "Qǐng kàn qīngchu lùpái shang de fāngxiàng.",
+      "mongolian": "Замын тэмдэг дээрх чиглэлийг сайн хараарай."
+    },
+    {
+      "chinese": "这个品牌的运动鞋穿起来很舒服。",
+      "pinyin": "Zhè ge pǐnpái de yùndòngxié chuān qǐlái hěn shūfu.",
+      "mongolian": "Энэ брэндийн пүүз өмсөхөд маш тухтай."
+    }
+  ],
+  "器": [
+    {
+      "chinese": "出门旅行别忘了带手机充电器。",
+      "pinyin": "Chūmén lǚxíng bié wàng le dài shǒujī chōngdiànqì.",
+      "mongolian": "Аялалд гарахдаа утасны цэнэглэгчээ авахаа бүү мартаарай."
+    },
+    {
+      "chinese": "这台新机器大大提高了工作效率。",
+      "pinyin": "Zhè tái xīn jīqì dàdà tígāo le gōngzuò xiàolǜ.",
+      "mongolian": "Энэ шинэ машин ажлын бүтээмжийг эрс дээшлүүлсэн."
+    }
+  ],
+  "救": [
+    {
+      "chinese": "救护车五分钟就赶到了现场。",
+      "pinyin": "Jiùhùchē wǔ fēnzhōng jiù gǎndào le xiànchǎng.",
+      "mongolian": "Түргэн тусламжийн машин таван минутын дотор газар дээр нь ирсэн."
+    },
+    {
+      "chinese": "消防员及时救出了被困的小猫。",
+      "pinyin": "Xiāofángyuán jíshí jiùchū le bèikùn de xiǎomāo.",
+      "mongolian": "Гал сөнөөгчид гацсан жижиг муурыг цаг алдалгүй аварлаа."
+    }
+  ],
+  "恐": [
+    {
+      "chinese": "天阴了，恐怕待会儿要下雨。",
+      "pinyin": "Tiān yīn le, kǒngpà dāihuìr yào xiàyǔ.",
+      "mongolian": "Тэнгэр бүрхчихлээ, удахгүй бороо орох байх аа."
+    },
+    {
+      "chinese": "妹妹晚上不敢一个人看恐怖电影。",
+      "pinyin": "Mèimei wǎnshang bù gǎn yí ge rén kàn kǒngbù diànyǐng.",
+      "mongolian": "Эмэгтэй дүү орой ганцаараа аймшгийн кино үзэж зүрхэлдэггүй."
+    }
+  ],
+  "似": [
+    {
+      "chinese": "他们俩长得真相似，像双胞胎一样。",
+      "pinyin": "Tāmen liǎ zhǎng de zhēn xiāngsì, xiàng shuāngbāotāi yíyàng.",
+      "mongolian": "Тэр хоёр яг ихэр шиг тун адилхан юм аа."
+    },
+    {
+      "chinese": "她似乎有点儿累了，早点让她休息吧。",
+      "pinyin": "Tā sìhu yǒudiǎnr lèi le, zǎodiǎn ràng tā xiūxi ba.",
+      "mongolian": "Тэр жаахан ядарсан бололтой, эртхэн амраая даа."
+    }
+  ],
+  "龙": [
+    {
+      "chinese": "春节时街头常有舞龙表演。",
+      "pinyin": "Chūnjié shí jiētóu cháng yǒu wǔlóng biǎoyǎn.",
+      "mongolian": "Цагаан сараар гудамжинд луугийн бүжгийн тоглолт байнга болдог."
+    },
+    {
+      "chinese": "长城远远看去就像一条巨龙。",
+      "pinyin": "Chángchéng yuǎnyuǎn kàn qù jiù xiàng yì tiáo jùlóng.",
+      "mongolian": "Цагаан хэрэм алсаас харахад яг л аварга луу шиг харагддаг."
+    }
+  ],
+  "乱": [
+    {
+      "chinese": "书桌上太乱了，快收拾一下吧。",
+      "pinyin": "Shūzhuō shang tài luàn le, kuài shōushi yíxià ba.",
+      "mongolian": "Бичгийн ширээ дээр хэт замбараагүй байна, цэгцэлж янзлаарай."
+    },
+    {
+      "chinese": "请不要乱扔垃圾。",
+      "pinyin": "Qǐng bú yào luàn rēng lājī.",
+      "mongolian": "Хог хамаагүй бүү хаяарай."
+    }
+  ],
+  "媒": [
+    {
+      "chinese": "现代社会大家常常通过社交媒体交流。",
+      "pinyin": "Xiàndài shèhuì dàjiā chángcháng tōngguò shèjiāo méitǐ jiāoliú.",
+      "mongolian": "Орчин үед хүмүүс ихэвчлэн олон нийтийн сүлжээгээр харилцдаг."
+    },
+    {
+      "chinese": "新闻媒体报道了这次运动会。",
+      "pinyin": "Xīnwén méitǐ bàodào le zhè cì yùndònghuì.",
+      "mongolian": "Хэвлэл мэдээллийнхэн энэ спортын наадмыг сурвалжиллаа."
+    }
+  ],
+  "木": [
+    {
+      "chinese": "这张木头桌子既结实又环保。",
+      "pinyin": "Zhè zhāng mùtou zhuōzi jì jiēshi yòu huánbǎo.",
+      "mongolian": "Энэ модон ширээ бат бөх бөгөөд байгальд ээлтэй."
+    },
+    {
+      "chinese": "花园里种了许多花草树木。",
+      "pinyin": "Huāyuán lǐ zhòng le xǔduō huācǎo-shùmù.",
+      "mongolian": "Цэцэрлэгт хүрээлэнд олон цэцэг ногоо, мод бут тарьсан байна."
+    }
+  ],
+  "农": [
+    {
+      "chinese": "秋天是农民最忙碌也是最高兴的季节。",
+      "pinyin": "Qiūtiān shì nóngmín zuì mánglù yě shì zuì gāoxìng de jìjié.",
+      "mongolian": "Намар бол тариачдын хамгийн завгүй бөгөөд хамгийн баяртай улирал юм."
+    },
+    {
+      "chinese": "农村的新房子越建越漂亮了。",
+      "pinyin": "Nóngcūn de xīn fángzi yuè jiàn yuè piàoliang le.",
+      "mongolian": "Хөдөө тосгоны шинэ байшингууд баригдах тусмаа гоё болсоор байна."
+    }
+  ],
+  "派": [
+    {
+      "chinese": "公司派他去上海参加培训。",
+      "pinyin": "Gōngsī pài tā qù Shànghǎi cānjiā péixùn.",
+      "mongolian": "Компани түүнийг Шанхай руу сургалтад суулгахаар томилон явуулсан."
+    },
+    {
+      "chinese": "今天是周五，大家一派轻松。",
+      "pinyin": "Jīntiān shì Zhōuwǔ, dàjiā yípài qīngsōng.",
+      "mongolian": "Өнөөдөр баасан гараг тул бүгд сэтгэл тэнүүн харагдаж байна."
+    }
+  ],
+  "齐": [
+    {
+      "chinese": "房间收拾得整整齐齐。",
+      "pinyin": "Fángjiān shōushi de zhěngzhěng-qíqí.",
+      "mongolian": "Өрөөг маш цэвэрхэн цэгцтэй янзалжээ."
+    },
+    {
+      "chinese": "人都到齐了吗？我们可以出发了。",
+      "pinyin": "Rén dōu dàoqí le ma? Wǒmen kěyǐ chūfā le.",
+      "mongolian": "Бүгд бүрэн ирсэн үү? Одоо хөдөлж болно."
+    }
+  ],
+  "巧": [
+    {
+      "chinese": "真巧！我们居然坐同一班飞机。",
+      "pinyin": "Zhēn qiǎo! Wǒmen jūrán zuò tóng yì bān fēijī.",
+      "mongolian": "Ямар санамсаргүй давхцал вэ! Бид яг нэг нислэгээр явж таарлаа шүү дээ."
+    },
+    {
+      "chinese": "这只巧克力蛋糕甜而不腻。",
+      "pinyin": "Zhè zhī qiǎokèlì dàngāo tián ér bú nì.",
+      "mongolian": "Энэ шоколадтай бялуу чихэрлэг боловч нялуун биш."
+    }
+  ],
+  "桥": [
+    {
+      "chinese": "走过前面那座桥就是地铁站。",
+      "pinyin": "Zǒuguo qiánmiàn nà zuò qiáo jiù shì dìtiězhàn.",
+      "mongolian": "Урд байгаа тэр гүүрээр гарахад л метроны буудал бий."
+    },
+    {
+      "chinese": "这座古老的石桥已经有两百年历史了。",
+      "pinyin": "Zhè zuò gǔlǎo de shíqiáo yǐjīng yǒu liǎngbǎi nián lìshǐ le.",
+      "mongolian": "Энэ эртний чулуун гүүр аль хэдийн 200 жилийн түүхтэй."
+    }
+  ],
+  "祝": [
+    {
+      "chinese": "祝你旅途愉快，一路顺风！",
+      "pinyin": "Zhù nǐ lǚtú yúkuài, yílù-shùnfēng!",
+      "mongolian": "Аян зам тань өлзийтэй, таатай сайхан байхыг ерөөе!"
+    },
+    {
+      "chinese": "新年到了，祝全家人身体健康！",
+      "pinyin": "Xīnnián dào le, zhù quánjiā rén shēntǐ jiànkāng!",
+      "mongolian": "Шинэ он гарлаа, гэр бүлээрээ эрүүл энх байхыг хүсэн ерөөе!"
+    }
+  ],
+  "币": [
+    {
+      "chinese": "出国前记得先换一点儿当地货币。",
+      "pinyin": "Chūguó qián jìde xiān huàn yìdiǎnr dāngdì huòbì.",
+      "mongolian": "Гадаад явахаасаа өмнө тухайн улсын мөнгөн тэмдэгтээс бага зэрэг солиулахаа санаарай."
+    },
+    {
+      "chinese": "自动售货机可以用硬币付款。",
+      "pinyin": "Zìdòng shòuhuòjī kěyǐ yòng yìngbì fùkuǎn.",
+      "mongolian": "Автомат худалдааны машинд зоосон мөнгөөр төлбөр хийж болно."
+    }
+  ],
+  "伤": [
+    {
+      "chinese": "打篮球时要小心别受伤。",
+      "pinyin": "Dǎ lánqiú shí yào xiǎoxīn bié shòushāng.",
+      "mongolian": "Сагс тоглохдоо гэмтэж бэртэхгүйг хичээгээрэй."
+    },
+    {
+      "chinese": "听了那个好消息，她一下子就不伤心了。",
+      "pinyin": "Tīng le nàge hǎo xiāoxi, tā yíxiàzi jiù bù shāngxīn le.",
+      "mongolian": "Тэр сайхан мэдээг сонсоод тэр даруй гуниглахаа больчихлоо."
+    }
+  ],
+  "首": [
+    {
+      "chinese": "乌兰巴托是蒙古国的首都。",
+      "pinyin": "Wūlánbātuō shì Měnggǔguó de shǒudū.",
+      "mongolian": "Улаанбаатар бол Монгол Улсын нийслэл хот."
+    },
+    {
+      "chinese": "这首中文歌最近非常流行。",
+      "pinyin": "Zhè shǒu Zhōngwén gē zuìjìn fēicháng liúxíng.",
+      "mongolian": "Энэ хятад дуу сүүлийн үед маш их түгээмэл болж байна."
+    }
+  ],
+  "输": [
+    {
+      "chinese": "请输入您的银行卡密码。",
+      "pinyin": "Qǐng shūrù nín de yínhángkǎ mìmǎ.",
+      "mongolian": "Банкны картын нууц кодоо оруулна уу."
+    },
+    {
+      "chinese": "比赛输了没关系，下次继续努力。",
+      "pinyin": "Bǐsài shū le méi guānxi, xià cì jìxù nǔlì.",
+      "mongolian": "Тэмцээнд хожигдсон ч зүгээр ээ, дараагийн удаа хичээгээд үзье."
+    }
+  ],
+  "汤": [
+    {
+      "chinese": "妈妈熬的西红柿鸡蛋汤很好喝。",
+      "pinyin": "Māma áo de xīhóngshì jīdàn tāng hěn hǎohē.",
+      "mongolian": "Ээжийн чанасан улаан лооль, өндөгтэй шөл үнэхээр амттай."
+    },
+    {
+      "chinese": "趁热喝碗汤暖暖身子吧。",
+      "pinyin": "Chèn rè hē wǎn tāng nuǎnnuan shēnzi ba.",
+      "mongolian": "Халуун дээр нь аяга шөл ууж биеэ дулаацуулаарай."
+    }
+  ],
+  "痛": [
+    {
+      "chinese": "昨晚没睡好，今天有点儿头痛。",
+      "pinyin": "Zuówǎn méi shuìhǎo, jīntiān yǒudiǎnr tóutòng.",
+      "mongolian": "Өчигдөр шөнө сайн унтаагүй болохоор өнөөдөр толгой жаахан өвдөж байна."
+    },
+    {
+      "chinese": "考完试之后，我们痛快地玩了一天。",
+      "pinyin": "Kǎowán shì zhīhòu, wǒmen tòngkuai de wán le yì tiān.",
+      "mongolian": "Шалгалтаа өгсний дараа бид бүтэн өдөржин сэтгэл хангалуун зугааллаа."
+    }
+  ],
+  "苦": [
+    {
+      "chinese": "这杯黑咖啡有点儿苦，加点儿牛奶吧。",
+      "pinyin": "Zhè bēi hēi kāfēi yǒudiǎnr kǔ, jiā diǎnr niúnǎi ba.",
+      "mongolian": "Энэ хар кофе жаахан гашуун байна, сүү нэмээд ууя."
+    },
+    {
+      "chinese": "虽然工作很辛苦，但他每天都很充实。",
+      "pinyin": "Suīrán gōngzuò hěn xīnkǔ, dàn tā měitiān dōu hěn chōngshí.",
+      "mongolian": "Ажил хэдий хүнд ч гэсэн тэр өдөр бүр үр бүтээлтэй байдаг."
+    }
+  ],
+  "土": [
+    {
+      "chinese": "土豆和番茄炒在一起特别下饭。",
+      "pinyin": "Tǔdòu hé fānqié chǎo zài yìqǐ tèbié xiàfàn.",
+      "mongolian": "Төмс улаан лоольтой хамт хуурахаар хоолтой их сайхан зохицдог."
+    },
+    {
+      "chinese": "这盆花需要换一点儿新泥土了。",
+      "pinyin": "Zhè pén huā xūyào huàn yìdiǎnr xīn nítǔ le.",
+      "mongolian": "Энэ ваартай цэцгийн хөрсийг шинэчлэх хэрэгтэй болжээ."
+    }
+  ],
+  "章": [
+    {
+      "chinese": "我非常喜欢他写的旅游文章。",
+      "pinyin": "Wǒ fēicháng xǐhuan tā xiě de lǚyóu wénzhāng.",
+      "mongolian": "Түүний бичсэн аяллын нийтлэлүүд надад маш их таалагддаг."
+    },
+    {
+      "chinese": "这本书我昨天读完了第三章。",
+      "pinyin": "Zhè běn shū wǒ zuótiān dúwán le dì sān zhāng.",
+      "mongolian": "Би энэ номын гуравдугаар бүлгийг өчигдөр уншиж дуусгасан."
+    }
+  ],
+  "武": [
+    {
+      "chinese": "他对中华武术非常感兴趣。",
+      "pinyin": "Tā duì Zhōnghuá wǔshù fēicháng gǎn xìngqù.",
+      "mongolian": "Тэр Хятадын тулааны урлагийг маш их сонирхдог."
+    },
+    {
+      "chinese": "每天练习一会儿太极有助于身体健康。",
+      "pinyin": "Měitiān liànxí yíhuìr tàijí yǒuzhùyú shēntǐ jiànkāng.",
+      "mongolian": "Өдөр бүр тайчи бага зэрэг хийх нь эрүүл мэндэд тустай."
+    }
+  ],
+  "幸": [
+    {
+      "chinese": "能在北京认识你真是我的幸运。",
+      "pinyin": "Néng zài Běijīng rènshi nǐ zhēn shì wǒ de xìngyùn.",
+      "mongolian": "Бээжинд тантай танилцаж чадсан нь миний хувьд их аз юм."
+    },
+    {
+      "chinese": "一家人平平安安就是最大的幸福。",
+      "pinyin": "Yìjiā rén píngpíng-ān'ān jiù shì zuì dà de xìngfú.",
+      "mongolian": "Гэр бүлээрээ эсэн мэнд, амар амгалан байх нь хамгийн том аз жаргал."
+    }
+  ],
+  "宣": [
+    {
+      "chinese": "老师刚才宣布了春游的计划。",
+      "pinyin": "Lǎoshī gāngcái xuānbù le chūnyóu de jìhuà.",
+      "mongolian": "Багш саяхан хаврын зугаалгын төлөвлөгөөг зарлалаа."
+    },
+    {
+      "chinese": "学校门口贴着活动宣传海报。",
+      "pinyin": "Xuéxiào ménkǒu tiēzhe huódòng xuānchuán hǎibào.",
+      "mongolian": "Сургуулийн үүдэнд арга хэмжээний сурталчилгааны зурагт хуудас наасан байна."
+    }
+  ],
+  "烟": [
+    {
+      "chinese": "公共场所里请不要抽烟。",
+      "pinyin": "Gōnggòng chǎngsuǒ lǐ qǐng bú yào chōuyān.",
+      "mongolian": "Олон нийтийн газар тамхи татахгүй байхыг хүсье."
+    },
+    {
+      "chinese": "除夕夜天空绽放了美丽的烟花。",
+      "pinyin": "Chúxīyè tiānkōng zhànfàng le měilì de yānhuā.",
+      "mongolian": "Битүүний шөнө тэнгэрт үзэсгэлэнтэй салют буудуулсан."
+    }
+  ],
+  "赢": [
+    {
+      "chinese": "我们班赢了今天的拔河比赛。",
+      "pinyin": "Wǒmen bān yíng le jīntiān de báhé bǐsài.",
+      "mongolian": "Манай анги өнөөдрийн олс таталтын тэмцээнд түрүүллээ."
+    },
+    {
+      "chinese": "他靠诚实赢得了大家的信任。",
+      "pinyin": "Tā kào chéngshí yíngdé le dàjiā de xìnrèn.",
+      "mongolian": "Тэр шударга зангаараа хүн бүрийн итгэлийг хүлээсэн."
+    }
+  ],
+  "艺": [
+    {
+      "chinese": "周末我打算去美术馆看艺术展。",
+      "pinyin": "Zhōumò wǒ dǎsuàn qù měishùguǎn kàn yìshùzhǎn.",
+      "mongolian": "Амралтын өдрөөр уран зургийн галерей орж урлагийн үзэсгэлэн үзэх бодолтой байна."
+    },
+    {
+      "chinese": "这里的手工艺品很有民族特色。",
+      "pinyin": "Zhèlǐ de shǒugōngyìpǐn hěn yǒu mínzú tèsè.",
+      "mongolian": "Эндхийн гар урлалын бүтээгдэхүүнүүд үндэсний онцлогтой юм."
+    }
+  ],
+  "猪": [
+    {
+      "chinese": "今天妈妈做了我爱吃的红烧猪肉。",
+      "pinyin": "Jīntiān māma zuò le wǒ ài chī de hóngshāo zhūròu.",
+      "mongolian": "Өнөөдөр ээж миний идэх дуртай жигнэсэн гахайн мах хийлээ."
+    },
+    {
+      "chinese": "农场里养着好几只可爱的小猪。",
+      "pinyin": "Nóngchǎng lǐ yǎngzhe hǎojǐ zhī kě'ài de xiǎozhū.",
+      "mongolian": "Ферм дээр хэд хэдэн хөөрхөн тоорой тэжээж байна."
+    }
+  ],
+  "追": [
+    {
+      "chinese": "快追上前面的公交车，别错过了！",
+      "pinyin": "Kuài zhuīshang qiánmiàn de gōngjiāochē, bié cuòguò le!",
+      "mongolian": "Урд байгаа автобусыг хурдан гүйцэж очоорой, хоцорчихов оо!"
+    },
+    {
+      "chinese": "只要努力追求梦想，就一定有收获。",
+      "pinyin": "Zhǐyào nǔlì zhuīqiú mèngxiǎng, jiù yídìng yǒu shōuhuò.",
+      "mongolian": "Мөрөөдлийнхөө төлөө хичээнгүйлэн зүтгэвэл заавал үр дүнд хүрнэ."
+    }
+  ],
+  "示": [
+    {
+      "chinese": "请向工作人员出示您的身份证。",
+      "pinyin": "Qǐng xiàng gōngzuò rényuán chūshì nín de shēnfènzhèng.",
+      "mongolian": "Ажилтанд иргэний үнэмлэхээ үзүүлнэ үү."
+    },
+    {
+      "chinese": "他对我们的建议表示非常支持。",
+      "pinyin": "Tā duì wǒmen de jiànyì biǎoshì fēicháng zhīchí.",
+      "mongolian": "Тэр бидний саналыг маш их дэмжиж буйгаа илэрхийлэв."
+    }
+  ],
+  "耕": [
+    {
+      "chinese": "春天一到，农民就开始耕地播种了。",
+      "pinyin": "Chūntiān yí dào, nóngmín jiù kāishǐ gēngdì bōzhǒng le.",
+      "mongolian": "Хавар ирмэгц тариачид газраа хагалж, үр тариагаа суулгаж эхэлдэг."
+    },
+    {
+      "chinese": "只有辛勤耕耘，秋天才能有好收成。",
+      "pinyin": "Zhǐyào xīnqín gēngyún, qiūtiān cái néng yǒu hǎo shōucheng.",
+      "mongolian": "Зөвхөн шаргуу хөдөлмөрлөж тариалан эрхэлбэл намар сайн ургац хураана."
+    }
+  ]
+}

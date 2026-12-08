@@ -22,7 +22,9 @@ import {
   searchDictionary, 
   getFavorites, 
   toggleFavorite, 
-  isFavorite 
+  isFavorite,
+  getCharacterExamples,
+  getWordExamples
 } from '../lib/dictionary';
 import { DictionaryWord, DictionaryCharacter, HSKLevel } from '../types';
 import StrokeOrderModal, { playChineseAudio } from '../components/character/StrokeOrderModal';
@@ -304,6 +306,8 @@ export default function DictionaryPage() {
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
                 {searchResults.characters.slice(0, displayLimit).map((charItem) => {
                   const isFav = isFavorite(charItem.char);
+                  const charEx = charItem.examples?.[0] || getCharacterExamples(charItem.char, charItem.words[0])?.[0];
+
                   return (
                     <motion.div
                       key={charItem.char}
@@ -340,6 +344,30 @@ export default function DictionaryPage() {
                         <div className="text-[11px] text-ink/50 line-clamp-1">
                           {charItem.meaning}
                         </div>
+
+                        {/* Example sentence snippet with Mongolian explanation */}
+                        {charEx && (
+                          <div className="mt-2.5 p-2 bg-orange-50/50 hover:bg-orange-50 rounded-xl border border-orange-100/70 text-left space-y-0.5 transition-colors">
+                            <div className="flex items-center justify-between gap-1">
+                              <span className="text-[11px] font-bold text-ink font-serif truncate">
+                                {charEx.chinese}
+                              </span>
+                              <button
+                                onClick={(e) => handlePlayAudio(charEx.chinese, e)}
+                                className="text-ink/40 hover:text-primary-orange shrink-0 p-0.5"
+                                title="Өгүүлбэр сонсох"
+                              >
+                                <Volume2 className="w-3 h-3" />
+                              </button>
+                            </div>
+                            <div className="text-[9px] text-primary-orange font-semibold truncate">
+                              {charEx.pinyin}
+                            </div>
+                            <div className="text-[10px] text-ink/75 font-medium line-clamp-1">
+                              {charEx.mongolian}
+                            </div>
+                          </div>
+                        )}
                       </div>
 
                       {/* Actions */}
@@ -397,6 +425,8 @@ export default function DictionaryPage() {
               <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
                 {searchResults.words.slice(0, displayLimit).map((word) => {
                   const isFav = isFavorite(word.hanzi) || isFavorite(word.id);
+                  const wordEx = word.examples?.[0] || getWordExamples(word.hanzi, word.pinyin, word.mongolian)?.[0];
+
                   return (
                     <motion.div
                       key={word.id}
@@ -447,6 +477,30 @@ export default function DictionaryPage() {
                           {word.mongolian}
                         </p>
                       </div>
+
+                      {/* Example sentence with Mongolian explanation */}
+                      {wordEx && (
+                        <div className="p-3 bg-bg-soft/80 hover:bg-orange-50/50 rounded-2xl border border-border-sub/60 space-y-1.5 transition-colors">
+                          <div className="flex items-start justify-between gap-2">
+                            <span className="text-xs sm:text-sm font-bold text-ink font-serif leading-snug">
+                              {wordEx.chinese}
+                            </span>
+                            <button
+                              onClick={(e) => handlePlayAudio(wordEx.chinese, e)}
+                              className="w-6 h-6 rounded-lg bg-white border border-border-sub/50 hover:bg-orange-100 hover:text-primary-orange text-ink/50 flex items-center justify-center transition-colors shrink-0 shadow-2xs"
+                              title="Өгүүлбэрийн дуудлага сонсох"
+                            >
+                              <Volume2 className="w-3 h-3" />
+                            </button>
+                          </div>
+                          <div className="text-[11px] font-semibold text-primary-orange">
+                            {wordEx.pinyin}
+                          </div>
+                          <div className="text-[11px] text-ink/75 font-medium leading-relaxed bg-white/60 p-1.5 rounded-lg border border-border-sub/30">
+                            🇲🇳 {wordEx.mongolian}
+                          </div>
+                        </div>
+                      )}
 
                       {/* Character Breakdown Chips */}
                       {word.characters.length > 1 && (

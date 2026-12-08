@@ -242,7 +242,7 @@ export default function Dashboard() {
                 </div>
                 <h3 className="text-xl sm:text-2xl font-black">Хятад - Монгол Толь Бичиг</h3>
                 <p className="text-white/85 text-xs sm:text-sm font-medium leading-relaxed">
-                  6,180+ үг, 2,000 ханзны хайлт болон зураас бүрийн дэс дарааллаар зурж сурах интерактив талбар.
+                  5,360+ үг, 1,800 ханзны хайлт болон зураас бүрийн дэс дарааллаар зурж сурах интерактив талбар.
                 </p>
               </div>
               <div className="z-10 flex items-center gap-2 bg-white text-primary-orange font-black px-5 py-3 rounded-2xl text-xs uppercase tracking-wider group-hover:scale-105 transition-transform shrink-0 shadow-md">

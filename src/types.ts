@@ -4,7 +4,7 @@ export enum HSKLevel {
   L3 = 3,
   L4 = 4,
   L5 = 5,
-  L6 = 6,
+  L6 = 6
 }
 
 export interface UserProfile {
@@ -18,7 +18,6 @@ export interface UserProfile {
   createdAt: any; // Firestore Timestamp
   password?: string; // Stored locally
   isPaid?: boolean; // subscription status
-  isActive?: boolean; // current access status
   paidUntil?: string; // subscription expiration date
   paymentPending?: boolean; // subscription pending approval
   isTrial?: boolean;
@@ -36,7 +35,7 @@ export interface HSKProgress {
 
 export interface WordMastery {
   wordId: string;
-  status: "new" | "learning" | "mastered";
+  status: 'new' | 'learning' | 'mastered';
   correctCount: number;
   wrongCount: number;
   lastSeenAt: any;
@@ -53,6 +52,12 @@ export interface LoginData {
   password: string;
 }
 
+export interface ExampleSentence {
+  chinese: string;
+  pinyin: string;
+  mongolian: string;
+}
+
 export interface VocabWord {
   id: string;
   character: string;
@@ -61,11 +66,12 @@ export interface VocabWord {
   level: HSKLevel;
   category?: string;
   audioUrl?: string;
+  examples?: ExampleSentence[];
 }
 
 export interface QuizQuestion {
   id: string;
-  type: "multiple-choice" | "listening";
+  type: 'multiple-choice' | 'listening';
   question: string;
   options: string[];
   correctIndex: number;
@@ -81,12 +87,12 @@ export interface Lesson {
 }
 
 export enum OperationType {
-  CREATE = "create",
-  UPDATE = "update",
-  DELETE = "delete",
-  LIST = "list",
-  GET = "get",
-  WRITE = "write",
+  CREATE = 'create',
+  UPDATE = 'update',
+  DELETE = 'delete',
+  LIST = 'list',
+  GET = 'get',
+  WRITE = 'write',
 }
 
 export interface FirestoreErrorInfo {
@@ -98,7 +104,7 @@ export interface FirestoreErrorInfo {
     email?: string | null;
     emailVerified?: boolean | null;
     isAnonymous?: boolean | null;
-  };
+  }
 }
 
 export interface DailyTip {
@@ -121,6 +127,7 @@ export interface DictionaryWord {
   level: HSKLevel;
   category?: string;
   characters: string[];
+  examples?: ExampleSentence[];
 }
 
 export interface DictionaryCharacter {
@@ -131,4 +138,5 @@ export interface DictionaryCharacter {
   meaning: string;
   words: { hanzi: string; pinyin: string; mongolian: string; level: number }[];
   strokeCount?: number;
+  examples?: ExampleSentence[];
 }
