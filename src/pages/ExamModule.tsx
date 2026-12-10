@@ -64,7 +64,7 @@ export default function ExamModule() {
 
           <button 
             onClick={() => setStarted(true)}
-            className="bg-primary-orange hover:bg-primary-orange/90 text-white px-10 sm:px-16 py-4 sm:py-6 rounded-2xl sm:rounded-3xl font-black text-xl sm:text-3xl shadow-xl shadow-orange-100 transition-all active:scale-95"
+            className="bg-primary-orange hover:bg-primary-orange/90 text-white px-10 sm:px-16 py-4 sm:py-6 rounded-2xl sm:rounded-3xl font-black text-xl sm:text-3xl shadow-xl shadow-red-100 transition-all active:scale-95"
           >
             Эхлэх
           </button>
@@ -123,7 +123,7 @@ export default function ExamModule() {
             </button>
             <button 
               onClick={() => navigate('/dashboard')}
-              className="flex-1 bg-primary-orange text-white py-3.5 sm:py-4 rounded-xl sm:rounded-2xl font-bold flex items-center justify-center gap-2 shadow-lg shadow-orange-100 hover:opacity-90 transition-all text-sm sm:text-base"
+              className="flex-1 bg-primary-orange text-white py-3.5 sm:py-4 rounded-xl sm:rounded-2xl font-bold flex items-center justify-center gap-2 shadow-lg shadow-red-100 hover:opacity-90 transition-all text-sm sm:text-base"
             >
               Дашборд <ArrowRight className="w-5 h-5" />
             </button>

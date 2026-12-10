@@ -87,7 +87,7 @@ export default function SubscriptionGuard({ children }: SubscriptionGuardProps) 
           </div>
 
           {!isAbuseFailed && (
-            <div className="p-4 w-full bg-orange-50/80 border border-orange-100 rounded-2xl flex justify-between items-center px-6">
+            <div className="p-4 w-full bg-[#FAF6F0] border border-border-sub rounded-2xl flex justify-between items-center px-6">
               <span className="font-bold text-ink/60 text-sm">Хандалтын үнэ</span>
               <span className="text-xl font-black text-primary-orange">15,000₮</span>
             </div>
@@ -105,7 +105,7 @@ export default function SubscriptionGuard({ children }: SubscriptionGuardProps) 
             <button
               type="button"
               onClick={() => setShowGiftBox((v) => !v)}
-              className="w-full py-3.5 bg-bg-soft hover:bg-orange-50 text-ink border border-border-sub rounded-2xl font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition-all cursor-pointer"
+              className="w-full py-3.5 bg-bg-soft hover:bg-red-50 text-ink border border-border-sub rounded-2xl font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition-all cursor-pointer"
             >
               <Gift className="w-4 h-4 text-primary-orange" />
               <span>{showGiftBox ? 'Хаах' : 'Бэлгийн карттай юу? Код оруулах'}</span>
@@ -127,12 +127,12 @@ export default function SubscriptionGuard({ children }: SubscriptionGuardProps) 
           animate={{ opacity: 1, y: 0 }}
           className={`flex flex-wrap items-center justify-between gap-3 px-6 py-3 border rounded-2xl text-xs font-black ${
             profile?.isTrial 
-              ? 'bg-orange-50 border-orange-100 text-orange-850' 
+              ? 'bg-red-50 border-red-100 text-[#991B1B]' 
               : 'bg-emerald-50 border-emerald-100 text-emerald-800'
           }`}
         >
           <div className="flex items-center gap-2">
-            <span className={`w-2.5 h-2.5 rounded-full animate-pulse ${profile?.isTrial ? 'bg-orange-500' : 'bg-emerald-500'}`} />
+            <span className={`w-2.5 h-2.5 rounded-full animate-pulse ${profile?.isTrial ? 'bg-[#F20815]' : 'bg-emerald-500'}`} />
             <span className="uppercase tracking-wider">
               {profile?.isTrial ? 'Үнэгүй 1 өдрийн туршилтын хандалт олгогдсон байна' : 'Суралцах эрх: Идэвхтэй (Premium)'}
             </span>

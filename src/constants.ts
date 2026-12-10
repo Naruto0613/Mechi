@@ -331,11 +331,11 @@ export const HSK_TIPS: DailyTip[] = [
 ];
 
 export const COLORS = {
-  primary: '#FF8A00',
-  secondary: '#2ECC71',
-  accent: '#3498DB',
-  bg: '#FDFCFB',
-  ink: '#2D3436',
-  muted: '#7F8C8D',
-  border: '#EBE5DA',
+  primary: '#F20815',
+  secondary: '#10B981',
+  accent: '#141414',
+  bg: '#FAF6F0',
+  ink: '#141414',
+  muted: '#5C574F',
+  border: '#E4DBC9',
 };

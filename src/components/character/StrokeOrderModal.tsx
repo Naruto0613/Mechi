@@ -134,10 +134,10 @@ export default function StrokeOrderModal({ initialHanzi, onClose }: StrokeOrderM
           showOutline: showOutline,
           strokeAnimationSpeed: speed,
           delayBetweenStrokes: 220,
-          strokeColor: '#ea580c', // primary orange
-          radicalColor: '#dc2626', // red for radical
+          strokeColor: '#F20815', // Mechi red
+          radicalColor: '#991B1B', // deep crimson for radical
           outlineColor: '#e2e8f0', // soft gray outline
-          drawingColor: '#2563eb', // blue when user draws
+          drawingColor: '#141414', // crisp black ink when user draws
           drawingWidth: 18,
           showCharacter: mode === 'animate',
           showHintAfterMisses: 2,
@@ -299,7 +299,7 @@ export default function StrokeOrderModal({ initialHanzi, onClose }: StrokeOrderM
         {/* Top bar header */}
         <div className="p-5 sm:p-6 border-b border-border-sub bg-bg-soft flex items-center justify-between shrink-0">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 sm:w-12 sm:h-12 bg-orange-100 rounded-2xl flex items-center justify-center text-primary-orange text-xl sm:text-2xl font-black">
+            <div className="w-10 h-10 sm:w-12 sm:h-12 bg-red-100 rounded-2xl flex items-center justify-center text-primary-orange text-xl sm:text-2xl font-black">
               ✍️
             </div>
             <div>
@@ -360,7 +360,7 @@ export default function StrokeOrderModal({ initialHanzi, onClose }: StrokeOrderM
                       }}
                       className={`flex items-center gap-2 px-4 py-2.5 rounded-2xl font-bold text-sm transition-all border ${
                         selectedCharIndex === idx
-                          ? 'bg-primary-orange text-white border-primary-orange shadow-md shadow-orange-100 scale-105'
+                          ? 'bg-primary-orange text-white border-primary-orange shadow-md shadow-red-100 scale-105'
                           : 'bg-white text-ink/70 border-border-sub hover:border-ink/20 hover:bg-bg-soft'
                       }`}
                     >
@@ -390,7 +390,7 @@ export default function StrokeOrderModal({ initialHanzi, onClose }: StrokeOrderM
               onClick={() => setMode('quiz')}
               className={`flex items-center justify-center gap-2 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all ${
                 mode === 'quiz'
-                  ? 'bg-white text-blue-600 shadow-sm font-black'
+                  ? 'bg-white text-ink shadow-sm font-black'
                   : 'text-ink/50 hover:text-ink'
               }`}
             >
@@ -402,7 +402,7 @@ export default function StrokeOrderModal({ initialHanzi, onClose }: StrokeOrderM
           {/* Canvas Practice Grid Area */}
           <div className="flex flex-col items-center justify-center">
             {/* Tianzige (田字格) / Mige Practice Box */}
-            <div className="relative rounded-3xl p-4 bg-amber-50/40 border-2 border-amber-200/70 shadow-inner flex items-center justify-center select-none overflow-hidden">
+            <div className="relative rounded-3xl p-4 bg-[#FAF6F0] border-2 border-border-sub shadow-inner flex items-center justify-center select-none overflow-hidden">
               {/* Authentic Red/Crimson Calligraphy Grid lines */}
               <div className="absolute inset-4 pointer-events-none border border-red-300/40">
                 {/* Horizontal center dashed line */}
@@ -492,7 +492,7 @@ export default function StrokeOrderModal({ initialHanzi, onClose }: StrokeOrderM
             <div className="mt-3 flex items-center justify-between w-full max-w-xs text-xs text-ink/60 font-medium">
               <span>Зураасны тоо: <strong className="text-ink">{strokesCount ?? '...'}</strong></span>
               {mode === 'quiz' && (
-                <span>Явц: <strong className="text-blue-600">{quizStrokesCompleted}/{strokesCount || 0}</strong></span>
+                <span>Явц: <strong className="text-primary-orange">{quizStrokesCompleted}/{strokesCount || 0}</strong></span>
               )}
               {mode === 'animate' && currentStrokeIndex !== null && (
                 <span>Сонгосон: <strong className="text-primary-orange">{currentStrokeIndex + 1}-р зураас</strong></span>
@@ -508,7 +508,7 @@ export default function StrokeOrderModal({ initialHanzi, onClose }: StrokeOrderM
                 <div className="flex items-center gap-2">
                   <button
                     onClick={handlePlayPause}
-                    className="flex items-center gap-1.5 px-4 py-2 bg-primary-orange text-white rounded-xl font-bold text-xs shadow-md shadow-orange-100 hover:opacity-95 transition-all"
+                    className="flex items-center gap-1.5 px-4 py-2 bg-primary-orange text-white rounded-xl font-bold text-xs shadow-md shadow-red-100 hover:opacity-95 transition-all"
                   >
                     {isPlaying ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />}
                     <span>{isPlaying ? 'Зогсоох' : 'Тоглуулах'}</span>
@@ -527,7 +527,7 @@ export default function StrokeOrderModal({ initialHanzi, onClose }: StrokeOrderM
                     onClick={() => setIsLooping(!isLooping)}
                     className={`flex items-center gap-1.5 px-3 py-2 rounded-xl font-bold text-xs border transition-all ${
                       isLooping 
-                        ? 'bg-orange-100 border-orange-300 text-primary-orange' 
+                        ? 'bg-red-100 border-red-300 text-primary-orange' 
                         : 'bg-white border-border-sub text-ink/60 hover:text-ink'
                     }`}
                     title="Тасралтгүй давтах"
@@ -598,7 +598,7 @@ export default function StrokeOrderModal({ initialHanzi, onClose }: StrokeOrderM
                     onClick={() => setShowOutline(!showOutline)}
                     className={`flex items-center gap-1.5 px-3 py-2 rounded-xl font-bold text-xs border transition-all ${
                       showOutline
-                        ? 'bg-blue-50 border-blue-200 text-blue-600'
+                        ? 'bg-red-50 border-red-200 text-primary-orange'
                         : 'bg-white border-border-sub text-ink/60'
                     }`}
                   >
@@ -629,7 +629,7 @@ export default function StrokeOrderModal({ initialHanzi, onClose }: StrokeOrderM
                   </span>
                   <button
                     onClick={() => playChineseAudio(currentChar)}
-                    className="w-8 h-8 rounded-full bg-orange-50 text-primary-orange hover:bg-primary-orange hover:text-white flex items-center justify-center transition-colors"
+                    className="w-8 h-8 rounded-full bg-red-50 text-primary-orange hover:bg-primary-orange hover:text-white flex items-center justify-center transition-colors"
                     title="Дуудлага сонсох"
                   >
                     <Volume2 className="w-4 h-4" />
@@ -694,7 +694,7 @@ export default function StrokeOrderModal({ initialHanzi, onClose }: StrokeOrderM
                   {charExamples.map((ex, exIdx) => (
                     <div 
                       key={exIdx}
-                      className="p-3 bg-bg-soft hover:bg-orange-50/40 rounded-2xl border border-border-sub/80 transition-colors space-y-1.5 group/sentence"
+                      className="p-3 bg-[#FAF6F0] hover:bg-bg-soft rounded-2xl border border-border-sub transition-colors space-y-1.5 group/sentence"
                     >
                       <div className="flex items-start justify-between gap-3">
                         <div className="space-y-0.5">

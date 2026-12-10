@@ -74,13 +74,13 @@ export default function PaymentCard() {
         </div>
       )}
       {isActive && profile?.isTrial && (
-        <div className="absolute top-0 right-0 bg-orange-500 text-white font-black text-[9px] uppercase tracking-widest px-4 py-1.5 rounded-bl-xl">
+        <div className="absolute top-0 right-0 bg-[#F20815] text-white font-black text-[9px] uppercase tracking-widest px-4 py-1.5 rounded-bl-xl">
           ТУРШИЛТЫН ХАНДАЛТ
         </div>
       )}
 
       <div className="flex items-center gap-3">
-        <div className="w-12 h-12 bg-orange-50 border border-orange-100 rounded-2xl flex items-center justify-center text-2xl shadow-sm shrink-0">
+        <div className="w-12 h-12 bg-red-50 border border-red-100 rounded-2xl flex items-center justify-center text-2xl shadow-sm shrink-0">
           🔑
         </div>
         <div>

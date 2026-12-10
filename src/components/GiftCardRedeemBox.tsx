@@ -58,12 +58,12 @@ export default function GiftCardRedeemBox({ compact = false, onRedeemed }: GiftC
     <div
       className={
         compact
-          ? 'w-full bg-orange-50/70 border border-orange-200/80 rounded-2xl p-4 space-y-3 text-left'
+          ? 'w-full bg-[#FAF6F0] border border-border-sub rounded-2xl p-4 space-y-3 text-left'
           : 'bg-white rounded-[2rem] border border-border-sub shadow-xl p-6 sm:p-8 space-y-4'
       }
     >
       <div className="flex items-center gap-3">
-        <div className="w-10 h-10 bg-orange-100 border border-orange-200 rounded-xl flex items-center justify-center text-primary-orange shrink-0">
+        <div className="w-10 h-10 bg-red-50 border border-red-200 rounded-xl flex items-center justify-center text-primary-orange shrink-0">
           <Gift className="w-5 h-5" />
         </div>
         <div>

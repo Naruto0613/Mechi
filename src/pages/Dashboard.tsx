@@ -49,7 +49,7 @@ function TrialCountdownBanner({ paidUntil }: { paidUntil: string }) {
     <motion.div 
       initial={{ opacity: 0, y: -10 }}
       animate={{ opacity: 1, y: 0 }}
-      className="flex flex-col sm:flex-row items-center justify-between gap-4 px-6 py-4 bg-orange-50 border border-orange-105 text-orange-900 rounded-[2rem] text-sm font-extrabold shadow-sm"
+      className="flex flex-col sm:flex-row items-center justify-between gap-4 px-6 py-4 bg-red-50 border border-red-200 text-[#991B1B] rounded-[2rem] text-sm font-extrabold shadow-sm"
       id="trial-countdown-banner"
     >
       <div className="flex items-center gap-2.5">
@@ -124,9 +124,9 @@ export default function Dashboard() {
             <p className="text-ink/60 text-sm sm:text-base font-medium">Күнзийн хэл сурах аялалаа үргэлжлүүлцгээе.</p>
             
             <div className="flex flex-wrap gap-2.5 mt-4 sm:mt-6">
-              <StatBadge icon={<Flame className="w-4 h-4 text-orange-500 fill-orange-500" />} label={`${profile?.currentStreak || 0} өдөр`} />
-              <StatBadge icon={<Trophy className="w-4 h-4 text-yellow-500 fill-yellow-500" />} label={`${profile?.totalXp || 0} XP`} />
-              <StatBadge icon={<Target className="w-4 h-4 text-blue-500" />} label={`HSK ${profile?.selectedLevel}`} />
+              <StatBadge icon={<Flame className="w-4 h-4 text-[#F20815] fill-[#F20815]" />} label={`${profile?.currentStreak || 0} өдөр`} />
+              <StatBadge icon={<Trophy className="w-4 h-4 text-ink fill-ink" />} label={`${profile?.totalXp || 0} XP`} />
+              <StatBadge icon={<Target className="w-4 h-4 text-[#F20815]" />} label={`HSK ${profile?.selectedLevel}`} />
             </div>
           </div>
           
@@ -139,7 +139,7 @@ export default function Dashboard() {
                   onClick={() => setLevel(lvl as HSKLevel)}
                   className={`w-9 h-9 sm:w-10 sm:h-10 rounded-xl font-bold text-sm flex items-center justify-center transition-all shrink-0 ${
                     profile?.selectedLevel === lvl 
-                      ? 'bg-primary-orange text-white shadow-lg shadow-orange-100 scale-105 font-black' 
+                      ? 'bg-primary-orange text-white shadow-lg shadow-red-100 scale-105 font-black' 
                       : 'text-ink/40 hover:text-ink hover:bg-white'
                   }`}
                 >
@@ -192,14 +192,14 @@ export default function Dashboard() {
             </Link>
 
             <Link to="/grammar" className="group">
-              <div className="bg-white p-8 rounded-[32px] border border-border-sub shadow-sm hover:border-emerald-500 transition-all h-full">
-                <div className="w-14 h-14 bg-emerald-50 rounded-2xl flex items-center justify-center text-3xl mb-6 group-hover:scale-110 transition-transform">
+              <div className="bg-white p-8 rounded-[32px] border border-border-sub shadow-sm hover:border-ink transition-all h-full">
+                <div className="w-14 h-14 bg-bg-soft rounded-2xl flex items-center justify-center text-3xl mb-6 group-hover:scale-110 transition-transform">
                   ✍️
                 </div>
                 <h3 className="text-xl font-bold text-ink mb-2">Хэл зүй</h3>
                 <p className="text-ink/60 text-sm mb-6 leading-relaxed">Дүрэм болон өгүүлбэрийн бүтэц.</p>
                 <div className="space-y-3">
-                  <ProgressBar label="Явц" progress={currentProgress?.grammarCompleted || 0} max={100} color="bg-emerald-500" />
+                  <ProgressBar label="Явц" progress={currentProgress?.grammarCompleted || 0} max={100} color="bg-ink" />
                 </div>
               </div>
             </Link>
@@ -207,11 +207,11 @@ export default function Dashboard() {
 
           <div className="grid sm:grid-cols-2 gap-6">
             <div className="bg-white p-6 rounded-[24px] border border-border-sub flex items-center gap-5">
-              <div className="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center text-2xl">🎧</div>
+              <div className="w-14 h-14 bg-bg-soft rounded-2xl flex items-center justify-center text-2xl">🎧</div>
               <div className="flex-1">
                 <h4 className="font-bold text-sm text-ink mb-0.5">Сонсгол</h4>
-                <div className="w-full bg-blue-100 h-1 rounded-full mt-2 overflow-hidden">
-                  <div className="bg-blue-500 h-full" style={{ width: `${currentProgress?.listeningCompleted || 0}%` }} />
+                <div className="w-full bg-bg-soft h-1 rounded-full mt-2 overflow-hidden">
+                  <div className="bg-primary-orange h-full" style={{ width: `${currentProgress?.listeningCompleted || 0}%` }} />
                 </div>
               </div>
               <Link to="/listening" className="w-10 h-10 bg-bg-soft rounded-xl flex items-center justify-center text-ink/40 hover:text-primary-orange transition-colors">
@@ -220,11 +220,11 @@ export default function Dashboard() {
             </div>
 
             <div className="bg-white p-6 rounded-[24px] border border-border-sub flex items-center gap-5">
-              <div className="w-14 h-14 bg-purple-50 rounded-2xl flex items-center justify-center text-2xl">📝</div>
+              <div className="w-14 h-14 bg-bg-soft rounded-2xl flex items-center justify-center text-2xl">📝</div>
               <div className="flex-1">
                 <h4 className="font-bold text-sm text-ink mb-0.5">Унших</h4>
-                <div className="w-full bg-purple-100 h-1 rounded-full mt-2 overflow-hidden">
-                  <div className="bg-purple-500 h-full" style={{ width: `${currentProgress?.readingCompleted || 0}%` }} />
+                <div className="w-full bg-bg-soft h-1 rounded-full mt-2 overflow-hidden">
+                  <div className="bg-ink h-full" style={{ width: `${currentProgress?.readingCompleted || 0}%` }} />
                 </div>
               </div>
               <Link to="/reading" className="w-10 h-10 bg-bg-soft rounded-xl flex items-center justify-center text-ink/40 hover:text-primary-orange transition-colors">
@@ -235,9 +235,9 @@ export default function Dashboard() {
 
           {/* Dictionary & Stroke Order Card */}
           <Link to="/dictionary" className="block group">
-            <div className="bg-gradient-to-r from-orange-500 to-amber-500 p-6 sm:p-7 rounded-[32px] text-white shadow-lg shadow-orange-200/50 hover:shadow-xl transition-all relative overflow-hidden flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div className="bg-gradient-to-r from-[#F20815] to-[#C80510] p-6 sm:p-7 rounded-[32px] text-white shadow-lg shadow-red-200/50 hover:shadow-xl transition-all relative overflow-hidden flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
               <div className="space-y-1.5 z-10 max-w-md">
-                <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-white/20 backdrop-blur-xs rounded-full text-[10px] font-black uppercase tracking-wider">
+                <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#FAF6F0]/20 text-white backdrop-blur-xs rounded-full text-[10px] font-black uppercase tracking-wider">
                   <span>ШИНЭ БОЛОМЖ</span>
                 </div>
                 <h3 className="text-xl sm:text-2xl font-black">Хятад - Монгол Толь Бичиг</h3>
@@ -259,11 +259,11 @@ export default function Dashboard() {
           <div className="bg-white p-8 rounded-[32px] border border-border-sub shadow-sm">
             <div className="flex items-center justify-between mb-6">
               <h3 className="font-black text-lg text-ink">Өдрийн зөвлөгөө</h3>
-              <Star className="w-5 h-5 text-yellow-400 fill-yellow-400" />
+              <Star className="w-5 h-5 text-primary-orange fill-primary-orange" />
             </div>
             {currentTip ? (
               <div className="space-y-4">
-                <div className="text-4xl font-black text-primary-orange">{currentTip.characters[0].hanzi}</div>
+                <div className="inline-block px-4 py-2 rounded-2xl bg-bg-soft border border-border-sub text-4xl font-black text-primary-orange">{currentTip.characters[0].hanzi}</div>
                 <p className="text-ink/70 text-sm font-medium line-clamp-3">{currentTip.title}</p>
                 <button 
                   onClick={() => setSelectedTip(currentTip)}
@@ -460,7 +460,7 @@ function FeedbackModal({ onClose }: { onClose: () => void }) {
                 >
                   <Star
                     className={`w-7 h-7 transition-colors ${
-                      star <= rating ? 'fill-amber-400 text-amber-400' : 'text-slate-205 fill-transparent'
+                      star <= rating ? 'fill-amber-400 text-amber-400' : 'text-slate-200 fill-transparent'
                     }`}
                   />
                 </button>

@@ -389,7 +389,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
           },
           success: {
             iconTheme: {
-              primary: '#F97316',
+              primary: '#F20815',
               secondary: '#fff',
             },
           },

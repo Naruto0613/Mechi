@@ -89,7 +89,7 @@ export default function LoginPage() {
           </button>
         </form>
 
-        <div className="p-4 bg-orange-50 border border-orange-100 rounded-2xl flex items-center gap-3 text-orange-800 text-xs">
+        <div className="p-4 bg-[#FAF6F0] border border-border-sub rounded-2xl flex items-center gap-3 text-ink/80 text-xs">
           <ShieldCheck className="w-6 h-6 text-primary-orange shrink-0" />
           <div className="font-semibold leading-relaxed">
             Сургалтын систем нь сар бүр 15,000₮-ийн идэвхжүүлэлт шаардана. Хэрэв бүртгэлгүй бол бүртгүүлж идэвхжүүлнэ үү.

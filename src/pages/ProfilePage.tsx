@@ -57,7 +57,7 @@ export default function ProfilePage() {
       <section className="bg-white p-8 md:p-12 rounded-[3.5rem] border border-border-sub shadow-xl flex flex-col md:flex-row items-center gap-12 relative overflow-hidden">
         <div className="absolute top-0 right-0 w-64 h-64 bg-primary-orange/5 rounded-full -translate-y-1/2 translate-x-1/2 pointer-events-none" />
         
-        <div className="w-40 h-40 md:w-48 md:h-48 bg-orange-100 rounded-full flex items-center justify-center text-primary-orange relative z-10 border-8 border-white shadow-xl">
+        <div className="w-40 h-40 md:w-48 md:h-48 bg-[#F3EDE3] rounded-full flex items-center justify-center text-ink relative z-10 border-8 border-white shadow-xl">
           <div className="text-6xl">👤</div>
         </div>
         
@@ -99,9 +99,9 @@ export default function ProfilePage() {
           <p className="text-sm sm:text-base text-ink/40 font-semibold">{profile.email}</p>
           
           <div className="flex flex-wrap justify-center md:justify-start gap-3 mt-6">
-            <Badge icon={<Flame className="w-4 h-4 text-orange-500 fill-orange-500" />} label={`${profile.currentStreak || 0} хоног`} />
-            <Badge icon={<Star className="w-4 h-4 text-yellow-500 fill-yellow-500" />} label={`${profile.totalXp || 0} XP`} />
-            <Badge icon={<Medal className="w-4 h-4 text-blue-500" />} label={`HSK ${profile.selectedLevel || 1}`} />
+            <Badge icon={<Flame className="w-4 h-4 text-[#F20815] fill-[#F20815]" />} label={`${profile.currentStreak || 0} хоног`} />
+            <Badge icon={<Star className="w-4 h-4 text-ink fill-ink" />} label={`${profile.totalXp || 0} XP`} />
+            <Badge icon={<Medal className="w-4 h-4 text-[#F20815]" />} label={`HSK ${profile.selectedLevel || 1}`} />
           </div>
         </div>
 

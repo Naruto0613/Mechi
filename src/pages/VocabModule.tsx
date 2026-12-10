@@ -446,10 +446,10 @@ export default function VocabModule() {
               </div>
             </div>
 
-            {/* Visual Progress Bar (orange: #F97316) */}
+            {/* Visual Progress Bar */}
             <div className="w-full bg-bg-soft h-2 rounded-full overflow-hidden select-none">
               <div
-                className="h-full bg-[#F97316] transition-all duration-300 rounded-full"
+                className="h-full bg-primary-orange transition-all duration-300 rounded-full"
                 style={{ width: `${((index + 1) / filteredWords.length) * 100}%` }}
               />
             </div>
@@ -487,7 +487,7 @@ export default function VocabModule() {
                   </>
                 ) : (
                   <div className="space-y-3 sm:space-y-4 max-w-xl mx-auto w-full px-2">
-                    <h3 className={`font-black text-[#F97316] ${
+                    <h3 className={`font-black text-primary-orange ${
                       filteredWords[index].character.length === 1
                         ? 'text-4xl sm:text-6xl'
                         : filteredWords[index].character.length === 2
@@ -521,7 +521,7 @@ export default function VocabModule() {
                             {examples.slice(0, 2).map((ex, exIdx) => (
                               <div
                                 key={exIdx}
-                                className="p-2.5 sm:p-3 bg-orange-50/80 rounded-2xl border border-orange-200/70 space-y-1 shadow-2xs"
+                                className="p-2.5 sm:p-3 bg-[#FAF6F0] rounded-2xl border border-border-sub space-y-1 shadow-2xs"
                               >
                                 <div className="flex items-start justify-between gap-2">
                                   <span className="text-sm sm:text-base font-bold text-ink font-serif leading-snug">
@@ -532,7 +532,7 @@ export default function VocabModule() {
                                       e.stopPropagation();
                                       playAudio(ex.chinese);
                                     }}
-                                    className="p-1 hover:bg-orange-200/60 rounded-lg text-primary-orange transition-colors shrink-0"
+                                    className="p-1 hover:bg-red-100 rounded-lg text-primary-orange transition-colors shrink-0"
                                     title="Өгүүлбэр сонсох"
                                   >
                                     <Volume2 className="w-3.5 h-3.5" />
@@ -541,7 +541,7 @@ export default function VocabModule() {
                                 <div className="text-xs font-semibold text-primary-orange">
                                   {ex.pinyin}
                                 </div>
-                                <div className="text-xs sm:text-sm text-ink/80 font-medium leading-relaxed bg-white/70 p-1.5 rounded-xl border border-orange-100/60">
+                                <div className="text-xs sm:text-sm text-ink/80 font-medium leading-relaxed bg-white p-1.5 rounded-xl border border-border-sub/70">
                                   🇲🇳 {ex.mongolian}
                                 </div>
                               </div>
@@ -560,7 +560,7 @@ export default function VocabModule() {
                   e.stopPropagation(); 
                   setActiveStrokeHanzi(filteredWords[index].character); 
                 }}
-                className="w-12 h-12 sm:w-16 sm:h-16 bg-white text-primary-orange border-2 border-primary-orange rounded-full flex items-center justify-center shadow-lg transition-all hover:scale-110 active:scale-95"
+                className="w-12 h-12 sm:w-16 sm:h-16 bg-white text-ink border-2 border-ink hover:bg-ink hover:text-white rounded-full flex items-center justify-center shadow-lg transition-all hover:scale-110 active:scale-95"
                 title="Ханз зурах дараалал"
               >
                 <PenTool className="w-5 h-5 sm:w-8 sm:h-8" />
@@ -609,9 +609,9 @@ export default function VocabModule() {
 
 function MasteryBadge({ status }: { status: string }) {
   const colors = {
-    new: 'bg-emerald-50 text-emerald-600 border-emerald-100',
-    learning: 'bg-blue-50 text-blue-600 border-blue-100',
-    mastered: 'bg-primary-orange/10 text-primary-orange border-primary-orange/20'
+    new: 'bg-[#F3EDE3] text-ink border-border-sub',
+    learning: 'bg-ink text-white border-ink',
+    mastered: 'bg-red-50 text-primary-orange border-red-200'
   };
   const labels = { new: 'Шинэ', learning: 'Уншиж байна', mastered: 'Цээжилсэн' };
   

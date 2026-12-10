@@ -197,7 +197,7 @@ export default function SignupPage() {
                   </span>
                 </label>
                 <div className="relative">
-                  <Gift className="absolute left-5 top-1/2 -translate-y-1/2 w-5 h-5 text-primary-orange/70" />
+                  <Gift className="absolute left-5 top-1/2 -translate-y-1/2 w-5 h-5 text-primary-orange/80" />
                   <input
                     type="text"
                     placeholder="MECHI-XXXX-XXXX"
@@ -210,7 +210,7 @@ export default function SignupPage() {
                 </div>
               </div>
 
-              <div className="p-4 bg-orange-50 border border-orange-100 rounded-2xl flex items-center gap-3 text-orange-850 text-xs">
+              <div className="p-4 bg-[#FAF6F0] border border-border-sub rounded-2xl flex items-center gap-3 text-ink/80 text-xs">
                 <div className="text-lg">{giftCardCode.trim() ? '🎁' : '📢'}</div>
                 <div className="font-semibold leading-relaxed">
                   {giftCardCode.trim() ? (
@@ -253,7 +253,7 @@ export default function SignupPage() {
             className="bg-white p-8 md:p-12 rounded-[3.5rem] border border-border-sub shadow-xl space-y-6 max-w-lg mx-auto"
           >
             <div className="text-center space-y-2">
-              <div className="w-12 h-12 bg-orange-50 border border-orange-100 rounded-2xl flex items-center justify-center text-2xl shadow-sm mx-auto">
+              <div className="w-12 h-12 bg-[#FAF6F0] border border-border-sub rounded-2xl flex items-center justify-center text-2xl shadow-sm mx-auto">
                 🔑
               </div>
               <h2 className="text-2xl font-black text-ink">1 Сарын Хандалт</h2>
@@ -328,7 +328,7 @@ export default function SignupPage() {
                     <CheckCircle className="w-5 h-5 text-gray-400" />
                     <span>Will activate before 9PM</span>
                   </button>
-                  <p className="text-[10px] text-center text-ink/50 font-semibold bg-amber-50 border border-amber-100/60 p-3 rounded-xl leading-relaxed">
+                  <p className="text-[10px] text-center text-ink/70 font-semibold bg-[#FAF6F0] border border-border-sub p-3 rounded-xl leading-relaxed">
                     Төлбөр илгээгдлээ. Хэрэв та симуляциар шууд идэвхжүүлэхийг хүсвэл <b>Ctrl + Shift + A</b> товчийг даран хэрэгчийн ID: <code className="font-mono bg-white px-1.5 py-0.5 border border-border-sub rounded text-[11px] font-bold text-ink">{userId}</code>-аар шууд идэвхжүүлж болно.
                   </p>
                 </div>

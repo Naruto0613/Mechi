@@ -51,7 +51,7 @@ export default function PaymentPage() {
         <motion.div 
           initial={{ opacity: 0, y: -10 }}
           animate={{ opacity: 1, y: 0 }}
-          className="p-5 bg-orange-50 border border-orange-100 text-orange-900 rounded-3xl font-black text-center text-sm shadow-md"
+          className="p-5 bg-red-50 border border-red-200 text-[#991B1B] rounded-3xl font-black text-center text-sm shadow-md"
           id="trial-expired-banner"
         >
           ⏰ Таны үнэгүй туршилтын хугацаа дууслаа. Доорх дансанд шилжүүлэг хийж хандалтаа нээгээрэй.
@@ -140,7 +140,7 @@ export default function PaymentPage() {
           </div>
 
           {/* Guarantee / Info Alerts */}
-          <div className="flex gap-4 p-5 bg-amber-50 border border-amber-100 rounded-3xl text-xs text-amber-900 leading-relaxed font-semibold">
+          <div className="flex gap-4 p-5 bg-[#FAF6F0] border border-border-sub rounded-3xl text-xs text-ink/80 leading-relaxed font-semibold">
             <Shield className="w-5 h-5 text-primary-orange shrink-0 mt-0.5" />
             <div>
               Төлбөр шилжиж ирсэн даруйд манай админууд шалгаад <b>9 цагаас өмнө хандалтыг шууд идэвхжүүлэх</b> болно. Хэрэв асуудал гарвал манай сургалтын төвтэй холбогдоорой.

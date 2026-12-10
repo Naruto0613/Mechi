@@ -3,7 +3,6 @@ import { useAuth } from '../../context/AuthContext';
 import { useUser } from '../../hooks/useUser';
 import { User as UserIcon, LogOut, CreditCard, BookOpen } from 'lucide-react';
 import { motion } from 'framer-motion';
-import mechiLogo from '../../assets/images/mechi_logo_1779261115033.png';
 
 export default function Header() {
   const { profile, logout } = useAuth();
@@ -25,22 +24,16 @@ export default function Header() {
         <div className="flex items-center gap-6">
           <Link 
             to={location.pathname === '/dashboard' ? "/dashboard" : "/"} 
-            className="flex items-center gap-3 group"
+            className="flex items-center group shrink-0"
+            aria-label="Mechi"
           >
-            <motion.div 
-              whileHover={{ scale: 1.05 }}
-              className="w-10 h-10 overflow-hidden rounded-xl flex items-center justify-center shadow-lg shadow-orange-100 bg-primary-orange"
-            >
-              <img 
-                src={mechiLogo} 
-                alt="Mechi Logo" 
-                className="w-full h-full object-cover"
-                referrerPolicy="no-referrer"
-              />
-            </motion.div>
-            <span className="font-sans text-xl font-bold tracking-tight text-primary-orange">
-              Mechi
-            </span>
+            <motion.img 
+              whileHover={{ scale: 1.03 }}
+              src="/assets/aistudio/Group_2085663029_bf578c6a.png"
+              alt="Mechi"
+              className="h-8 sm:h-9 w-auto object-contain"
+              referrerPolicy="no-referrer"
+            />
           </Link>
 
           {!isGuest && (
@@ -48,7 +41,7 @@ export default function Header() {
               to="/dictionary" 
               className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-black transition-all ${
                 location.pathname === '/dictionary'
-                  ? 'bg-primary-orange text-white shadow-sm'
+                  ? 'bg-ink text-white shadow-sm'
                   : 'text-ink/70 hover:text-ink hover:bg-bg-soft'
               }`}
               title="Хятад-Монгол толь бичиг ба ханз зуралт"
@@ -61,19 +54,19 @@ export default function Header() {
           {!isGuest && !hasPaid && (
             <Link 
               to="/payment" 
-              className="hidden lg:flex items-center gap-2 px-3 py-1 bg-red-50 text-red-600 rounded-full text-[10px] font-black uppercase tracking-wider border border-red-200 animate-pulse"
+              className="hidden lg:flex items-center gap-2 px-3 py-1 bg-zinc-100 text-zinc-700 rounded-full text-[10px] font-black uppercase tracking-wider border border-zinc-200 hover:bg-red-50 hover:text-[#C80510] hover:border-red-200 transition-colors"
             >
-              <span className="w-1.5 h-1.5 bg-red-500 rounded-full" /> Идэвхгүй (15,000₮)
+              <span className="w-1.5 h-1.5 bg-[#F20815] rounded-full" /> Идэвхгүй (15,000₮)
             </Link>
           )}
 
           {!isGuest && hasPaid && profile?.isTrial && (
             <Link
               to="/payment"
-              className="hidden lg:flex items-center gap-2 px-3 py-1 bg-orange-50 text-orange-600 rounded-full text-[10px] font-black uppercase tracking-wider border border-orange-200 hover:bg-orange-100 transition-all shadow-sm"
+              className="hidden lg:flex items-center gap-2 px-3 py-1 bg-red-50 text-[#B91C1C] rounded-full text-[10px] font-black uppercase tracking-wider border border-red-200 hover:bg-red-100 transition-all shadow-sm"
               title="Үнэгүй туршилтын хугацаа 1 өдөр. Энд дарж сунгана уу."
             >
-              <span className="w-1.5 h-1.5 bg-orange-500 rounded-full animate-pulse" /> ТУРШИЛТЫН ЭРХ (1 ӨДӨР)
+              <span className="w-1.5 h-1.5 bg-[#F20815] rounded-full animate-pulse" /> ТУРШИЛТЫН ЭРХ (1 ӨДӨР)
             </Link>
           )}
 
@@ -87,11 +80,11 @@ export default function Header() {
         <nav className="flex items-center gap-2 sm:gap-6">
           {!isGuest && (
             <div className="flex items-center gap-2.5 sm:gap-6 text-xs sm:text-sm font-black">
-              <div className="flex items-center gap-1 text-orange-600" title={`${profile?.currentStreak || 0} хоног дараалсан streak`}>
+              <div className="flex items-center gap-1 text-[#D90410]" title={`${profile?.currentStreak || 0} хоног дараалсан streak`}>
                 <span className="text-base sm:text-xl">🔥</span>
                 <span>{profile?.currentStreak || 0}<span className="hidden sm:inline"> хоног</span></span>
               </div>
-              <div className="flex items-center gap-1 text-blue-600" title={`${profile?.totalXp || 0} XP`}>
+              <div className="flex items-center gap-1 text-ink" title={`${profile?.totalXp || 0} XP`}>
                 <span className="text-base sm:text-xl">💎</span>
                 <span>{profile?.totalXp || 0}<span className="hidden sm:inline"> XP</span></span>
               </div>
@@ -113,7 +106,7 @@ export default function Header() {
               </Link>
               <Link 
                 to="/signup"
-                className="px-3 sm:px-5 py-2.5 bg-primary-orange text-white rounded-xl text-[10px] sm:text-xs font-black uppercase tracking-wider hover:opacity-90 shadow-lg shadow-orange-100 transition-all"
+                className="px-3 sm:px-5 py-2.5 bg-primary-orange text-white rounded-xl text-[10px] sm:text-xs font-black uppercase tracking-wider hover:opacity-90 shadow-lg shadow-red-100 transition-all"
               >
                 Бүртгүүлэх
               </Link>
@@ -123,7 +116,7 @@ export default function Header() {
               {(!hasPaid || profile?.isTrial) && (
                 <Link 
                   to="/payment" 
-                  className="hidden md:flex items-center gap-2 px-4 py-2.5 bg-amber-500 hover:bg-amber-600 text-white rounded-xl text-xs font-bold transition-all shadow-md"
+                  className="hidden md:flex items-center gap-2 px-4 py-2.5 bg-[#F20815] hover:bg-[#D40612] text-white rounded-xl text-xs font-bold transition-all shadow-md shadow-red-100"
                 >
                   <CreditCard className="w-4 h-4" />
                   {profile?.isTrial ? 'Эрх сунгах (15,000₮)' : 'Эрх нээх (15,000₮)'}

@@ -92,10 +92,10 @@ export default function DictionaryPage() {
     <div className="space-y-8 pb-20 max-w-7xl mx-auto">
       {/* Header Banner */}
       <section className="bg-white p-6 sm:p-10 rounded-[32px] border border-border-sub shadow-sm relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-80 h-80 bg-orange-500/5 rounded-full -translate-y-1/2 translate-x-1/3 pointer-events-none" />
+        <div className="absolute top-0 right-0 w-80 h-80 bg-[#F20815]/5 rounded-full -translate-y-1/2 translate-x-1/3 pointer-events-none" />
         
         <div className="relative z-10 space-y-4 max-w-3xl">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-orange-50 border border-orange-100 text-primary-orange rounded-full text-xs font-black uppercase tracking-wider">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-red-50 border border-red-100 text-primary-orange rounded-full text-xs font-black uppercase tracking-wider">
             <BookOpen className="w-3.5 h-3.5" />
             <span>HSK 1-6 Иж бүрэн толь бичиг & Ханз зуралт</span>
           </div>
@@ -206,7 +206,7 @@ export default function DictionaryPage() {
             onClick={() => setActiveTab('canvas')}
             className={`flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all shrink-0 ${
               activeTab === 'canvas'
-                ? 'bg-white text-blue-600 shadow-sm font-black'
+                ? 'bg-white text-primary-orange shadow-sm font-black'
                 : 'text-ink/60 hover:text-ink'
             }`}
           >
@@ -268,7 +268,7 @@ export default function DictionaryPage() {
                     toast.error('Ханз оруулна уу');
                   }
                 }}
-                className="px-6 py-3 bg-primary-orange text-white rounded-2xl font-black text-sm hover:opacity-95 transition-all shadow-md shadow-orange-100 flex items-center gap-2"
+                className="px-6 py-3 bg-primary-orange text-white rounded-2xl font-black text-sm hover:opacity-95 transition-all shadow-md shadow-red-100 flex items-center gap-2"
               >
                 <PenTool className="w-4 h-4" />
                 <span>Зуралт нээх</span>
@@ -318,7 +318,7 @@ export default function DictionaryPage() {
                     >
                       {/* Top Level Badge & Favorite */}
                       <div className="flex items-center justify-between">
-                        <span className="px-2 py-0.5 bg-orange-50 text-primary-orange text-[10px] font-black rounded-md uppercase">
+                        <span className="px-2 py-0.5 bg-red-50 text-primary-orange text-[10px] font-black rounded-md uppercase">
                           HSK {charItem.lowestLevel}
                         </span>
                         <button
@@ -347,7 +347,7 @@ export default function DictionaryPage() {
 
                         {/* Example sentence snippet with Mongolian explanation */}
                         {charEx && (
-                          <div className="mt-2.5 p-2 bg-orange-50/50 hover:bg-orange-50 rounded-xl border border-orange-100/70 text-left space-y-0.5 transition-colors">
+                          <div className="mt-2.5 p-2 bg-[#FAF6F0] hover:bg-bg-soft rounded-xl border border-border-sub text-left space-y-0.5 transition-colors">
                             <div className="flex items-center justify-between gap-1">
                               <span className="text-[11px] font-bold text-ink font-serif truncate">
                                 {charEx.chinese}
@@ -374,14 +374,14 @@ export default function DictionaryPage() {
                       <div className="pt-2 border-t border-border-sub/60 flex items-center justify-between gap-1">
                         <button
                           onClick={(e) => handlePlayAudio(charItem.char, e)}
-                          className="w-8 h-8 rounded-xl bg-bg-soft hover:bg-orange-100 text-ink/60 hover:text-primary-orange flex items-center justify-center transition-colors"
+                          className="w-8 h-8 rounded-xl bg-bg-soft hover:bg-red-100 text-ink/60 hover:text-primary-orange flex items-center justify-center transition-colors"
                           title="Дуудлага"
                         >
                           <Volume2 className="w-3.5 h-3.5" />
                         </button>
                         <button
                           onClick={() => handleOpenStrokeModal(charItem.char)}
-                          className="flex-1 py-1.5 px-2 bg-primary-orange/10 hover:bg-primary-orange text-primary-orange hover:text-white rounded-xl text-[11px] font-bold transition-all flex items-center justify-center gap-1"
+                          className="flex-1 py-1.5 px-2 bg-ink text-white hover:bg-primary-orange rounded-xl text-[11px] font-bold transition-all flex items-center justify-center gap-1"
                           title="Зураасны дараалал харах, зурах"
                         >
                           <PenTool className="w-3 h-3" />
@@ -437,7 +437,7 @@ export default function DictionaryPage() {
                     >
                       {/* Top row: level and favorite */}
                       <div className="flex items-center justify-between">
-                        <span className="px-2.5 py-1 bg-orange-50 text-primary-orange text-xs font-black rounded-lg">
+                        <span className="px-2.5 py-1 bg-red-50 text-primary-orange text-xs font-black rounded-lg">
                           HSK {word.level}
                         </span>
 
@@ -480,14 +480,14 @@ export default function DictionaryPage() {
 
                       {/* Example sentence with Mongolian explanation */}
                       {wordEx && (
-                        <div className="p-3 bg-bg-soft/80 hover:bg-orange-50/50 rounded-2xl border border-border-sub/60 space-y-1.5 transition-colors">
+                        <div className="p-3 bg-[#FAF6F0] hover:bg-bg-soft rounded-2xl border border-border-sub space-y-1.5 transition-colors">
                           <div className="flex items-start justify-between gap-2">
                             <span className="text-xs sm:text-sm font-bold text-ink font-serif leading-snug">
                               {wordEx.chinese}
                             </span>
                             <button
                               onClick={(e) => handlePlayAudio(wordEx.chinese, e)}
-                              className="w-6 h-6 rounded-lg bg-white border border-border-sub/50 hover:bg-orange-100 hover:text-primary-orange text-ink/50 flex items-center justify-center transition-colors shrink-0 shadow-2xs"
+                              className="w-6 h-6 rounded-lg bg-white border border-border-sub/60 hover:bg-red-100 hover:text-primary-orange text-ink/50 flex items-center justify-center transition-colors shrink-0 shadow-2xs"
                               title="Өгүүлбэрийн дуудлага сонсох"
                             >
                               <Volume2 className="w-3 h-3" />
@@ -496,7 +496,7 @@ export default function DictionaryPage() {
                           <div className="text-[11px] font-semibold text-primary-orange">
                             {wordEx.pinyin}
                           </div>
-                          <div className="text-[11px] text-ink/75 font-medium leading-relaxed bg-white/60 p-1.5 rounded-lg border border-border-sub/30">
+                          <div className="text-[11px] text-ink/75 font-medium leading-relaxed bg-white p-1.5 rounded-lg border border-border-sub/50">
                             🇲🇳 {wordEx.mongolian}
                           </div>
                         </div>
@@ -512,7 +512,7 @@ export default function DictionaryPage() {
                             <button
                               key={cIdx}
                               onClick={() => handleOpenStrokeModal(c)}
-                              className="px-2 py-0.5 bg-bg-soft hover:bg-orange-100 hover:text-primary-orange text-ink/70 border border-border-sub rounded-md text-xs font-bold transition-all"
+                              className="px-2 py-0.5 bg-bg-soft hover:bg-ink hover:text-white text-ink/80 border border-border-sub rounded-md text-xs font-bold transition-all"
                               title={`"${c}" ханзны зуралтыг тусад нь харах`}
                             >
                               {c}

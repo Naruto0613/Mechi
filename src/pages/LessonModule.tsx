@@ -46,7 +46,7 @@ export default function LessonModule() {
 
   return (
     <div className="max-w-3xl mx-auto space-y-8">
-      <button onClick={() => navigate(-1)} className="flex items-center gap-2 text-amber-900/60 font-bold hover:text-amber-500 transition-colors">
+      <button onClick={() => navigate(-1)} className="flex items-center gap-2 text-ink/60 font-bold hover:text-primary-orange transition-colors">
         <ChevronLeft className="w-5 h-5" /> Буцах
       </button>
 
@@ -57,7 +57,7 @@ export default function LessonModule() {
           className="bg-white p-5 sm:p-12 rounded-[2rem] sm:rounded-[40px] border border-border-sub shadow-xl space-y-6 sm:space-y-8"
         >
           <h1 className="text-2xl sm:text-4xl font-black text-ink tracking-tight">{lesson.title}</h1>
-          <div className="prose prose-orange max-w-none text-ink/80 leading-relaxed font-semibold text-sm sm:text-base">
+          <div className="prose max-w-none text-ink/80 leading-relaxed font-semibold text-sm sm:text-base">
             {lesson.content.split('\n').map((line, i) => {
               if (line.startsWith('###')) return <h3 key={i} className="text-xl sm:text-2xl font-black mt-6 sm:mt-8 mb-3 sm:mb-4 text-ink">{line.replace('###', '')}</h3>;
               if (line.startsWith('-')) return <li key={i} className="ml-3 sm:ml-4 list-disc mb-1.5 sm:mb-2">{line.replace('-', '')}</li>;
@@ -69,7 +69,7 @@ export default function LessonModule() {
           <div className="pt-6 sm:pt-8 border-t border-border-sub">
             <button 
               onClick={() => setQuizMode(true)}
-              className="w-full bg-primary-orange hover:opacity-90 text-white py-4 sm:py-6 rounded-2xl sm:rounded-3xl font-black text-lg sm:text-2xl shadow-xl shadow-orange-100 transition-all active:scale-95"
+              className="w-full bg-primary-orange hover:opacity-90 text-white py-4 sm:py-6 rounded-2xl sm:rounded-3xl font-black text-lg sm:text-2xl shadow-xl shadow-red-100 transition-all active:scale-95"
             >
               Мэдлэгээ шалгах
             </button>
@@ -128,7 +128,7 @@ export default function LessonModule() {
               <p className="text-base sm:text-xl text-muted font-medium italic">Та энэ хичээлийг амжилттай дуусгалаа. +10 XP бонус!</p>
               <button 
                 onClick={() => navigate('/dashboard')}
-                className="bg-primary-orange text-white px-8 sm:px-12 py-3.5 sm:py-5 rounded-2xl font-black text-base sm:text-xl shadow-xl shadow-orange-100 transition-all active:scale-95"
+                className="bg-primary-orange text-white px-8 sm:px-12 py-3.5 sm:py-5 rounded-2xl font-black text-base sm:text-xl shadow-xl shadow-red-100 transition-all active:scale-95"
               >
                 Дашборд руу буцах
               </button>
