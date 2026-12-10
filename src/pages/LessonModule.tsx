@@ -45,8 +45,8 @@ export default function LessonModule() {
   };
 
   return (
-    <div className="max-w-3xl mx-auto space-y-8">
-      <button onClick={() => navigate(-1)} className="flex items-center gap-2 text-ink/60 font-bold hover:text-primary-orange transition-colors">
+    <div className="max-w-3xl mx-auto space-y-5 sm:space-y-8">
+      <button onClick={() => navigate(-1)} className="inline-flex items-center gap-2 min-h-[44px] pr-3 text-ink/60 font-bold hover:text-primary-orange transition-colors cursor-pointer">
         <ChevronLeft className="w-5 h-5" /> Буцах
       </button>
 
@@ -54,49 +54,49 @@ export default function LessonModule() {
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          className="bg-white p-5 sm:p-12 rounded-[2rem] sm:rounded-[40px] border border-border-sub shadow-xl space-y-6 sm:space-y-8"
+          className="bg-white p-5 sm:p-12 rounded-3xl sm:rounded-[40px] border border-border-sub shadow-xl space-y-6 sm:space-y-8"
         >
           <h1 className="text-2xl sm:text-4xl font-black text-ink tracking-tight">{lesson.title}</h1>
           <div className="prose max-w-none text-ink/80 leading-relaxed font-semibold text-sm sm:text-base">
             {lesson.content.split('\n').map((line, i) => {
-              if (line.startsWith('###')) return <h3 key={i} className="text-xl sm:text-2xl font-black mt-6 sm:mt-8 mb-3 sm:mb-4 text-ink">{line.replace('###', '')}</h3>;
-              if (line.startsWith('-')) return <li key={i} className="ml-3 sm:ml-4 list-disc mb-1.5 sm:mb-2">{line.replace('-', '')}</li>;
-              if (line.trim() === '') return <div key={i} className="h-3 sm:h-4" />;
+              if (line.startsWith('###')) return <h3 key={i} className="text-lg sm:text-2xl font-black mt-5 sm:mt-8 mb-2.5 sm:mb-4 text-ink">{line.replace('###', '')}</h3>;
+              if (line.startsWith('-')) return <li key={i} className="ml-4 list-disc mb-1.5 sm:mb-2">{line.replace('-', '')}</li>;
+              if (line.trim() === '') return <div key={i} className="h-2.5 sm:h-4" />;
               return <p key={i} className="mb-3 sm:mb-4">{line}</p>;
             })}
           </div>
 
-          <div className="pt-6 sm:pt-8 border-t border-border-sub">
+          <div className="pt-5 sm:pt-8 border-t border-border-sub">
             <button 
               onClick={() => setQuizMode(true)}
-              className="w-full bg-primary-orange hover:opacity-90 text-white py-4 sm:py-6 rounded-2xl sm:rounded-3xl font-black text-lg sm:text-2xl shadow-xl shadow-red-100 transition-all active:scale-95"
+              className="w-full min-h-[52px] bg-primary-orange hover:opacity-90 text-white py-4 sm:py-6 rounded-2xl sm:rounded-3xl font-black text-base sm:text-2xl shadow-xl shadow-red-100 transition-all active:scale-95 cursor-pointer"
             >
               Мэдлэгээ шалгах
             </button>
           </div>
         </motion.div>
       ) : (
-        <div className="space-y-8">
+        <div className="space-y-6 sm:space-y-8">
           {!complete ? (
             <motion.div 
               key={currentQuiz}
               initial={{ opacity: 0, x: 20 }}
               animate={{ opacity: 1, x: 0 }}
-              className="bg-white p-5 sm:p-12 rounded-[2rem] sm:rounded-[40px] border border-border-sub shadow-xl space-y-6 sm:space-y-8"
+              className="bg-white p-5 sm:p-12 rounded-3xl sm:rounded-[40px] border border-border-sub shadow-xl space-y-5 sm:space-y-8"
             >
-              <div className="flex justify-between items-center mb-4">
+              <div className="flex justify-between items-center mb-3 sm:mb-4">
                 <span className="text-primary-orange font-black uppercase tracking-widest text-xs sm:text-sm">Асуулт {currentQuiz + 1} / {lesson.quiz.length}</span>
                 <div className="w-24 sm:w-32 h-1.5 sm:h-2 bg-bg-soft rounded-full overflow-hidden">
                   <div className="h-full bg-primary-orange transition-all duration-500" style={{ width: `${((currentQuiz + 1) / lesson.quiz.length) * 100}%` }} />
                 </div>
               </div>
-              <h2 className="text-xl sm:text-3xl font-black text-ink tracking-tight leading-snug">{lesson.quiz[currentQuiz].question}</h2>
+              <h2 className="text-lg sm:text-3xl font-black text-ink tracking-tight leading-snug">{lesson.quiz[currentQuiz].question}</h2>
               <div className="grid gap-3 sm:gap-4">
                 {lesson.quiz[currentQuiz].options.map((opt, i) => (
                   <button
                     key={i}
                     onClick={() => handleQuizSelect(i)}
-                    className={`p-4 sm:p-6 rounded-xl sm:rounded-2xl border-2 font-black text-left text-base sm:text-xl transition-all ${
+                    className={`min-h-[48px] p-4 sm:p-6 rounded-xl sm:rounded-2xl border-2 font-black text-left text-sm sm:text-xl transition-all cursor-pointer ${
                       selected === i 
                         ? (i === lesson.quiz[currentQuiz].correctIndex ? 'bg-accent-green border-accent-green text-white' : 'bg-red-500 border-red-500 text-white')
                         : 'bg-bg-soft border-border-sub text-ink hover:border-muted'
@@ -109,7 +109,7 @@ export default function LessonModule() {
               {selected !== null && (
                 <button 
                   onClick={nextQuiz}
-                  className="w-full bg-ink text-white py-4 sm:py-5 rounded-2xl font-black text-lg sm:text-xl mt-6 sm:mt-8 shadow-xl transition-all active:scale-95"
+                  className="w-full min-h-[48px] bg-ink text-white py-4 sm:py-5 rounded-2xl font-black text-base sm:text-xl mt-4 sm:mt-8 shadow-xl transition-all active:scale-95 cursor-pointer"
                 >
                   Дараагийнх
                 </button>
@@ -119,16 +119,16 @@ export default function LessonModule() {
             <motion.div 
               initial={{ scale: 0.8, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
-              className="bg-white p-6 sm:p-16 rounded-[2rem] sm:rounded-[48px] border border-border-sub shadow-2xl text-center space-y-6 sm:space-y-8"
+              className="bg-white p-6 sm:p-16 rounded-3xl sm:rounded-[48px] border border-border-sub shadow-2xl text-center space-y-5 sm:space-y-8"
             >
               <div className="w-20 h-20 sm:w-32 sm:h-32 bg-green-50 rounded-full flex items-center justify-center mx-auto text-accent-green">
                 <Award className="w-10 h-10 sm:w-16 sm:h-16" />
               </div>
-              <h2 className="text-3xl sm:text-5xl font-black text-ink tracking-tight">Баяр хүргэе!</h2>
-              <p className="text-base sm:text-xl text-muted font-medium italic">Та энэ хичээлийг амжилттай дуусгалаа. +10 XP бонус!</p>
+              <h2 className="text-2xl sm:text-5xl font-black text-ink tracking-tight">Баяр хүргэе!</h2>
+              <p className="text-sm sm:text-xl text-muted font-medium italic">Та энэ хичээлийг амжилттай дуусгалаа. +10 XP бонус!</p>
               <button 
                 onClick={() => navigate('/dashboard')}
-                className="bg-primary-orange text-white px-8 sm:px-12 py-3.5 sm:py-5 rounded-2xl font-black text-base sm:text-xl shadow-xl shadow-red-100 transition-all active:scale-95"
+                className="w-full sm:w-auto min-h-[48px] bg-primary-orange text-white px-8 sm:px-12 py-3.5 sm:py-5 rounded-2xl font-black text-base sm:text-xl shadow-xl shadow-red-100 transition-all active:scale-95 cursor-pointer"
               >
                 Дашборд руу буцах
               </button>

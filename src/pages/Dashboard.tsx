@@ -49,18 +49,18 @@ function TrialCountdownBanner({ paidUntil }: { paidUntil: string }) {
     <motion.div 
       initial={{ opacity: 0, y: -10 }}
       animate={{ opacity: 1, y: 0 }}
-      className="flex flex-col sm:flex-row items-center justify-between gap-4 px-6 py-4 bg-red-50 border border-red-200 text-[#991B1B] rounded-[2rem] text-sm font-extrabold shadow-sm"
+      className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 sm:gap-4 p-4 sm:px-6 sm:py-4 bg-red-50 border border-red-200 text-[#991B1B] rounded-2xl sm:rounded-[2rem] text-xs sm:text-sm font-extrabold shadow-sm"
       id="trial-countdown-banner"
     >
       <div className="flex items-center gap-2.5">
-        <span className="text-xl">🎁</span>
-        <span>
+        <span className="text-lg sm:text-xl shrink-0">🎁</span>
+        <span className="leading-snug">
           Та үнэгүй 1 өдрийн туршилтын хугацаатай байна. {timeLeft.hours} цаг {timeLeft.minutes} минут үлдлээ.
         </span>
       </div>
       <Link 
         to="/payment"
-        className="px-4 py-2 bg-primary-orange hover:bg-opacity-95 text-white text-xs font-black rounded-2xl shadow-md transition-all shrink-0 uppercase tracking-wider"
+        className="w-full sm:w-auto min-h-[42px] px-4 py-2.5 bg-primary-orange hover:bg-opacity-95 text-white text-xs font-black rounded-xl sm:rounded-2xl shadow-md transition-all shrink-0 uppercase tracking-wider flex items-center justify-center"
       >
         Хандалт авах →
       </Link>
@@ -112,35 +112,35 @@ export default function Dashboard() {
   const currentTip = levelTips.length > 0 ? levelTips[dayIndex % levelTips.length] : null;
 
   return (
-    <div className="space-y-8 pb-20">
+    <div className="space-y-4 sm:space-y-8 pb-6 sm:pb-20">
       {/* Welcome Header */}
-      <section className="bg-white p-5 sm:p-8 rounded-[2rem] sm:rounded-[32px] border border-border-sub shadow-sm overflow-hidden relative">
-        <div className="absolute top-0 right-0 w-64 h-64 bg-primary-orange/5 rounded-full -translate-y-1/2 translate-x-1/2" />
-        <div className="relative z-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-6 sm:gap-8">
-          <div className="space-y-2 w-full">
-            <h2 className="text-2xl sm:text-3xl font-black text-ink tracking-tight flex flex-wrap items-center gap-2">
+      <section className="bg-white p-4 sm:p-8 rounded-3xl sm:rounded-[32px] border border-border-sub shadow-sm overflow-hidden relative">
+        <div className="absolute top-0 right-0 w-64 h-64 bg-primary-orange/5 rounded-full -translate-y-1/2 translate-x-1/2 pointer-events-none" />
+        <div className="relative z-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 sm:gap-8">
+          <div className="space-y-1.5 sm:space-y-2 w-full">
+            <h2 className="text-xl sm:text-3xl font-black text-ink tracking-tight flex flex-wrap items-center gap-2">
               Сайн байна уу, {profile?.displayName}! <span className="animate-bounce">👋</span>
             </h2>
-            <p className="text-ink/60 text-sm sm:text-base font-medium">Күнзийн хэл сурах аялалаа үргэлжлүүлцгээе.</p>
+            <p className="text-ink/60 text-xs sm:text-base font-medium">Күнзийн хэл сурах аялалаа үргэлжлүүлцгээе.</p>
             
-            <div className="flex flex-wrap gap-2.5 mt-4 sm:mt-6">
-              <StatBadge icon={<Flame className="w-4 h-4 text-[#F20815] fill-[#F20815]" />} label={`${profile?.currentStreak || 0} өдөр`} />
-              <StatBadge icon={<Trophy className="w-4 h-4 text-ink fill-ink" />} label={`${profile?.totalXp || 0} XP`} />
-              <StatBadge icon={<Target className="w-4 h-4 text-[#F20815]" />} label={`HSK ${profile?.selectedLevel}`} />
+            <div className="grid grid-cols-3 sm:flex sm:flex-wrap gap-2 sm:gap-2.5 pt-2 sm:mt-6">
+              <StatBadge icon={<Flame className="w-4 h-4 text-[#F20815] fill-[#F20815] shrink-0" />} label={`${profile?.currentStreak || 0} өдөр`} />
+              <StatBadge icon={<Trophy className="w-4 h-4 text-ink fill-ink shrink-0" />} label={`${profile?.totalXp || 0} XP`} />
+              <StatBadge icon={<Target className="w-4 h-4 text-[#F20815] shrink-0" />} label={`HSK ${profile?.selectedLevel}`} />
             </div>
           </div>
           
-          <div className="w-full md:w-auto flex flex-col gap-2 shrink-0">
+          <div className="w-full md:w-auto flex flex-col gap-1.5 shrink-0">
             <span className="text-[10px] font-black text-ink/40 uppercase tracking-wider md:hidden">Түвшин сонгох:</span>
-            <div className="flex gap-1.5 p-1 bg-bg-soft rounded-2xl border border-border-sub overflow-x-auto max-w-full scrollbar-none flex-nowrap">
+            <div className="grid grid-cols-6 md:flex gap-1 p-1 bg-bg-soft rounded-2xl border border-border-sub w-full md:w-auto">
               {levels.map((lvl) => (
                 <button
                   key={lvl}
                   onClick={() => setLevel(lvl as HSKLevel)}
-                  className={`w-9 h-9 sm:w-10 sm:h-10 rounded-xl font-bold text-sm flex items-center justify-center transition-all shrink-0 ${
+                  className={`h-10 sm:w-10 sm:h-10 rounded-xl font-bold text-sm flex items-center justify-center transition-all ${
                     profile?.selectedLevel === lvl 
-                      ? 'bg-primary-orange text-white shadow-lg shadow-red-100 scale-105 font-black' 
-                      : 'text-ink/40 hover:text-ink hover:bg-white'
+                      ? 'bg-primary-orange text-white shadow-md shadow-red-100 font-black' 
+                      : 'text-ink/50 hover:text-ink hover:bg-white'
                   }`}
                 >
                   {lvl}
@@ -163,7 +163,7 @@ export default function Dashboard() {
             <motion.div 
               initial={{ opacity: 0, y: -10 }}
               animate={{ opacity: 1, y: 0 }}
-              className="flex items-center gap-2.5 px-6 py-4 bg-emerald-50/80 border border-emerald-100 text-emerald-800 rounded-3xl text-xs sm:text-sm font-bold shadow-sm"
+              className="flex items-center gap-2.5 px-4 py-3 sm:px-6 sm:py-4 bg-emerald-50/80 border border-emerald-100 text-emerald-800 rounded-2xl sm:rounded-3xl text-xs sm:text-sm font-bold shadow-sm"
               id="dashboard-countdown-banner"
             >
               <span className="w-2.5 h-2.5 bg-emerald-500 rounded-full animate-pulse shrink-0" />
@@ -174,30 +174,38 @@ export default function Dashboard() {
         return null;
       })()}
 
-      <div className="grid md:grid-cols-3 gap-6">
-        <div className="md:col-span-2 space-y-6">
+      <div className="grid md:grid-cols-3 gap-4 sm:gap-6">
+        <div className="md:col-span-2 space-y-4 sm:space-y-6">
           {/* Main learning slots */}
-          <div className="grid sm:grid-cols-2 gap-6">
-            <Link to="/vocab" className="group">
-              <div className="bg-white p-8 rounded-[32px] border border-border-sub shadow-sm hover:border-primary-orange transition-all h-full">
-                <div className="w-14 h-14 bg-bg-orange rounded-2xl flex items-center justify-center text-3xl mb-6 group-hover:scale-110 transition-transform">
-                  📖
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-6">
+            <Link to="/vocab" className="group block active:scale-[0.99] transition-transform">
+              <div className="bg-white p-5 sm:p-8 rounded-3xl sm:rounded-[32px] border border-border-sub shadow-sm hover:border-primary-orange transition-all h-full">
+                <div className="flex sm:block items-center gap-4 mb-4 sm:mb-0">
+                  <div className="w-12 h-12 sm:w-14 sm:h-14 bg-bg-orange rounded-2xl flex items-center justify-center text-2xl sm:text-3xl sm:mb-6 shrink-0 group-hover:scale-110 transition-transform">
+                    📖
+                  </div>
+                  <div>
+                    <h3 className="text-lg sm:text-xl font-bold text-ink mb-0.5 sm:mb-2">Үгсийн сан</h3>
+                    <p className="text-ink/60 text-xs sm:text-sm sm:mb-6 leading-relaxed">HSK {profile?.selectedLevel} түвшний шаардлагатай бүх үгс.</p>
+                  </div>
                 </div>
-                <h3 className="text-xl font-bold text-ink mb-2">Үгсийн сан</h3>
-                <p className="text-ink/60 text-sm mb-6 leading-relaxed">HSK {profile?.selectedLevel} түвшний шаардлагатай бүх үгс.</p>
                 <div className="space-y-3">
                   <ProgressBar label="Суралцаж буй" progress={currentProgress?.vocabularyCompleted || 0} max={100} color="bg-primary-orange" />
                 </div>
               </div>
             </Link>
 
-            <Link to="/grammar" className="group">
-              <div className="bg-white p-8 rounded-[32px] border border-border-sub shadow-sm hover:border-ink transition-all h-full">
-                <div className="w-14 h-14 bg-bg-soft rounded-2xl flex items-center justify-center text-3xl mb-6 group-hover:scale-110 transition-transform">
-                  ✍️
+            <Link to="/grammar" className="group block active:scale-[0.99] transition-transform">
+              <div className="bg-white p-5 sm:p-8 rounded-3xl sm:rounded-[32px] border border-border-sub shadow-sm hover:border-ink transition-all h-full">
+                <div className="flex sm:block items-center gap-4 mb-4 sm:mb-0">
+                  <div className="w-12 h-12 sm:w-14 sm:h-14 bg-bg-soft rounded-2xl flex items-center justify-center text-2xl sm:text-3xl sm:mb-6 shrink-0 group-hover:scale-110 transition-transform">
+                    ✍️
+                  </div>
+                  <div>
+                    <h3 className="text-lg sm:text-xl font-bold text-ink mb-0.5 sm:mb-2">Хэл зүй</h3>
+                    <p className="text-ink/60 text-xs sm:text-sm sm:mb-6 leading-relaxed">Дүрэм болон өгүүлбэрийн бүтэц.</p>
+                  </div>
                 </div>
-                <h3 className="text-xl font-bold text-ink mb-2">Хэл зүй</h3>
-                <p className="text-ink/60 text-sm mb-6 leading-relaxed">Дүрэм болон өгүүлбэрийн бүтэц.</p>
                 <div className="space-y-3">
                   <ProgressBar label="Явц" progress={currentProgress?.grammarCompleted || 0} max={100} color="bg-ink" />
                 </div>
@@ -205,47 +213,53 @@ export default function Dashboard() {
             </Link>
           </div>
 
-          <div className="grid sm:grid-cols-2 gap-6">
-            <div className="bg-white p-6 rounded-[24px] border border-border-sub flex items-center gap-5">
-              <div className="w-14 h-14 bg-bg-soft rounded-2xl flex items-center justify-center text-2xl">🎧</div>
-              <div className="flex-1">
-                <h4 className="font-bold text-sm text-ink mb-0.5">Сонсгол</h4>
-                <div className="w-full bg-bg-soft h-1 rounded-full mt-2 overflow-hidden">
-                  <div className="bg-primary-orange h-full" style={{ width: `${currentProgress?.listeningCompleted || 0}%` }} />
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-6">
+            <Link to="/listening" className="bg-white p-4 sm:p-6 min-h-[68px] rounded-2xl sm:rounded-[24px] border border-border-sub hover:border-primary-orange flex items-center gap-4 sm:gap-5 transition-all active:scale-[0.99] group">
+              <div className="w-12 h-12 sm:w-14 sm:h-14 bg-bg-soft rounded-2xl flex items-center justify-center text-xl sm:text-2xl shrink-0">🎧</div>
+              <div className="flex-1 min-w-0">
+                <div className="flex items-center justify-between mb-1">
+                  <h4 className="font-bold text-sm text-ink">Сонсгол</h4>
+                  <span className="text-xs font-bold text-ink/50 tabular-nums">{currentProgress?.listeningCompleted || 0}%</span>
+                </div>
+                <div className="w-full bg-bg-soft h-1.5 rounded-full overflow-hidden">
+                  <div className="bg-primary-orange h-full rounded-full" style={{ width: `${currentProgress?.listeningCompleted || 0}%` }} />
                 </div>
               </div>
-              <Link to="/listening" className="w-10 h-10 bg-bg-soft rounded-xl flex items-center justify-center text-ink/40 hover:text-primary-orange transition-colors">
-                <ChevronRight className="w-6 h-6" />
-              </Link>
-            </div>
+              <div className="w-10 h-10 bg-bg-soft rounded-xl flex items-center justify-center text-ink/40 group-hover:text-primary-orange transition-colors shrink-0">
+                <ChevronRight className="w-5 h-5" />
+              </div>
+            </Link>
 
-            <div className="bg-white p-6 rounded-[24px] border border-border-sub flex items-center gap-5">
-              <div className="w-14 h-14 bg-bg-soft rounded-2xl flex items-center justify-center text-2xl">📝</div>
-              <div className="flex-1">
-                <h4 className="font-bold text-sm text-ink mb-0.5">Унших</h4>
-                <div className="w-full bg-bg-soft h-1 rounded-full mt-2 overflow-hidden">
-                  <div className="bg-ink h-full" style={{ width: `${currentProgress?.readingCompleted || 0}%` }} />
+            <Link to="/reading" className="bg-white p-4 sm:p-6 min-h-[68px] rounded-2xl sm:rounded-[24px] border border-border-sub hover:border-ink flex items-center gap-4 sm:gap-5 transition-all active:scale-[0.99] group">
+              <div className="w-12 h-12 sm:w-14 sm:h-14 bg-bg-soft rounded-2xl flex items-center justify-center text-xl sm:text-2xl shrink-0">📝</div>
+              <div className="flex-1 min-w-0">
+                <div className="flex items-center justify-between mb-1">
+                  <h4 className="font-bold text-sm text-ink">Унших</h4>
+                  <span className="text-xs font-bold text-ink/50 tabular-nums">{currentProgress?.readingCompleted || 0}%</span>
+                </div>
+                <div className="w-full bg-bg-soft h-1.5 rounded-full overflow-hidden">
+                  <div className="bg-ink h-full rounded-full" style={{ width: `${currentProgress?.readingCompleted || 0}%` }} />
                 </div>
               </div>
-              <Link to="/reading" className="w-10 h-10 bg-bg-soft rounded-xl flex items-center justify-center text-ink/40 hover:text-primary-orange transition-colors">
-                <ChevronRight className="w-6 h-6" />
-              </Link>
-            </div>
+              <div className="w-10 h-10 bg-bg-soft rounded-xl flex items-center justify-center text-ink/40 group-hover:text-ink transition-colors shrink-0">
+                <ChevronRight className="w-5 h-5" />
+              </div>
+            </Link>
           </div>
 
           {/* Dictionary & Stroke Order Card */}
-          <Link to="/dictionary" className="block group">
-            <div className="bg-gradient-to-r from-[#F20815] to-[#C80510] p-6 sm:p-7 rounded-[32px] text-white shadow-lg shadow-red-200/50 hover:shadow-xl transition-all relative overflow-hidden flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <Link to="/dictionary" className="block group active:scale-[0.99] transition-transform">
+            <div className="bg-gradient-to-r from-[#F20815] to-[#C80510] p-5 sm:p-7 rounded-3xl sm:rounded-[32px] text-white shadow-lg shadow-red-200/50 hover:shadow-xl transition-all relative overflow-hidden flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
               <div className="space-y-1.5 z-10 max-w-md">
                 <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#FAF6F0]/20 text-white backdrop-blur-xs rounded-full text-[10px] font-black uppercase tracking-wider">
                   <span>ШИНЭ БОЛОМЖ</span>
                 </div>
-                <h3 className="text-xl sm:text-2xl font-black">Хятад - Монгол Толь Бичиг</h3>
+                <h3 className="text-lg sm:text-2xl font-black">Хятад - Монгол Толь Бичиг</h3>
                 <p className="text-white/85 text-xs sm:text-sm font-medium leading-relaxed">
                   5,360+ үг, 1,800 ханзны хайлт болон зураас бүрийн дэс дарааллаар зурж сурах интерактив талбар.
                 </p>
               </div>
-              <div className="z-10 flex items-center gap-2 bg-white text-primary-orange font-black px-5 py-3 rounded-2xl text-xs uppercase tracking-wider group-hover:scale-105 transition-transform shrink-0 shadow-md">
+              <div className="z-10 w-full sm:w-auto min-h-[44px] flex items-center justify-center gap-2 bg-white text-primary-orange font-black px-5 py-3 rounded-2xl text-xs uppercase tracking-wider group-hover:scale-105 transition-transform shrink-0 shadow-md">
                 <span>Толь бичиг нээх</span>
                 <ArrowRight className="w-4 h-4" />
               </div>
@@ -254,20 +268,22 @@ export default function Dashboard() {
           </Link>
         </div>
 
-        <div className="space-y-6">
+        <div className="space-y-4 sm:space-y-6">
           {/* Sidebar / Mini sections */}
-          <div className="bg-white p-8 rounded-[32px] border border-border-sub shadow-sm">
-            <div className="flex items-center justify-between mb-6">
-              <h3 className="font-black text-lg text-ink">Өдрийн зөвлөгөө</h3>
+          <div className="bg-white p-5 sm:p-8 rounded-3xl sm:rounded-[32px] border border-border-sub shadow-sm">
+            <div className="flex items-center justify-between mb-4 sm:mb-6">
+              <h3 className="font-black text-base sm:text-lg text-ink">Өдрийн зөвлөгөө</h3>
               <Star className="w-5 h-5 text-primary-orange fill-primary-orange" />
             </div>
             {currentTip ? (
-              <div className="space-y-4">
-                <div className="inline-block px-4 py-2 rounded-2xl bg-bg-soft border border-border-sub text-4xl font-black text-primary-orange">{currentTip.characters[0].hanzi}</div>
-                <p className="text-ink/70 text-sm font-medium line-clamp-3">{currentTip.title}</p>
+              <div className="space-y-3 sm:space-y-4">
+                <div className="flex sm:block items-center gap-4">
+                  <div className="inline-flex items-center justify-center px-4 py-2 rounded-2xl bg-bg-soft border border-border-sub text-3xl sm:text-4xl font-black text-primary-orange shrink-0">{currentTip.characters[0].hanzi}</div>
+                  <p className="text-ink/70 text-xs sm:text-sm font-medium line-clamp-3 sm:mt-3">{currentTip.title}</p>
+                </div>
                 <button 
                   onClick={() => setSelectedTip(currentTip)}
-                  className="w-full py-4 bg-bg-soft hover:bg-border-sub rounded-2xl font-bold text-sm transition-all"
+                  className="w-full min-h-[44px] py-3 sm:py-4 bg-bg-soft hover:bg-border-sub rounded-2xl font-bold text-sm transition-all active:scale-[0.99]"
                 >
                   Дэлгэрэнгүй
                 </button>
@@ -277,10 +293,10 @@ export default function Dashboard() {
             )}
           </div>
 
-          <Link to="/leaderboard" className="block bg-ink p-8 rounded-[32px] text-white overflow-hidden relative group">
+          <Link to="/leaderboard" className="block bg-ink p-5 sm:p-8 rounded-3xl sm:rounded-[32px] text-white overflow-hidden relative group active:scale-[0.99] transition-transform">
             <div className="absolute -right-8 -bottom-8 w-32 h-32 bg-white/10 rounded-full group-hover:scale-110 transition-transform duration-500" />
-            <h3 className="text-lg font-black mb-1">Лидерүүдийн самбар</h3>
-            <p className="text-white/60 text-sm mb-6">Бусадтай өрсөлдөн оноогоо ахиул.</p>
+            <h3 className="text-base sm:text-lg font-black mb-1">Лидерүүдийн самбар</h3>
+            <p className="text-white/60 text-xs sm:text-sm mb-4 sm:mb-6">Бусадтай өрсөлдөн оноогоо ахиул.</p>
             <div className="flex items-center gap-2 text-primary-orange font-bold text-sm">
               Шалгах <ArrowRight className="w-4 h-4" />
             </div>
@@ -297,10 +313,10 @@ export default function Dashboard() {
         )}
       </AnimatePresence>
 
-      {/* Floating Feedback Button */}
+      {/* Floating Feedback Button — positioned above mobile bottom nav */}
       <button
         onClick={() => setIsFeedbackOpen(true)}
-        className="fixed bottom-6 right-6 z-[60] flex items-center gap-2 px-5 py-3.5 bg-white text-ink border border-border-sub hover:border-ink/20 rounded-full shadow-lg hover:shadow-xl transition-all font-bold text-xs uppercase tracking-wider active:scale-95 group"
+        className="fixed bottom-20 right-4 md:bottom-6 md:right-6 z-40 flex items-center gap-2 px-4 py-3 min-h-[44px] bg-white/95 backdrop-blur-md text-ink border border-border-sub hover:border-ink/20 rounded-full shadow-lg hover:shadow-xl transition-all font-bold text-xs uppercase tracking-wider active:scale-95 group"
         id="feedback-floating-button"
       >
         <MessageSquare className="w-4 h-4 text-primary-orange group-hover:rotate-12 transition-transform" />
@@ -312,9 +328,9 @@ export default function Dashboard() {
 
 function StatBadge({ icon, label }: { icon: React.ReactNode, label: string }) {
   return (
-    <div className="flex items-center gap-2 px-4 py-2 bg-white border border-border-sub rounded-2xl text-sm font-bold text-ink/80">
+    <div className="flex items-center justify-center sm:justify-start gap-1.5 sm:gap-2 px-2.5 sm:px-4 py-2 bg-bg-soft/60 sm:bg-white border border-border-sub rounded-xl sm:rounded-2xl text-xs sm:text-sm font-bold text-ink/80 tabular-nums whitespace-nowrap">
       {icon}
-      <span>{label}</span>
+      <span className="truncate">{label}</span>
     </div>
   );
 }
@@ -322,8 +338,8 @@ function StatBadge({ icon, label }: { icon: React.ReactNode, label: string }) {
 function ProgressBar({ label, progress, max, color }: { label: string, progress: number, max: number, color: string }) {
   const percentage = Math.round((progress / max) * 100);
   return (
-    <div className="space-y-2">
-      <div className="flex justify-between text-xs font-bold">
+    <div className="space-y-1.5 sm:space-y-2">
+      <div className="flex justify-between text-xs font-bold tabular-nums">
         <span className="text-ink/40 uppercase tracking-widest">{label}</span>
         <span className="text-ink">{percentage}%</span>
       </div>
@@ -340,7 +356,7 @@ function ProgressBar({ label, progress, max, color }: { label: string, progress:
 
 function TipModal({ tip, onClose }: { tip: DailyTip, onClose: () => void }) {
   return (
-    <div className="fixed inset-0 z-[100] flex items-center justify-center p-4">
+    <div className="fixed inset-0 z-[100] flex items-end sm:items-center justify-center sm:p-4">
       <motion.div 
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
@@ -349,46 +365,47 @@ function TipModal({ tip, onClose }: { tip: DailyTip, onClose: () => void }) {
         className="absolute inset-0 bg-ink/60 backdrop-blur-sm"
       />
       <motion.div 
-        initial={{ opacity: 0, scale: 0.95, y: 20 }}
-        animate={{ opacity: 1, scale: 1, y: 0 }}
-        exit={{ opacity: 0, scale: 0.95, y: 20 }}
-        className="relative bg-white w-full max-w-2xl rounded-[40px] shadow-2xl overflow-hidden max-h-[90vh] flex flex-col"
+        initial={{ opacity: 0, y: 40 }}
+        animate={{ opacity: 1, y: 0 }}
+        exit={{ opacity: 0, y: 40 }}
+        className="relative bg-white w-full max-w-2xl rounded-t-3xl sm:rounded-[40px] shadow-2xl overflow-hidden max-h-[88vh] flex flex-col"
       >
-        <div className="p-8 border-b border-border-sub flex items-center justify-between bg-bg-soft">
-          <div className="flex items-center gap-4">
-            <div className="w-12 h-12 bg-emerald-100 rounded-2xl flex items-center justify-center text-2xl">💡</div>
+        <div className="sm:hidden w-10 h-1.5 bg-ink/15 rounded-full mx-auto mt-3 shrink-0" />
+        <div className="p-5 sm:p-8 border-b border-border-sub flex items-center justify-between bg-bg-soft">
+          <div className="flex items-center gap-3 sm:gap-4">
+            <div className="w-10 h-10 sm:w-12 sm:h-12 bg-emerald-100 rounded-2xl flex items-center justify-center text-xl sm:text-2xl shrink-0">💡</div>
             <div>
-              <h3 className="text-xl font-black text-ink">{tip.title}</h3>
-              <p className="text-xs text-ink/40 font-bold uppercase tracking-widest">HSK {tip.level} зөвлөгөө</p>
+              <h3 className="text-base sm:text-xl font-black text-ink">{tip.title}</h3>
+              <p className="text-[11px] sm:text-xs text-ink/40 font-bold uppercase tracking-widest">HSK {tip.level} зөвлөгөө</p>
             </div>
           </div>
-          <button onClick={onClose} className="w-10 h-10 rounded-full hover:bg-white flex items-center justify-center transition-colors">
+          <button onClick={onClose} className="w-11 h-11 rounded-full hover:bg-white flex items-center justify-center transition-colors shrink-0">
             <X className="w-5 h-5" />
           </button>
         </div>
-        <div className="p-8 overflow-y-auto space-y-8">
+        <div className="p-5 sm:p-8 overflow-y-auto space-y-6 sm:space-y-8">
           {tip.characters.map((char, i) => (
-            <div key={i} className="space-y-4">
-              <div className="flex items-center gap-6">
-                <div className="text-6xl font-black text-primary-orange">{char.hanzi}</div>
+            <div key={i} className="space-y-3 sm:space-y-4">
+              <div className="flex items-center gap-4 sm:gap-6">
+                <div className="text-5xl sm:text-6xl font-black text-primary-orange">{char.hanzi}</div>
                 <div>
-                  <div className="text-xl font-bold">{char.pinyin}</div>
-                  <div className="text-ink/60">{char.meanings.join(', ')}</div>
+                  <div className="text-lg sm:text-xl font-bold">{char.pinyin}</div>
+                  <div className="text-sm text-ink/60">{char.meanings.join(', ')}</div>
                 </div>
               </div>
               <div className="grid gap-2">
                 {char.examples.map((ex, ei) => (
-                  <div key={ei} className="p-4 bg-bg-soft rounded-2xl flex items-center justify-between">
-                    <span className="font-bold">{ex.ch}</span>
-                    <span className="text-sm text-ink/60">{ex.mn}</span>
+                  <div key={ei} className="p-3.5 sm:p-4 bg-bg-soft rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                    <span className="font-bold text-sm sm:text-base">{ex.ch}</span>
+                    <span className="text-xs sm:text-sm text-ink/60">{ex.mn}</span>
                   </div>
                 ))}
               </div>
             </div>
           ))}
         </div>
-        <div className="p-6 bg-bg-soft border-t border-border-sub">
-          <button onClick={onClose} className="w-full py-4 bg-ink text-white rounded-2xl font-bold">Ойлголоо</button>
+        <div className="p-4 sm:p-6 bg-bg-soft border-t border-border-sub pb-[max(1rem,env(safe-area-inset-bottom))]">
+          <button onClick={onClose} className="w-full min-h-[48px] py-3.5 bg-ink text-white rounded-2xl font-bold">Ойлголоо</button>
         </div>
       </motion.div>
     </div>
@@ -426,7 +443,7 @@ function FeedbackModal({ onClose }: { onClose: () => void }) {
   };
 
   return (
-    <div className="fixed inset-0 z-[100] flex items-center justify-center p-4">
+    <div className="fixed inset-0 z-[100] flex items-end sm:items-center justify-center sm:p-4">
       <motion.div 
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
@@ -435,32 +452,33 @@ function FeedbackModal({ onClose }: { onClose: () => void }) {
         className="absolute inset-0 bg-ink/60 backdrop-blur-sm"
       />
       <motion.div 
-        initial={{ opacity: 0, scale: 0.95, y: 20 }}
-        animate={{ opacity: 1, scale: 1, y: 0 }}
-        exit={{ opacity: 0, scale: 0.95, y: 20 }}
-        className="relative bg-white w-full max-w-md rounded-[32px] shadow-2xl overflow-hidden p-6 space-y-4"
+        initial={{ opacity: 0, y: 40 }}
+        animate={{ opacity: 1, y: 0 }}
+        exit={{ opacity: 0, y: 40 }}
+        className="relative bg-white w-full max-w-md rounded-t-3xl sm:rounded-[32px] shadow-2xl overflow-hidden p-5 sm:p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] space-y-4"
       >
-        <div className="flex items-center justify-between border-b border-slate-105 pb-3">
+        <div className="sm:hidden w-10 h-1.5 bg-ink/15 rounded-full mx-auto -mt-1 mb-2" />
+        <div className="flex items-center justify-between border-b border-border-sub pb-3">
           <h3 className="text-lg font-black text-ink">Санал хүсэлт илгээх</h3>
-          <button onClick={onClose} className="w-8 h-8 rounded-full hover:bg-slate-100 flex items-center justify-center transition-colors">
-            <X className="w-5 h-5 text-slate-500" />
+          <button onClick={onClose} className="w-10 h-10 rounded-full hover:bg-bg-soft flex items-center justify-center transition-colors">
+            <X className="w-5 h-5 text-ink/60" />
           </button>
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <div className="space-y-1">
-            <label className="text-xs font-bold text-slate-500 uppercase tracking-wider">Үнэлгээ:</label>
+            <label className="text-xs font-bold text-ink/50 uppercase tracking-wider">Үнэлгээ:</label>
             <div className="flex items-center gap-1">
               {[1, 2, 3, 4, 5].map((star) => (
                 <button
                   key={star}
                   type="button"
                   onClick={() => setRating(star)}
-                  className="p-1 hover:scale-110 transition-transform active:scale-95"
+                  className="p-2 hover:scale-110 transition-transform active:scale-95 min-h-[44px] min-w-[44px] flex items-center justify-center"
                 >
                   <Star
                     className={`w-7 h-7 transition-colors ${
-                      star <= rating ? 'fill-amber-400 text-amber-400' : 'text-slate-200 fill-transparent'
+                      star <= rating ? 'fill-amber-400 text-amber-400' : 'text-ink/15 fill-transparent'
                     }`}
                   />
                 </button>
@@ -469,11 +487,11 @@ function FeedbackModal({ onClose }: { onClose: () => void }) {
           </div>
 
           <div className="space-y-1">
-            <label className="text-xs font-bold text-slate-500 uppercase tracking-wider">Санал, сэтгэгдэл:</label>
+            <label className="text-xs font-bold text-ink/50 uppercase tracking-wider">Санал, сэтгэгдэл:</label>
             <textarea
               value={message}
               onChange={(e) => setMessage(e.target.value)}
-              className="w-full bg-slate-50 border border-slate-200 px-4 py-3 rounded-2xl text-slate-800 text-sm focus:outline-none focus:border-slate-400 transition-colors placeholder-slate-400 min-h-[120px] resize-none"
+              className="w-full bg-bg-soft border border-border-sub px-4 py-3 rounded-2xl text-ink text-base sm:text-sm focus:outline-none focus:border-primary-orange transition-colors placeholder-ink/40 min-h-[120px] resize-none"
               placeholder="Санал хүсэлтээ бичнэ үү..."
               required
               disabled={loading}
@@ -483,7 +501,7 @@ function FeedbackModal({ onClose }: { onClose: () => void }) {
           <button
             type="submit"
             disabled={loading}
-            className="w-full py-4 bg-ink hover:bg-ink/90 text-white rounded-2xl font-bold transition-transform text-center disabled:opacity-50 flex items-center justify-center gap-2"
+            className="w-full min-h-[48px] py-3.5 bg-ink hover:bg-ink/90 text-white rounded-2xl font-bold transition-transform text-center disabled:opacity-50 flex items-center justify-center gap-2"
           >
             {loading ? 'Илгээж байна...' : 'Илгээх'}
           </button>

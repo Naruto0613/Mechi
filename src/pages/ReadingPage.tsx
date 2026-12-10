@@ -52,20 +52,20 @@ export default function ReadingPage() {
   }
 
   return (
-    <div className="max-w-4xl mx-auto space-y-8 pb-12" id="reading-page-container">
+    <div className="max-w-4xl mx-auto space-y-5 sm:space-y-8 pb-6 sm:pb-12" id="reading-page-container">
       {/* Back Button and Title Header */}
-      <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div className="flex items-center justify-between gap-2">
         <button 
           onClick={() => navigate('/dashboard')} 
-          className="flex items-center gap-3 text-sm font-black text-muted hover:text-indigo-500 transition-colors uppercase tracking-widest group"
+          className="flex items-center gap-2.5 sm:gap-3 text-xs sm:text-sm font-black text-muted hover:text-indigo-500 transition-colors uppercase tracking-widest group min-h-[44px] cursor-pointer"
           id="reading-back-btn"
         >
-          <div className="w-10 h-10 rounded-full bg-white border border-border-sub flex items-center justify-center group-hover:border-indigo-500 transition-colors">
+          <div className="w-10 h-10 rounded-full bg-white border border-border-sub flex items-center justify-center group-hover:border-indigo-500 transition-colors shrink-0">
             <ChevronLeft className="w-5 h-5" />
           </div>
           Буцах
         </button>
-        <div className="px-6 py-2 bg-indigo-50 text-indigo-600 rounded-full text-xs font-black uppercase tracking-widest border border-indigo-100">
+        <div className="px-3.5 sm:px-6 py-1.5 sm:py-2 bg-indigo-50 text-indigo-600 rounded-full text-[11px] sm:text-xs font-black uppercase tracking-wider sm:tracking-widest border border-indigo-100 shrink-0">
           Унших • HSK {profile?.selectedLevel || 1}
         </div>
       </div>
@@ -74,13 +74,13 @@ export default function ReadingPage() {
       <motion.div 
         initial={{ opacity: 0, y: 15 }}
         animate={{ opacity: 1, y: 0 }}
-        className="bg-white rounded-3xl border border-border-sub p-6 sm:p-10 shadow-sm relative overflow-hidden"
+        className="bg-white rounded-3xl border border-border-sub p-5 sm:p-10 shadow-sm relative overflow-hidden"
         id="reading-progress-header"
       >
         <div className="absolute top-0 right-0 w-64 h-64 bg-indigo-500/5 rounded-full -translate-y-1/2 translate-x-1/2 pointer-events-none" />
-        <div className="space-y-6 relative z-10">
+        <div className="space-y-4 sm:space-y-6 relative z-10">
           <div className="space-y-2">
-            <h1 className="text-2xl sm:text-3xl font-black text-ink tracking-tight">
+            <h1 className="text-xl sm:text-3xl font-black text-ink tracking-tight">
               HSK {profile?.selectedLevel || 1} — Унших дасгалууд
             </h1>
             <p className="text-ink/60 font-semibold text-sm sm:text-base leading-relaxed">
@@ -89,11 +89,11 @@ export default function ReadingPage() {
           </div>
 
           <div className="space-y-3 bg-bg-soft p-4 sm:p-6 rounded-2xl border border-border-sub">
-            <div className="flex justify-between items-center text-xs sm:text-sm font-black text-ink/70">
-              <span className="flex items-center gap-2 uppercase tracking-wider">
-                <Award className="w-4 h-4 text-indigo-500" /> Таны унших амжилт
+            <div className="flex justify-between items-center gap-2 text-xs sm:text-sm font-black text-ink/70">
+              <span className="flex items-center gap-1.5 sm:gap-2 uppercase tracking-wider">
+                <Award className="w-4 h-4 text-indigo-500 shrink-0" /> Унших амжилт
               </span>
-              <span>{completedForLevel} / {totalForLevel} дуусгасан ({progressPercent}%)</span>
+              <span className="tabular-nums shrink-0">{completedForLevel} / {totalForLevel} ({progressPercent}%)</span>
             </div>
             
             <div className="w-full h-3 bg-white border border-border-sub rounded-full overflow-hidden">
@@ -108,7 +108,7 @@ export default function ReadingPage() {
       </motion.div>
 
       {/* Exercises Cards List */}
-      <div className="grid md:grid-cols-2 gap-4" id="reading-exercises-list">
+      <div className="grid md:grid-cols-2 gap-3.5 sm:gap-4" id="reading-exercises-list">
         {currentExercises.map((exercise, index) => {
           const isCompleted = completedIds.includes(exercise.id);
           
@@ -125,7 +125,7 @@ export default function ReadingPage() {
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: index * 0.05 }}
-              className={`bg-white rounded-2xl border p-5 flex flex-col justify-between gap-4 transition-all ${
+              className={`bg-white rounded-2xl border p-4 sm:p-5 flex flex-col justify-between gap-4 transition-all ${
                 isCompleted 
                   ? 'border-indigo-200 shadow-sm shadow-indigo-50 bg-indigo-50/5' 
                   : 'border-border-sub hover:border-slate-300'
@@ -155,9 +155,9 @@ export default function ReadingPage() {
                 </div>
 
                 <div className="space-y-1">
-                  <h3 className="text-lg font-black text-ink flex items-center gap-2">
+                  <h3 className="text-base sm:text-lg font-black text-ink flex items-center gap-2">
                     <BookOpen className="w-4 h-4 text-indigo-500 shrink-0" />
-                    {exercise.title}
+                    <span className="min-w-0">{exercise.title}</span>
                   </h3>
                 </div>
               </div>
@@ -165,7 +165,7 @@ export default function ReadingPage() {
               {/* Action Button */}
               <button
                 onClick={() => navigate(`/reading/${exercise.id}`)}
-                className={`w-full py-3 rounded-xl font-extrabold text-sm flex items-center justify-center gap-2 transition-all ${
+                className={`w-full min-h-[44px] py-3 rounded-xl font-extrabold text-sm flex items-center justify-center gap-2 transition-all cursor-pointer ${
                   isCompleted
                     ? 'bg-bg-soft text-ink/70 border border-border-sub hover:bg-slate-150'
                     : 'bg-indigo-500 hover:bg-indigo-600 text-white shadow-md shadow-indigo-100 hover:scale-[1.01] active:scale-95'

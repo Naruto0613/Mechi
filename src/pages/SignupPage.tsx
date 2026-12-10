@@ -127,7 +127,7 @@ export default function SignupPage() {
   };
 
   return (
-    <div className="max-w-2xl mx-auto py-10 px-4" id="signup-page">
+    <div className="max-w-2xl mx-auto py-4 sm:py-10 px-1 sm:px-4" id="signup-page">
       <AnimatePresence mode="wait">
         {step === 1 ? (
           <motion.div
@@ -135,69 +135,69 @@ export default function SignupPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="bg-white p-8 md:p-12 rounded-[3.5rem] border border-border-sub shadow-xl space-y-8"
+            className="bg-white p-6 sm:p-8 md:p-12 rounded-3xl sm:rounded-[3.5rem] border border-border-sub shadow-xl space-y-6 sm:space-y-8"
           >
             <div className="text-center space-y-2">
-              <span className="text-4xl">🐼</span>
-              <h2 className="text-3xl font-black text-ink">Шинэ бүртгэл үүсгэх</h2>
-              <p className="text-sm text-ink/60 font-medium">Хятад хэл сурах аяллаа даруй эхлүүлээрэй</p>
+              <span className="text-3xl sm:text-4xl">🐼</span>
+              <h2 className="text-2xl sm:text-3xl font-black text-ink">Шинэ бүртгэл үүсгэх</h2>
+              <p className="text-xs sm:text-sm text-ink/60 font-medium">Хятад хэл сурах аяллаа даруй эхлүүлээрэй</p>
             </div>
 
-            <form onSubmit={handleRegister} className="space-y-5">
-              <div className="space-y-2">
+            <form onSubmit={handleRegister} className="space-y-4 sm:space-y-5">
+              <div className="space-y-1.5 sm:space-y-2">
                 <label className="text-xs font-black uppercase tracking-widest text-ink/40">Таны нэр</label>
                 <div className="relative">
-                  <User className="absolute left-5 top-1/2 -translate-y-1/2 w-5 h-5 text-ink/30" />
+                  <User className="absolute left-4 sm:left-5 top-1/2 -translate-y-1/2 w-5 h-5 text-ink/30" />
                   <input
                     type="text"
                     placeholder="Нэрээ оруулна уу"
                     value={name}
                     onChange={(e) => setName(e.target.value)}
-                    className="w-full pl-14 pr-5 py-4 border border-border-sub rounded-2xl font-bold text-sm focus:border-primary-orange focus:outline-none transition-all"
+                    className="w-full min-h-[48px] pl-12 sm:pl-14 pr-4 sm:pr-5 py-3.5 sm:py-4 border border-border-sub rounded-2xl font-bold text-base sm:text-sm focus:border-primary-orange focus:outline-none transition-all"
                     required
                   />
                 </div>
               </div>
 
-              <div className="space-y-2">
+              <div className="space-y-1.5 sm:space-y-2">
                 <label className="text-xs font-black uppercase tracking-widest text-ink/40">Имэйл хаяг</label>
                 <div className="relative">
-                  <Mail className="absolute left-5 top-1/2 -translate-y-1/2 w-5 h-5 text-ink/30" />
+                  <Mail className="absolute left-4 sm:left-5 top-1/2 -translate-y-1/2 w-5 h-5 text-ink/30" />
                   <input
                     type="email"
                     placeholder="example@mail.com"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    className="w-full pl-14 pr-5 py-4 border border-border-sub rounded-2xl font-bold text-sm focus:border-primary-orange focus:outline-none transition-all"
+                    className="w-full min-h-[48px] pl-12 sm:pl-14 pr-4 sm:pr-5 py-3.5 sm:py-4 border border-border-sub rounded-2xl font-bold text-base sm:text-sm focus:border-primary-orange focus:outline-none transition-all"
                     required
                   />
                 </div>
               </div>
 
-              <div className="space-y-2">
+              <div className="space-y-1.5 sm:space-y-2">
                 <label className="text-xs font-black uppercase tracking-widest text-ink/40">Нууц үг</label>
                 <div className="relative">
-                  <Lock className="absolute left-5 top-1/2 -translate-y-1/2 w-5 h-5 text-ink/30" />
+                  <Lock className="absolute left-4 sm:left-5 top-1/2 -translate-y-1/2 w-5 h-5 text-ink/30" />
                   <input
                     type="password"
                     placeholder="••••••••"
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
-                    className="w-full pl-14 pr-5 py-4 border border-border-sub rounded-2xl font-bold text-sm focus:border-primary-orange focus:outline-none transition-all"
+                    className="w-full min-h-[48px] pl-12 sm:pl-14 pr-4 sm:pr-5 py-3.5 sm:py-4 border border-border-sub rounded-2xl font-bold text-base sm:text-sm focus:border-primary-orange focus:outline-none transition-all"
                     required
                   />
                 </div>
               </div>
 
-              <div className="space-y-2">
-                <label className="text-xs font-black uppercase tracking-widest text-ink/40 flex items-center justify-between">
+              <div className="space-y-1.5 sm:space-y-2">
+                <label className="text-xs font-black uppercase tracking-widest text-ink/40 flex flex-wrap items-center justify-between gap-1">
                   <span>Бэлгийн картын код</span>
                   <span className="text-[10px] font-bold text-primary-orange normal-case tracking-normal">
                     Байгаа бол оруулна уу (заавал биш)
                   </span>
                 </label>
                 <div className="relative">
-                  <Gift className="absolute left-5 top-1/2 -translate-y-1/2 w-5 h-5 text-primary-orange/80" />
+                  <Gift className="absolute left-4 sm:left-5 top-1/2 -translate-y-1/2 w-5 h-5 text-primary-orange/80" />
                   <input
                     type="text"
                     placeholder="MECHI-XXXX-XXXX"
@@ -205,13 +205,13 @@ export default function SignupPage() {
                     onChange={(e) => setGiftCardCode(e.target.value.toUpperCase())}
                     autoComplete="off"
                     spellCheck={false}
-                    className="w-full pl-14 pr-5 py-4 border border-border-sub rounded-2xl font-mono font-bold text-sm uppercase tracking-wider focus:border-primary-orange focus:outline-none transition-all"
+                    className="w-full min-h-[48px] pl-12 sm:pl-14 pr-4 sm:pr-5 py-3.5 sm:py-4 border border-border-sub rounded-2xl font-mono font-bold text-base sm:text-sm uppercase tracking-wider focus:border-primary-orange focus:outline-none transition-all"
                   />
                 </div>
               </div>
 
               <div className="p-4 bg-[#FAF6F0] border border-border-sub rounded-2xl flex items-center gap-3 text-ink/80 text-xs">
-                <div className="text-lg">{giftCardCode.trim() ? '🎁' : '📢'}</div>
+                <div className="text-lg shrink-0">{giftCardCode.trim() ? '🎁' : '📢'}</div>
                 <div className="font-semibold leading-relaxed">
                   {giftCardCode.trim() ? (
                     <>
@@ -228,20 +228,22 @@ export default function SignupPage() {
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full py-5 bg-primary-orange text-white rounded-2xl font-bold text-sm shadow-xl hover:opacity-90 transition-all flex items-center justify-center gap-2"
+                className="w-full min-h-[48px] py-4 sm:py-5 px-4 bg-primary-orange text-white rounded-2xl font-bold text-sm shadow-xl hover:opacity-90 transition-all flex items-center justify-center gap-2 cursor-pointer"
               >
-                {loading
-                  ? 'Бүртгэж байна...'
-                  : giftCardCode.trim()
-                    ? 'Бүртгүүлээд 1 Сарын Эрх Идэвхжүүлэх'
-                    : 'Бүртгүүлээд 1 Өдрийн Туршилт Эхлүүлэх'}
-                <ArrowRight className="w-4 h-4" />
+                <span className="truncate">
+                  {loading
+                    ? 'Бүртгэж байна...'
+                    : giftCardCode.trim()
+                      ? 'Бүртгүүлээд 1 Сарын Эрх Идэвхжүүлэх'
+                      : 'Бүртгүүлээд 1 Өдрийн Туршилт Эхлүүлэх'}
+                </span>
+                <ArrowRight className="w-4 h-4 shrink-0" />
               </button>
             </form>
 
-            <div className="text-center pt-2">
+            <div className="text-center pt-1 sm:pt-2">
               <span className="text-xs text-ink/40 font-bold">Бүртгэлтэй юу? </span>
-              <Link to="/login" className="text-xs text-primary-orange font-bold hover:underline">Нэвтрэх</Link>
+              <Link to="/login" className="text-xs text-primary-orange font-bold hover:underline py-1 inline-block">Нэвтрэх</Link>
             </div>
           </motion.div>
         ) : (
@@ -250,7 +252,7 @@ export default function SignupPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="bg-white p-8 md:p-12 rounded-[3.5rem] border border-border-sub shadow-xl space-y-6 max-w-lg mx-auto"
+            className="bg-white p-6 sm:p-8 md:p-12 rounded-3xl sm:rounded-[3.5rem] border border-border-sub shadow-xl space-y-5 sm:space-y-6 max-w-lg mx-auto"
           >
             <div className="text-center space-y-2">
               <div className="w-12 h-12 bg-[#FAF6F0] border border-border-sub rounded-2xl flex items-center justify-center text-2xl shadow-sm mx-auto">
@@ -261,19 +263,19 @@ export default function SignupPage() {
             </div>
 
             {/* Selected Bank Details Card */}
-            <div className="p-6 bg-bg-soft rounded-3xl border border-border-sub space-y-5">
-              <div className="flex items-center gap-4">
+            <div className="p-4 sm:p-6 bg-bg-soft rounded-2xl sm:rounded-3xl border border-border-sub space-y-4 sm:space-y-5">
+              <div className="flex items-center gap-3 sm:gap-4">
                 {bank.logo}
-                <div>
-                  <h3 className="font-black text-ink text-lg leading-tight">{bank.name}</h3>
-                  <p className="text-xs text-emerald-700 font-bold uppercase tracking-wide">Төлбөр хүлээн авах утс / данс</p>
+                <div className="min-w-0">
+                  <h3 className="font-black text-ink text-base sm:text-lg leading-tight truncate">{bank.name}</h3>
+                  <p className="text-[11px] text-emerald-700 font-bold uppercase tracking-wide">Төлбөр хүлээн авах данс</p>
                 </div>
               </div>
               
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm font-medium pt-2 border-t border-border-sub/30">
                 <div>
                   <div className="text-[10px] text-ink/40 font-black uppercase tracking-wider">Дансны дугаар</div>
-                  <div className="text-ink font-bold text-base select-all bg-white py-1.5 px-3 rounded-lg border border-border-sub inline-block mt-0.5">{bank.account}</div>
+                  <div className="text-ink font-bold text-base select-all bg-white py-1.5 px-3 rounded-lg border border-border-sub inline-block mt-0.5 tabular-nums">{bank.account}</div>
                 </div>
                 <div>
                   <div className="text-[10px] text-ink/40 font-black uppercase tracking-wider">Хүлээн авагч</div>
@@ -281,16 +283,16 @@ export default function SignupPage() {
                 </div>
                 <div>
                   <div className="text-[10px] text-ink/40 font-black uppercase tracking-wider">Шижүүлэх дүн</div>
-                  <div className="text-primary-orange font-black text-base py-1.5 mt-0.5">15,000 ₮</div>
+                  <div className="text-primary-orange font-black text-base py-1.5 mt-0.5 tabular-nums">15,000 ₮</div>
                 </div>
-                <div className="sm:col-span-2">
+                <div className="sm:col-span-2 min-w-0">
                   <div className="text-[10px] text-ink/40 font-black uppercase tracking-wider">Гүйлгээний утга (Гар утас / Имэйл)</div>
-                  <div className="flex items-center gap-2 mt-0.5">
-                    <div className="text-ink font-mono font-bold bg-white py-1.5 px-3 rounded-lg border border-border-sub inline-block select-all">{userId || 'mechi_user'}</div>
+                  <div className="flex items-center gap-2 mt-1 min-w-0">
+                    <div className="text-ink font-mono font-bold bg-white py-2 px-3 rounded-lg border border-border-sub truncate select-all min-w-0 flex-1 sm:flex-initial">{userId || 'mechi_user'}</div>
                     {userId && (
                       <button
                         onClick={handleCopy}
-                        className="p-2 rounded-lg border border-border-sub bg-white hover:bg-bg-soft transition-colors text-ink/70 hover:text-ink cursor-pointer focus:outline-none shrink-0"
+                        className="w-11 h-11 flex items-center justify-center rounded-xl border border-border-sub bg-white hover:bg-bg-soft transition-colors text-ink/70 hover:text-ink cursor-pointer focus:outline-none shrink-0"
                         title="ID хуулах"
                         type="button"
                       >
@@ -323,7 +325,7 @@ export default function SignupPage() {
                 <div className="space-y-4">
                   <button
                     disabled
-                    className="w-full py-4 bg-gray-100 text-gray-400 border border-gray-200 rounded-2xl font-bold text-sm cursor-not-allowed flex items-center justify-center gap-2"
+                    className="w-full min-h-[48px] py-4 bg-gray-100 text-gray-400 border border-gray-200 rounded-2xl font-bold text-sm cursor-not-allowed flex items-center justify-center gap-2"
                   >
                     <CheckCircle className="w-5 h-5 text-gray-400" />
                     <span>Will activate before 9PM</span>
@@ -336,14 +338,14 @@ export default function SignupPage() {
                 <button
                   onClick={handleSignupPayment}
                   disabled={submitting}
-                  className="w-full py-4 bg-primary-orange text-white rounded-2xl font-bold text-sm shadow-xl flex items-center justify-center gap-2 transition-all hover:opacity-90 disabled:opacity-80"
+                  className="w-full min-h-[48px] py-4 bg-primary-orange text-white rounded-2xl font-bold text-sm shadow-xl flex items-center justify-center gap-2 transition-all hover:opacity-90 disabled:opacity-80 cursor-pointer"
                 >
                   {submitting ? 'Илгээж байна...' : 'Би төлсөн'}
                 </button>
               )}
             </div>
 
-            <div className="text-center pt-2">
+            <div className="text-center pt-2 truncate">
               <span className="text-xs text-ink/40 font-bold">Бүртгэлтэй имэйл хаяг: </span>
               <span className="text-xs text-ink/70 font-mono font-bold">{email}</span>
             </div>

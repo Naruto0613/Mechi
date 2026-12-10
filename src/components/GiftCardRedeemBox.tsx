@@ -59,17 +59,17 @@ export default function GiftCardRedeemBox({ compact = false, onRedeemed }: GiftC
       className={
         compact
           ? 'w-full bg-[#FAF6F0] border border-border-sub rounded-2xl p-4 space-y-3 text-left'
-          : 'bg-white rounded-[2rem] border border-border-sub shadow-xl p-6 sm:p-8 space-y-4'
+          : 'bg-white rounded-3xl sm:rounded-[2rem] border border-border-sub shadow-xl p-5 sm:p-8 space-y-4'
       }
     >
       <div className="flex items-center gap-3">
         <div className="w-10 h-10 bg-red-50 border border-red-200 rounded-xl flex items-center justify-center text-primary-orange shrink-0">
           <Gift className="w-5 h-5" />
         </div>
-        <div>
+        <div className="min-w-0">
           <h4 className="font-black text-ink text-sm sm:text-base flex items-center gap-1.5">
-            <span>Бэлгийн карт идэвхжүүлэх</span>
-            <Sparkles className="w-4 h-4 text-primary-orange" />
+            <span className="truncate">Бэлгийн карт идэвхжүүлэх</span>
+            <Sparkles className="w-4 h-4 text-primary-orange shrink-0" />
           </h4>
           <p className="text-xs text-ink/60 font-medium">
             Код оруулаад шууд 1 сарын (30 хоног) Premium эрх аваарай
@@ -89,12 +89,12 @@ export default function GiftCardRedeemBox({ compact = false, onRedeemed }: GiftC
           disabled={loading}
           autoComplete="off"
           spellCheck={false}
-          className="flex-1 bg-white border border-border-sub focus:border-primary-orange rounded-xl px-4 py-3 font-mono font-bold text-sm text-ink uppercase tracking-wider outline-none transition-colors"
+          className="flex-1 min-h-[48px] bg-white border border-border-sub focus:border-primary-orange rounded-xl px-4 py-3 font-mono font-bold text-base sm:text-sm text-ink uppercase tracking-wider outline-none transition-colors"
         />
         <button
           type="submit"
           disabled={loading || !code.trim()}
-          className="px-5 py-3 bg-ink text-white rounded-xl font-black text-xs uppercase tracking-wider hover:opacity-90 disabled:opacity-50 transition-all flex items-center justify-center gap-2 shrink-0 cursor-pointer"
+          className="min-h-[48px] px-5 py-3 bg-ink text-white rounded-xl font-black text-xs uppercase tracking-wider hover:opacity-90 disabled:opacity-50 transition-all flex items-center justify-center gap-2 shrink-0 cursor-pointer"
         >
           {loading ? <Loader2 className="w-4 h-4 animate-spin" /> : null}
           <span>{loading ? 'Шалгаж байна...' : 'Идэвхжүүлэх'}</span>

@@ -20,6 +20,7 @@ import ExamModule from './pages/ExamModule';
 import ProfilePage from './pages/ProfilePage';
 import DictionaryPage from './pages/DictionaryPage';
 import Header from './components/common/Header';
+import MobileBottomNav from './components/common/MobileBottomNav';
 import AuthGuard from './components/common/AuthGuard';
 import SubscriptionGuard from './components/common/SubscriptionGuard';
 import AdminPanel from './components/AdminPanel';
@@ -90,7 +91,7 @@ export default function App() {
         <div className="min-h-screen bg-surface font-sans text-ink">
           <Header />
           <AdminPanel />
-          <main className="container mx-auto px-4 py-8 max-w-6xl">
+          <main className="container mx-auto px-3.5 sm:px-4 pt-4 pb-24 sm:py-8 md:pb-12 max-w-6xl">
             <Routes>
               {/* Public Routes */}
               <Route path="/" element={<LandingPage />} />
@@ -118,6 +119,7 @@ export default function App() {
               <Route path="*" element={<AuthGuard><SubscriptionGuard><Dashboard /></SubscriptionGuard></AuthGuard>} />
             </Routes>
           </main>
+          <MobileBottomNav />
         </div>
       </Router>
     </AuthProvider>

@@ -46,12 +46,12 @@ export default function PaymentPage() {
   };
 
   return (
-    <div className="max-w-5xl mx-auto py-12 px-4 space-y-12" id="payment-page">
+    <div className="max-w-5xl mx-auto py-4 sm:py-12 px-1 sm:px-4 space-y-6 sm:space-y-12" id="payment-page">
       {showTrialExpiredBanner && (
         <motion.div 
           initial={{ opacity: 0, y: -10 }}
           animate={{ opacity: 1, y: 0 }}
-          className="p-5 bg-red-50 border border-red-200 text-[#991B1B] rounded-3xl font-black text-center text-sm shadow-md"
+          className="p-4 sm:p-5 bg-red-50 border border-red-200 text-[#991B1B] rounded-2xl sm:rounded-3xl font-black text-center text-xs sm:text-sm shadow-md"
           id="trial-expired-banner"
         >
           ⏰ Таны үнэгүй туршилтын хугацаа дууслаа. Доорх дансанд шилжүүлэг хийж хандалтаа нээгээрэй.
@@ -59,71 +59,71 @@ export default function PaymentPage() {
       )}
 
       {/* Header section with generous space */}
-      <div className="text-center space-y-4">
-        <span className="text-4xl">💎</span>
-        <h1 className="text-4xl font-black text-ink tracking-tight">1 Сарын Хандалт нээх</h1>
-        <p className="text-sm font-semibold text-ink/60 max-w-xl mx-auto">
+      <div className="text-center space-y-2 sm:space-y-4">
+        <span className="text-3xl sm:text-4xl">💎</span>
+        <h1 className="text-2xl sm:text-4xl font-black text-ink tracking-tight">1 Сарын Хандалт нээх</h1>
+        <p className="text-xs sm:text-sm font-semibold text-ink/60 max-w-xl mx-auto px-2">
           Хятад хэл сурах аяллаараа тасралтгүй суралцаж, HSK шалгалтууддаа бэлдээрэй.
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+      <div className="grid grid-cols-1 md:grid-cols-12 gap-5 sm:gap-8 items-start">
         {/* Left Side: Bank Transfer Instruction Details */}
         <motion.div 
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
-          className="md:col-span-7 bg-white rounded-[3rem] border border-border-sub shadow-xl p-8 space-y-8"
+          className="md:col-span-7 bg-white rounded-3xl sm:rounded-[3rem] border border-border-sub shadow-xl p-5 sm:p-8 space-y-6 sm:space-y-8"
         >
-          <div className="space-y-4">
-            <h2 className="text-2xl font-black text-ink">Шилжүүлэг хийх заавар</h2>
-            <p className="text-sm text-ink/75 leading-relaxed">
+          <div className="space-y-3 sm:space-y-4">
+            <h2 className="text-xl sm:text-2xl font-black text-ink">Шилжүүлэг хийх заавар</h2>
+            <p className="text-xs sm:text-sm text-ink/75 leading-relaxed">
               Та доорх данс руу хандалтын хураамж болох <b>{bank.price}</b>-ийг шилжүүлж,
-              гүйлгээний утга дээр өөрийн <b>систем дэх ID</b>-г оруулна уу. Төлбөр хийгдсэний дараа баруун талын <b>"Би төлсөн"</b> товчийг дараарай.
+              гүйлгээний утга дээр өөрийн <b>систем дэх ID</b>-г оруулна уу. Төлбөр хийгдсэний дараа <b>"Би төлсөн"</b> товчийг дараарай.
             </p>
           </div>
 
           {/* Bank Details Card */}
-          <div className="p-6 bg-bg-soft rounded-3xl border border-border-sub/60 space-y-6">
-            <div className="flex items-center gap-4">
+          <div className="p-4 sm:p-6 bg-bg-soft rounded-2xl sm:rounded-3xl border border-border-sub/60 space-y-5 sm:space-y-6">
+            <div className="flex items-center gap-3.5 sm:gap-4">
               <KhanBankLogo />
-              <div>
-                <h3 className="font-extrabold text-ink text-lg leading-tight">{bank.name}</h3>
-                <p className="text-[11px] text-emerald-800 font-black uppercase tracking-wider">Шилжүүлэг хүлээн авагч данс</p>
+              <div className="min-w-0">
+                <h3 className="font-extrabold text-ink text-base sm:text-lg leading-tight truncate">{bank.name}</h3>
+                <p className="text-[10px] sm:text-[11px] text-emerald-800 font-black uppercase tracking-wider">Шилжүүлэг хүлээн авагч данс</p>
               </div>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4 border-t border-border-sub/40 text-sm">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 pt-4 border-t border-border-sub/40 text-sm">
               <div>
                 <span className="text-[10px] text-ink/40 font-black uppercase tracking-wider">Дансны дугаар</span>
-                <div className="text-ink font-black text-lg select-all bg-white py-2 px-3 rounded-xl border border-border-sub inline-block mt-1">
+                <div className="text-ink font-black text-base sm:text-lg select-all bg-white py-2 px-3 rounded-xl border border-border-sub inline-block mt-1 tabular-nums">
                   {bank.account}
                 </div>
               </div>
 
               <div>
                 <span className="text-[10px] text-ink/40 font-black uppercase tracking-wider">Гүйлгээний дүн</span>
-                <div className="text-primary-orange font-black text-lg py-2 mt-1">
+                <div className="text-primary-orange font-black text-base sm:text-lg py-1 sm:py-2 mt-1 tabular-nums">
                   {bank.price}
                 </div>
               </div>
 
               <div>
                 <span className="text-[10px] text-ink/40 font-black uppercase tracking-wider">Хүлээн авагч</span>
-                <div className="text-ink font-extrabold text-base mt-1">
+                <div className="text-ink font-extrabold text-sm sm:text-base mt-1">
                   {bank.holder}
                 </div>
               </div>
 
-              <div>
+              <div className="min-w-0">
                 <span className="text-[10px] text-ink/40 font-black uppercase tracking-wider">Гүйлгээний утга (Маш чухал)</span>
-                <div className="flex items-center gap-2 mt-1">
-                  <div className="text-emerald-700 font-mono font-black text-base select-all bg-white py-2 px-3 rounded-xl border border-border-sub inline-block">
+                <div className="flex items-center gap-2 mt-1 min-w-0">
+                  <div className="text-emerald-700 font-mono font-black text-sm sm:text-base select-all bg-white py-2 px-3 rounded-xl border border-border-sub truncate min-w-0">
                     {shortId || 'Таны хэрэглэгчийн ID'}
                   </div>
                   {shortId && (
                     <button
                       onClick={handleCopy}
-                      className="p-2 rounded-xl border border-border-sub bg-white hover:bg-bg-soft transition-colors text-ink/70 hover:text-ink cursor-pointer focus:outline-none shrink-0"
+                      className="w-11 h-11 flex items-center justify-center rounded-xl border border-border-sub bg-white hover:bg-bg-soft transition-colors text-ink/70 hover:text-ink cursor-pointer focus:outline-none shrink-0"
                       title="ID хуулах"
                       type="button"
                     >
@@ -140,7 +140,7 @@ export default function PaymentPage() {
           </div>
 
           {/* Guarantee / Info Alerts */}
-          <div className="flex gap-4 p-5 bg-[#FAF6F0] border border-border-sub rounded-3xl text-xs text-ink/80 leading-relaxed font-semibold">
+          <div className="flex gap-3 sm:gap-4 p-4 sm:p-5 bg-[#FAF6F0] border border-border-sub rounded-2xl sm:rounded-3xl text-xs text-ink/80 leading-relaxed font-semibold">
             <Shield className="w-5 h-5 text-primary-orange shrink-0 mt-0.5" />
             <div>
               Төлбөр шилжиж ирсэн даруйд манай админууд шалгаад <b>9 цагаас өмнө хандалтыг шууд идэвхжүүлэх</b> болно. Хэрэв асуудал гарвал манай сургалтын төвтэй холбогдоорой.
@@ -152,7 +152,7 @@ export default function PaymentPage() {
         <motion.div 
           initial={{ opacity: 0, x: 20 }}
           animate={{ opacity: 1, x: 0 }}
-          className="md:col-span-5 space-y-6"
+          className="md:col-span-5 space-y-5 sm:space-y-6"
         >
           <GiftCardRedeemBox />
           <PaymentCard />

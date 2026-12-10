@@ -124,8 +124,8 @@ export default function StrokeOrderModal({ initialHanzi, onClose }: StrokeOrderM
         setStrokesCount(data.strokes ? data.strokes.length : 0);
         setLoadingCharData(false);
 
-        // Responsive dimension
-        const size = Math.min(280, window.innerWidth - 64);
+        // Responsive dimension for mobile screens
+        const size = Math.min(260, Math.max(200, window.innerWidth - 96));
 
         const writer = HanziWriter.create(containerRef.current, currentChar, {
           width: size,
@@ -279,7 +279,7 @@ export default function StrokeOrderModal({ initialHanzi, onClose }: StrokeOrderM
   };
 
   return (
-    <div className="fixed inset-0 z-[120] flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
+    <div className="fixed inset-0 z-[120] flex items-end sm:items-center justify-center sm:p-4">
       {/* Backdrop */}
       <motion.div 
         initial={{ opacity: 0 }}
@@ -291,35 +291,36 @@ export default function StrokeOrderModal({ initialHanzi, onClose }: StrokeOrderM
 
       {/* Modal Container */}
       <motion.div 
-        initial={{ opacity: 0, scale: 0.95, y: 20 }}
-        animate={{ opacity: 1, scale: 1, y: 0 }}
-        exit={{ opacity: 0, scale: 0.95, y: 20 }}
-        className="relative bg-white w-full max-w-2xl rounded-[32px] sm:rounded-[40px] shadow-2xl overflow-hidden my-auto z-10 flex flex-col max-h-[92vh]"
+        initial={{ opacity: 0, y: 40 }}
+        animate={{ opacity: 1, y: 0 }}
+        exit={{ opacity: 0, y: 40 }}
+        className="relative bg-white w-full max-w-2xl rounded-t-3xl sm:rounded-[40px] shadow-2xl overflow-hidden z-10 flex flex-col max-h-[94dvh]"
       >
+        <div className="sm:hidden w-10 h-1.5 bg-ink/15 rounded-full mx-auto mt-2.5 shrink-0" />
         {/* Top bar header */}
-        <div className="p-5 sm:p-6 border-b border-border-sub bg-bg-soft flex items-center justify-between shrink-0">
-          <div className="flex items-center gap-3">
-            <div className="w-10 h-10 sm:w-12 sm:h-12 bg-red-100 rounded-2xl flex items-center justify-center text-primary-orange text-xl sm:text-2xl font-black">
+        <div className="px-4 py-3.5 sm:p-6 border-b border-border-sub bg-bg-soft flex items-center justify-between gap-2 shrink-0">
+          <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
+            <div className="w-10 h-10 sm:w-12 sm:h-12 bg-red-100 rounded-2xl flex items-center justify-center text-primary-orange text-lg sm:text-2xl font-black shrink-0">
               ✍️
             </div>
-            <div>
+            <div className="min-w-0">
               <div className="flex items-center gap-2">
-                <h3 className="text-lg sm:text-xl font-black text-ink">
+                <h3 className="text-base sm:text-xl font-black text-ink truncate">
                   Ханз зурах дараалал
                 </h3>
                 {charInfo?.lowestLevel && (
-                  <span className="px-2 py-0.5 bg-primary-orange/10 text-primary-orange text-[10px] font-black rounded-full uppercase tracking-wider">
+                  <span className="px-2 py-0.5 bg-primary-orange/10 text-primary-orange text-[10px] font-black rounded-full uppercase tracking-wider shrink-0">
                     HSK {charInfo.lowestLevel}
                   </span>
                 )}
               </div>
-              <p className="text-xs text-ink/50 font-medium">
-                Зураас бүрийн дэс дараалал, бичих хөдөлгөөнийг эзэмших
+              <p className="text-[11px] sm:text-xs text-ink/50 font-medium truncate">
+                Зураас бүрийн дэс дараалал, бичих хөдөлгөөн
               </p>
             </div>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
             <button
               onClick={handleToggleFav}
               className="w-10 h-10 rounded-full hover:bg-white border border-border-sub flex items-center justify-center text-ink/60 hover:text-primary-orange transition-all"
@@ -334,6 +335,7 @@ export default function StrokeOrderModal({ initialHanzi, onClose }: StrokeOrderM
             <button 
               onClick={onClose}
               className="w-10 h-10 rounded-full hover:bg-white border border-border-sub flex items-center justify-center text-ink/60 hover:text-ink transition-all"
+              aria-label="Хаах"
             >
               <X className="w-5 h-5" />
             </button>
@@ -341,7 +343,7 @@ export default function StrokeOrderModal({ initialHanzi, onClose }: StrokeOrderM
         </div>
 
         {/* Content Body */}
-        <div className="p-5 sm:p-7 overflow-y-auto space-y-6">
+        <div className="p-4 sm:p-7 overflow-y-auto space-y-5 sm:space-y-6">
           {/* Character selector tabs if multiple characters in word */}
           {validChars.length > 1 && (
             <div className="flex flex-col gap-2">
@@ -358,9 +360,9 @@ export default function StrokeOrderModal({ initialHanzi, onClose }: StrokeOrderM
                         setSelectedCharIndex(idx);
                         setCurrentStrokeIndex(null);
                       }}
-                      className={`flex items-center gap-2 px-4 py-2.5 rounded-2xl font-bold text-sm transition-all border ${
+                      className={`flex items-center gap-2 px-3.5 py-2 min-h-[42px] rounded-2xl font-bold text-sm transition-all border ${
                         selectedCharIndex === idx
-                          ? 'bg-primary-orange text-white border-primary-orange shadow-md shadow-red-100 scale-105'
+                          ? 'bg-primary-orange text-white border-primary-orange shadow-md shadow-red-100'
                           : 'bg-white text-ink/70 border-border-sub hover:border-ink/20 hover:bg-bg-soft'
                       }`}
                     >
@@ -374,37 +376,37 @@ export default function StrokeOrderModal({ initialHanzi, onClose }: StrokeOrderM
           )}
 
           {/* Mode Switcher Buttons */}
-          <div className="grid grid-cols-2 p-1.5 bg-bg-soft rounded-2xl border border-border-sub">
+          <div className="grid grid-cols-2 p-1 bg-bg-soft rounded-2xl border border-border-sub">
             <button
               onClick={() => setMode('animate')}
-              className={`flex items-center justify-center gap-2 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all ${
+              className={`flex items-center justify-center gap-1.5 min-h-[42px] py-2 px-2 rounded-xl font-bold text-xs sm:text-sm transition-all whitespace-nowrap ${
                 mode === 'animate'
                   ? 'bg-white text-primary-orange shadow-sm font-black'
                   : 'text-ink/50 hover:text-ink'
               }`}
             >
-              <Eye className="w-4 h-4" />
-              <span>Зуралт харах (Анимаци)</span>
+              <Eye className="w-4 h-4 shrink-0" />
+              <span>Зуралт харах</span>
             </button>
             <button
               onClick={() => setMode('quiz')}
-              className={`flex items-center justify-center gap-2 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all ${
+              className={`flex items-center justify-center gap-1.5 min-h-[42px] py-2 px-2 rounded-xl font-bold text-xs sm:text-sm transition-all whitespace-nowrap ${
                 mode === 'quiz'
                   ? 'bg-white text-ink shadow-sm font-black'
                   : 'text-ink/50 hover:text-ink'
               }`}
             >
-              <PenTool className="w-4 h-4" />
-              <span>Бичих дадлага (Зурах)</span>
+              <PenTool className="w-4 h-4 shrink-0" />
+              <span>Бичиж зурах</span>
             </button>
           </div>
 
           {/* Canvas Practice Grid Area */}
           <div className="flex flex-col items-center justify-center">
             {/* Tianzige (田字格) / Mige Practice Box */}
-            <div className="relative rounded-3xl p-4 bg-[#FAF6F0] border-2 border-border-sub shadow-inner flex items-center justify-center select-none overflow-hidden">
+            <div className="relative rounded-3xl p-3 sm:p-4 bg-[#FAF6F0] border-2 border-border-sub shadow-inner flex items-center justify-center select-none overflow-hidden touch-none">
               {/* Authentic Red/Crimson Calligraphy Grid lines */}
-              <div className="absolute inset-4 pointer-events-none border border-red-300/40">
+              <div className="absolute inset-3 sm:inset-4 pointer-events-none border border-red-300/40">
                 {/* Horizontal center dashed line */}
                 <div className="absolute top-1/2 left-0 right-0 border-t border-dashed border-red-300/60 -translate-y-1/2" />
                 {/* Vertical center dashed line */}
@@ -419,7 +421,7 @@ export default function StrokeOrderModal({ initialHanzi, onClose }: StrokeOrderM
               {/* HanziWriter Target DOM Element */}
               <div 
                 ref={containerRef} 
-                className="relative z-10 cursor-crosshair flex items-center justify-center min-w-[240px] min-h-[240px]"
+                className="relative z-10 cursor-crosshair flex items-center justify-center min-w-[210px] min-h-[210px] sm:min-w-[240px] sm:min-h-[240px]"
                 id="hanzi-writer-canvas"
               />
 
@@ -725,13 +727,13 @@ export default function StrokeOrderModal({ initialHanzi, onClose }: StrokeOrderM
         </div>
 
         {/* Footer */}
-        <div className="p-4 sm:p-5 bg-bg-soft border-t border-border-sub flex items-center justify-between shrink-0">
-          <span className="text-xs text-ink/50 font-medium">
-            Хятад үсгийн уран бичлэг ба зуралтын стандарт дараалал
+        <div className="px-4 py-3.5 sm:p-5 bg-bg-soft border-t border-border-sub pb-[max(0.875rem,env(safe-area-inset-bottom))] flex items-center justify-between gap-3 shrink-0">
+          <span className="text-[11px] sm:text-xs text-ink/50 font-medium line-clamp-1">
+            Зуралтын стандарт дараалал
           </span>
           <button
             onClick={onClose}
-            className="px-6 py-2.5 bg-ink text-white rounded-2xl font-bold text-xs hover:bg-ink/90 transition-all"
+            className="px-6 py-2.5 min-h-[42px] bg-ink text-white rounded-2xl font-bold text-xs hover:bg-ink/90 transition-all shrink-0"
           >
             Хаах
           </button>
